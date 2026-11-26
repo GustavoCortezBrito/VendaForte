@@ -1,8 +1,31 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { Resend } from 'resend'
+import { recordLeadDelivery, saveLead } from '@/lib/leads'
 
 // Inicializar Resend apenas se a API key existir
 const resend = process.env.RESEND_API_KEY ? new Resend(process.env.RESEND_API_KEY) : null
+
+const EMAIL_TO = 'rodrigo@grupovendaforte.com'
+
+// O endereço do remetente precisa ser de um domínio verificado no Resend: não dá para enviar "como"
+// o e-mail de quem preencheu. Por isso o nome da pessoa aparece como remetente e a resposta vai
+// direto para o e-mail dela (`replyTo`). A caixa site@ não precisa existir.
+const SENDER_ADDRESS = 'site@grupovendaforte.com'
+
+// O nome vem do formulário: só letras, números, espaço, hífen e apóstrofo entram no cabeçalho
+const sender = (name: unknown) => {
+  const clean = String(name ?? '').replace(/[^\p{L}\p{M}\p{N} '-]/gu, ' ').replace(/\s+/g, ' ').trim().slice(0, 60)
+  return `${clean || 'Contato'} - pelo site <${SENDER_ADDRESS}>`
+}
+
+// O visitante não recebe o motivo técnico; ele fica no log e na tabela `leads`
+const SEND_ERROR = 'Não foi possível enviar sua mensagem agora.'
+
+async function notSent(leadId: string | null, reason: string) {
+  console.error('Formulário: e-mail não enviado.', reason)
+  await recordLeadDelivery(leadId, reason)
+  return NextResponse.json({ error: SEND_ERROR }, { status: 502 })
+}
 
 // O conteúdo vem do formulário: escapado para não virar HTML no email
 const escapeHtml = (value: unknown) =>
@@ -16,14 +39,6 @@ const escapeHtml = (value: unknown) =>
 
 export async function POST(request: NextRequest) {
   try {
-    // Verificar se Resend está configurado
-    if (!resend) {
-      return NextResponse.json(
-        { error: 'Serviço de email não configurado. Configure RESEND_API_KEY.' },
-        { status: 500 }
-      )
-    }
-
     const body = await request.json()
     // `origem` identifica formulários fora da página principal, como a campanha /promo
     const { nome, email, telefone, empresa, cidade, equipamento, mensagem, origem } = body
@@ -36,10 +51,15 @@ export async function POST(request: NextRequest) {
       )
     }
 
-    // Enviar email usando Resend
-    const data = await resend.emails.send({
-      from: 'Venda Forte <onboarding@resend.dev>',
-      to: ['rodrigo@grupovendaforte.com'],
+    // Guarda o contato antes de tentar o envio: se o e-mail falhar, ele não se perde
+    const leadId = await saveLead(body)
+
+    if (!resend) return notSent(leadId, 'RESEND_API_KEY não configurada')
+
+    // O SDK do Resend não lança exceção quando o envio é recusado: devolve `error`
+    const { error: sendError } = await resend.emails.send({
+      from: sender(nome),
+      to: [EMAIL_TO],
       replyTo: email,
       subject: `🔴 Nova Solicitação${origem ? ` (${origem})` : ''} - ${nome}`,
       html: `
@@ -168,12 +188,12 @@ export async function POST(request: NextRequest) {
       `,
     })
 
-    return NextResponse.json({ success: true, data })
+    if (sendError) return notSent(leadId, `${sendError.name}: ${sendError.message}`)
+
+    await recordLeadDelivery(leadId, null)
+    return NextResponse.json({ success: true })
   } catch (error) {
     console.error('Erro ao enviar email:', error)
-    return NextResponse.json(
-      { error: (error instanceof Error && error.message) || 'Erro ao enviar email' },
-      { status: 500 }
-    )
+    return NextResponse.json({ error: SEND_ERROR }, { status: 500 })
   }
 }
