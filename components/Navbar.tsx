@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion'
-import { Menu, MessageCircle, Settings, X } from 'lucide-react'
+import { Menu, MessageCircle, X } from 'lucide-react'
 import { whatsappUrl } from '@/components/promo/promo.config'
 import { EASE_OUT } from '@/components/promo/ui'
 
@@ -136,15 +136,6 @@ export default function Navbar() {
 
             <div className="flex items-center gap-2">
               <Link
-                href="/admin"
-                rel="nofollow"
-                aria-label="Acessar Painel Administrativo"
-                title="Painel Administrativo"
-                className="hidden h-11 w-11 place-items-center rounded-full text-white/60 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40 lg:grid"
-              >
-                <Settings className="h-4 w-4" aria-hidden="true" />
-              </Link>
-              <Link
                 href="/#contact"
                 className="hidden h-11 items-center rounded-full border border-white/15 px-4 text-sm font-semibold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40 xl:inline-flex"
               >
@@ -200,22 +191,13 @@ export default function Navbar() {
                     </li>
                   ))}
                 </ul>
-                <div className="space-y-1 px-2 pb-3">
+                <div className="px-2 pb-3">
                   <Link
                     href="/#contact"
                     onClick={() => setMenuOpen(false)}
                     className="flex h-12 items-center justify-center rounded-full bg-red-600 text-sm font-semibold text-white transition-colors hover:bg-red-700"
                   >
                     Pedir cotação
-                  </Link>
-                  <Link
-                    href="/admin"
-                    rel="nofollow"
-                    onClick={() => setMenuOpen(false)}
-                    className="flex h-11 items-center justify-center gap-2 rounded-full text-sm text-white/60 transition-colors hover:bg-white/[0.06] hover:text-white"
-                  >
-                    <Settings className="h-4 w-4" aria-hidden="true" />
-                    Painel administrativo
                   </Link>
                 </div>
               </motion.nav>

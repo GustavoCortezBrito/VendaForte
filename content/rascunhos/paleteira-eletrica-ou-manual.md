@@ -32,7 +32,7 @@ Nesses casos, uma paleteira elétrica fica parada a maior parte do tempo, e a ma
 1. **A distância aumentou.** Se o palete percorre dezenas de metros entre o recebimento e o estoque, a equipe gasta tempo e energia só no deslocamento.
 2. **Há rampa.** Puxar um palete carregado rampa acima é o ponto em que a paleteira manual mais cansa o operador. As elétricas EP vencem 6% de rampa com carga (a F4) e 8% (a F4-201).
 3. **O número de movimentações cresceu.** Quando o mesmo operador leva paletes o turno todo, o cansaço entra no ritmo do dia.
-4. **O palete ficou mais pesado.** Há paleteiras elétricas de 1.500, 2.000 e até 3.000 kg. Veja como escolher a capacidade em [paleteira elétrica de 1.500 ou 2.000 kg](/blog/paleteira-eletrica-1500-ou-2000-kg).
+4. **O palete ficou mais pesado.** Há paleteiras elétricas de 1.500, 2.000 e até 3.000 kg.
 5. **A equipe reclama do esforço.** Dor nas costas e nos ombros e afastamentos pedem uma conversa com a segurança do trabalho e, em muitos casos, uma máquina que tire o esforço da mão do operador.
 
 Se três ou mais desses sinais aparecem na sua operação, vale comparar os custos.
@@ -68,6 +68,5 @@ Observe uma semana de operação: quantos paletes passam, a que distância andam
 
 ## Leia também
 
-- [Paleteira elétrica: 1.500 ou 2.000 kg? Como escolher](/blog/paleteira-eletrica-1500-ou-2000-kg)
 - [Tipos de empilhadeira: qual usar em cada operação](/blog/tipos-de-empilhadeira)
 - [Bateria de lítio ou chumbo-ácido nas empilhadeiras](/blog/bateria-litio-vs-chumbo-acido-empilhadeiras)

@@ -9,6 +9,9 @@ import FAQ from '@/components/FAQ'
 import Contact from '@/components/Contact'
 import { allProducts, productsOfType, TYPE_PAGES } from '@/lib/catalog'
 import { servicesSchema } from '../additional-schemas'
+import { homeOpenGraph } from '../metadata'
+
+export const metadata = { openGraph: homeOpenGraph }
 
 const categories = TYPE_PAGES.map((type) => ({
   label: type.short,

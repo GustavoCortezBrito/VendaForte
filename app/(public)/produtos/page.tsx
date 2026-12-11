@@ -20,13 +20,18 @@ const pageNumber = (raw: string | undefined) => {
 export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
   const current = Math.min(pageNumber((await searchParams).pagina), totalPages)
   const suffix = current > 1 ? ` (página ${current})` : ''
+  // Cada página da lista tem canônica própria: a página 2 não é cópia da 1
+  const canonical = current > 1 ? `/produtos?pagina=${current}` : '/produtos'
   return {
     title: { absolute: `Catálogo EP: ${allProducts.length} empilhadeiras e paleteiras${suffix} | Venda Forte` },
     description:
       'Catálogo EP Equipment: empilhadeiras contrabalançadas, retráteis e patoladas, paleteiras, selecionadoras e rebocadores. Veja a ficha técnica e peça cotação.',
-    // Cada página da lista tem canônica própria: a página 2 não é cópia da 1
-    alternates: { canonical: current > 1 ? `/produtos?pagina=${current}` : '/produtos' },
+    alternates: { canonical },
     openGraph: {
+      type: 'website',
+      locale: 'pt_BR',
+      url: canonical,
+      siteName: 'Grupo Venda Forte',
       title: 'Catálogo de Produtos EP Equipment | VendaForte',
       description:
         'Empilhadeiras elétricas, paleteiras, patoladas, retráteis e equipamentos industriais EP Equipment, com ficha técnica de cada modelo.',

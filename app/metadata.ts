@@ -104,6 +104,28 @@ export const metadata: Metadata = {
   }
 };
 
+/**
+ * Open Graph da página inicial, com uma imagem só. O do layout raiz (acima) segue
+ * com duas porque a /promo o herda e não deve mudar sem pedido.
+ */
+export const homeOpenGraph: NonNullable<Metadata['openGraph']> = {
+  type: 'website',
+  locale: 'pt_BR',
+  url: siteUrl,
+  siteName,
+  title: siteTitle,
+  description: siteDescription,
+  images: [
+    {
+      url: `${siteUrl}/sede.png`,
+      width: 1200,
+      height: 630,
+      alt: `Empilhadeiras e Equipamentos - ${siteName}`,
+      type: 'image/png',
+    },
+  ],
+};
+
 // Schema.org JSON-LD para SEO de IA
 export const jsonLdOrganization = {
   '@context': 'https://schema.org',

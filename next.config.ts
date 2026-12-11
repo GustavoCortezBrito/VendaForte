@@ -13,7 +13,20 @@ const nextConfig: NextConfig = {
   // ASSET_VERSION em components/promo/promo.config.ts.
   async headers() {
     const immutable = [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }];
+    // Proteção básica em todas as respostas. O CSP só impede o site de ser aberto dentro
+    // de outro site e limita <base>/<object>; não restringe scripts (GA, Supabase, catálogo
+    // da EP), que precisariam de lista própria testada antes de entrar.
+    const security = [
+      { key: "X-Content-Type-Options", value: "nosniff" },
+      { key: "X-Frame-Options", value: "SAMEORIGIN" },
+      { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+      {
+        key: "Content-Security-Policy",
+        value: "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+      },
+    ];
     return [
+      { source: "/(.*)", headers: security },
       { source: "/promo/:dir(giro|movimento-efl302b3|revelacao-f4)/:path*", headers: immutable },
       ...PROMO_VIDEOS.flatMap((name) => [
         { source: `/promo/${name}.mp4`, headers: immutable },

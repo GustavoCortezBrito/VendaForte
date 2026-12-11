@@ -11,6 +11,8 @@ export const metadata: Metadata = {
     description: 'Dealer EP Equipment em Chapecó e Joinville. Empilhadeiras elétricas, assistência técnica e peças originais no Sul do Brasil e SP.',
     type: 'website',
     locale: 'pt_BR',
+    url: '/sobre',
+    siteName: 'Grupo Venda Forte',
     images: [{ url: `${SITE_URL}/sede.png`, width: 1200, height: 630, alt: 'Grupo Venda Forte, matriz em Chapecó' }],
   },
   alternates: {
