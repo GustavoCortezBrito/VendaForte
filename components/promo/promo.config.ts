@@ -52,6 +52,21 @@ export const PROMO_NAV = [
   { href: "#faq", label: "FAQ" },
 ] as const;
 
+export type PromoNavItem = { href: string; label: string };
+
+/**
+ * Menu das páginas de cada máquina (/promo/ds3, /promo/efl302b3, /promo/f4). Elas não têm as âncoras
+ * das outras máquinas, então o menu leva às outras páginas; cotação e FAQ estão em todas.
+ */
+export const PRODUCT_PAGE_NAV: readonly PromoNavItem[] = [
+  { href: "/promo", label: "Campanha" },
+  { href: "/promo/ds3", label: "DS3" },
+  { href: "/promo/efl302b3", label: "EFL302 B3" },
+  { href: "/promo/f4", label: "F4" },
+  { href: "#cotacao", label: "Cotação" },
+  { href: "#faq", label: "FAQ" },
+];
+
 /** Site principal. A LP roda num subdomínio próprio, então o link é absoluto. */
 export const MAIN_SITE_URL = "https://www.grupovendaforte.com";
 
@@ -385,6 +400,22 @@ export const PRODUCT_MOTION: Record<MotionProductId, ProductMotion> = {
     line: "1.500 kg · 120 kg de peso · lítio 24 V",
   },
 };
+
+/**
+ * Giro de 360° da EFL302 B3 (Seedance 2.5, 10 s, 11/12/2026), só na página /promo/efl302b3; a /promo
+ * segue com a chegada de perfil. O vídeo de reserva (movimento reduzido, tela baixa) ainda é o da
+ * chegada: o giro saiu em HEVC e falta convertê-lo para H.264 (ffmpeg).
+ */
+export const EFL302B3_GIRO: ProductMotion = {
+  sequence: frameSequence("giro-efl302b3", 241),
+  video: PRODUCT_MOTION.efl302b3.video,
+  label: "Empilhadeira EP EFL302 B3 girando 360 graus",
+  line: PRODUCT_MOTION.efl302b3.line,
+};
+
+/** Animações extras, pedidas por nome (as configurações têm funções e não passam do servidor ao navegador). */
+export const EXTRA_MOTION = { "efl302b3-giro": EFL302B3_GIRO } as const;
+export type ExtraMotionId = keyof typeof EXTRA_MOTION;
 
 export interface ProductPhoto {
   src: string;

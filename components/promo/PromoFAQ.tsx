@@ -16,7 +16,7 @@ import { EASE_OUT, Eyebrow, Reveal, TITLE, WhatsAppLink } from "./ui";
  */
 
 const TOPICS = ["DS3", "EFL302 B3", "F4", "Compra e suporte"] as const;
-type Topic = (typeof TOPICS)[number];
+export type Topic = (typeof TOPICS)[number];
 
 interface FAQItem {
   topic: Topic;
@@ -149,9 +149,12 @@ const faqJsonLd = {
 
 const QUESTION_URL = whatsappUrl("Olá! Tenho uma dúvida sobre os equipamentos da campanha promocional.");
 
-export default function PromoFAQ() {
-  const [topic, setTopic] = useState<Topic>(TOPICS[0]);
-  const [open, setOpen] = useState<string | null>(FAQS[0].question);
+/** `initialTopic` abre o FAQ no assunto da página de cada máquina; na /promo abre na DS3, como sempre. */
+export default function PromoFAQ({ initialTopic = TOPICS[0] }: { initialTopic?: Topic }) {
+  const [topic, setTopic] = useState<Topic>(initialTopic);
+  const [open, setOpen] = useState<string | null>(
+    FAQS.find((faq) => faq.topic === initialTopic)?.question ?? null
+  );
 
   const visible = FAQS.filter((faq) => faq.topic === topic);
 

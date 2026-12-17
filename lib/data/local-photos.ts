@@ -5,7 +5,8 @@
 export const LOCAL_PHOTOS: Record<string, string[]> = {
   'f4': ["/fotos/produtos/f4/01.webp","/fotos/produtos/f4/02.webp","/fotos/produtos/f4/03.webp","/fotos/produtos/f4/04.webp","/fotos/produtos/f4/05.webp","/fotos/produtos/f4/06.webp"],
   'f4-201': ["/fotos/produtos/f4-201/01.webp","/fotos/produtos/f4-201/02.webp","/fotos/produtos/f4-201/03.webp","/fotos/produtos/f4-201/04.webp"],
-  'ds3': ["/fotos/produtos/ds3/01.webp","/fotos/produtos/ds3/02.webp","/fotos/produtos/ds3/03.webp"],
+  // 04 a 06: fotos da equipe de 03/12/2025 (pasta do Drive de 11/12/2026)
+  'ds3': ["/fotos/produtos/ds3/01.webp","/fotos/produtos/ds3/02.webp","/fotos/produtos/ds3/03.webp","/fotos/produtos/ds3/04.webp","/fotos/produtos/ds3/05.webp","/fotos/produtos/ds3/06.webp"],
   'efl302b3': ["/fotos/produtos/efl302b3/01.webp","/fotos/produtos/efl302b3/02.webp","/fotos/produtos/efl302b3/03.webp","/fotos/produtos/efl302b3/04.webp","/fotos/produtos/efl302b3/05.webp","/fotos/produtos/efl302b3/06.webp"],
   'esl122': ["/fotos/produtos/esl122/01.webp","/fotos/produtos/esl122/02.webp","/fotos/produtos/esl122/03.webp","/fotos/produtos/esl122/04.webp"],
   'wsa161': ["/fotos/produtos/wsa161/01.webp","/fotos/produtos/wsa161/02.webp","/fotos/produtos/wsa161/03.webp","/fotos/produtos/wsa161/04.webp","/fotos/produtos/wsa161/05.webp","/fotos/produtos/wsa161/06.webp"],

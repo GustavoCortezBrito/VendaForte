@@ -46,6 +46,8 @@ interface Props {
   initialPage?: number
   /** Conteúdo gerado no servidor (links dos tipos), mostrado no fim da página. */
   children?: ReactNode
+  /** Faixa da campanha e das ofertas, montada no servidor e mostrada logo abaixo do título. */
+  campaign?: ReactNode
 }
 
 const ITEMS_PER_PAGE = 12
@@ -60,7 +62,7 @@ const CATEGORIES_CONFIG = [
   { id: 'Equipamentos Especiais & VNA', label: 'Outros (VNA & Especiais)', icon: Cog },
 ]
 
-export default function ForkliftsCatalogClient({ initialProducts, initialPage = 1, children }: Props) {
+export default function ForkliftsCatalogClient({ initialProducts, initialPage = 1, children, campaign }: Props) {
   const [activeLightboxProduct, setActiveLightboxProduct] = useState<CatalogItem | null>(null)
   const [search, setSearch] = useState('')
   const [categoryFilter, setCategoryFilter] = useState('all')
@@ -298,6 +300,8 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
         lead={<p>Explore {initialProducts.length} modelos de empilhadeiras elétricas, paleteiras, stackers, retráteis e equipamentos para intralogística.</p>}
       />
 
+      {campaign}
+
       {/* STICKY TOOLBAR (Categories & Search Bar that follow on scroll) */}
       {/* No celular a barra (categorias + busca) tem 120 px: fixa, tomaria um quarto da tela; só fixa a partir do tablet */}
       <div className="z-30 border-b border-white/10 bg-ink/95 backdrop-blur-md md:sticky md:top-20">
@@ -371,9 +375,10 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
           {/* Quick Search Box inside Sticky Bar */}
           <div className="w-full md:w-72 lg:w-80 shrink-0 relative">
             <div className="relative">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-ink-muted" size={15} />
+              <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-ink-muted" size={15} aria-hidden="true" />
               <input
-                type="text"
+                type="search"
+                aria-label="Buscar modelo"
                 placeholder="Buscar modelo (ex: F4, DS3, EFL302B3)..."
                 value={search}
                 onChange={e => setSearch(e.target.value)}
@@ -384,8 +389,9 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                   onClick={() => setSearch('')}
                   className="absolute right-2.5 top-1/2 -translate-y-1/2 text-ink-muted hover:text-white p-0.5 rounded-full"
                   title="Limpar busca"
+                  aria-label="Limpar busca"
                 >
-                  <X size={14} />
+                  <X size={14} aria-hidden="true" />
                 </button>
               )}
             </div>
@@ -424,6 +430,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
               </label>
               <select
                 value={categoryFilter}
+                aria-label="Categoria"
                 onChange={e => setCategoryFilter(e.target.value)}
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-xs text-white font-medium focus:outline-none focus:border-red-600 focus:bg-white/10 transition"
               >
@@ -444,6 +451,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
               </label>
               <select
                 value={rangeFilter}
+                aria-label="Linha ou série"
                 onChange={e => setRangeFilter(e.target.value)}
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-xs text-white font-medium focus:outline-none focus:border-red-600 focus:bg-white/10 transition"
               >
@@ -463,6 +471,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
               </label>
               <select
                 value={capacityFilter}
+                aria-label="Capacidade de carga"
                 onChange={e => setCapacityFilter(e.target.value)}
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-xs text-white font-medium focus:outline-none focus:border-red-600 focus:bg-white/10 transition"
               >
@@ -482,6 +491,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
               </label>
               <select
                 value={liftHeightFilter}
+                aria-label="Elevação máxima"
                 onChange={e => setLiftHeightFilter(e.target.value)}
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-xs text-white font-medium focus:outline-none focus:border-red-600 focus:bg-white/10 transition"
               >
@@ -500,6 +510,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
               </label>
               <select
                 value={voltageFilter}
+                aria-label="Bateria e voltagem"
                 onChange={e => setVoltageFilter(e.target.value)}
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-xs text-white font-medium focus:outline-none focus:border-red-600 focus:bg-white/10 transition"
               >
@@ -604,11 +615,12 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                           Reset
                         </button>
                       )}
-                      <button 
+                      <button
                         onClick={() => setShowMobileFilters(false)}
+                        aria-label="Fechar filtros"
                         className="text-ink-muted hover:text-white p-1"
                       >
-                        <X size={16} />
+                        <X size={16} aria-hidden="true" />
                       </button>
                     </div>
                   </div>
@@ -618,6 +630,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                       <label className="block text-[11px] font-bold text-neutral-300 mb-1">Categoria</label>
                       <select
                         value={categoryFilter}
+                        aria-label="Categoria"
                         onChange={e => setCategoryFilter(e.target.value)}
                         className="w-full bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 text-xs text-white"
                       >
@@ -635,6 +648,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                       <label className="block text-[11px] font-bold text-neutral-300 mb-1">Linha / Série</label>
                       <select
                         value={rangeFilter}
+                        aria-label="Linha ou série"
                         onChange={e => setRangeFilter(e.target.value)}
                         className="w-full bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 text-xs text-white"
                       >
@@ -651,6 +665,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                       <label className="block text-[11px] font-bold text-neutral-300 mb-1">Capacidade</label>
                       <select
                         value={capacityFilter}
+                        aria-label="Capacidade de carga"
                         onChange={e => setCapacityFilter(e.target.value)}
                         className="w-full bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 text-xs text-white"
                       >
@@ -667,6 +682,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                       <label className="block text-[11px] font-bold text-neutral-300 mb-1">Elevação</label>
                       <select
                         value={liftHeightFilter}
+                        aria-label="Elevação máxima"
                         onChange={e => setLiftHeightFilter(e.target.value)}
                         className="w-full bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 text-xs text-white"
                       >
@@ -682,6 +698,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                       <label className="block text-[11px] font-bold text-neutral-300 mb-1">Voltagem</label>
                       <select
                         value={voltageFilter}
+                        aria-label="Bateria e voltagem"
                         onChange={e => setVoltageFilter(e.target.value)}
                         className="w-full bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 text-xs text-white"
                       >
@@ -844,7 +861,8 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
 
                           <button
                             onClick={() => handleWhatsAppQuote(product.title)}
-                            className="py-2.5 px-3 rounded-full bg-green-600 hover:bg-green-500 text-white font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors text-center"
+                            aria-label={`Cotação da ${product.title} pelo WhatsApp`}
+                            className="py-2.5 px-3 rounded-full bg-green-700 hover:bg-green-600 text-white font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors text-center"
                           >
                             <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 fill-current" fill="currentColor">
                               <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>

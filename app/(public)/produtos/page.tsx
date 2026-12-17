@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import ForkliftsCatalogClient from '@/components/ForkliftsCatalogClient'
+import CampaignStrip from '@/components/site/CampaignStrip'
 import { TYPE_PAGES, allProducts, productsOfType, toCatalogItem } from '@/lib/catalog'
 
 const ITEMS_PER_PAGE = 12
@@ -45,7 +46,11 @@ export default async function ProdutosPage({ searchParams }: Props) {
   if (requested > totalPages) notFound()
 
   return (
-    <ForkliftsCatalogClient initialProducts={allProducts.map(toCatalogItem)} initialPage={requested}>
+    <ForkliftsCatalogClient
+      initialProducts={allProducts.map(toCatalogItem)}
+      initialPage={requested}
+      campaign={<CampaignStrip />}
+    >
       {/* Links por tipo, no HTML do servidor: levam a todas as fichas, com ou sem JavaScript */}
       <section aria-labelledby="por-tipo" className="mx-auto mt-14 max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 id="por-tipo" className="text-xl font-bold tracking-tight text-white">

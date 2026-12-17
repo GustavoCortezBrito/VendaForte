@@ -69,13 +69,14 @@ function maskPhone(raw: string): string {
   return `(${digits.slice(0, 2)}) ${digits.slice(2, 7)}-${digits.slice(7)}`;
 }
 
-export default function PromoQuoteForm() {
+/** `initialModel` vem marcado nas páginas de cada máquina; na /promo abre na DS3, como sempre. */
+export default function PromoQuoteForm({ initialModel = "ds3" }: { initialModel?: PromoProductId }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [company, setCompany] = useState("");
   const [city, setCity] = useState("");
-  const [model, setModel] = useState<PromoProductId>("ds3");
+  const [model, setModel] = useState<PromoProductId>(initialModel);
   const [quantity, setQuantity] = useState<Quantity>(QUANTITIES[0]);
   const [deadline, setDeadline] = useState<Deadline>(DEADLINES[0]);
   const [notes, setNotes] = useState("");

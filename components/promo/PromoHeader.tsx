@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { Menu, MessageCircle, X } from "lucide-react";
-import { HERO_ID, PROMO_NAV, WHATSAPP_GENERAL_MESSAGE, whatsappUrl } from "./promo.config";
+import { HERO_ID, PROMO_NAV, WHATSAPP_GENERAL_MESSAGE, whatsappUrl, type PromoNavItem } from "./promo.config";
 import { EASE_OUT } from "./ui";
 
 /**
@@ -18,7 +18,8 @@ import { EASE_OUT } from "./ui";
  * Especificação: docs/promo/00-header.md
  */
 
-export default function PromoHeader() {
+/** `nav` só muda nas páginas de cada máquina; a /promo usa o menu de sempre. */
+export default function PromoHeader({ nav = PROMO_NAV }: { nav?: readonly PromoNavItem[] }) {
   const [overHero, setOverHero] = useState(true);
   const [active, setActive] = useState<string | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -31,7 +32,7 @@ export default function PromoHeader() {
     const update = () => {
       // Seção do menu que cruza o meio da tela; fora delas, nenhuma fica marcada
       const middle = window.innerHeight / 2;
-      const current = PROMO_NAV.find(({ href }) => {
+      const current = nav.find(({ href }) => {
         const rect = document.getElementById(href.slice(1))?.getBoundingClientRect();
         return rect ? rect.top <= middle && rect.bottom >= middle : false;
       });
@@ -57,7 +58,7 @@ export default function PromoHeader() {
       window.removeEventListener("scroll", update);
       observer.disconnect();
     };
-  }, []);
+  }, [nav]);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -99,7 +100,7 @@ export default function PromoHeader() {
             </Link>
 
             <nav aria-label="Seções da campanha" className="hidden items-center lg:flex">
-              {PROMO_NAV.map((item) => {
+              {nav.map((item) => {
                 const isActive = active === item.href;
                 return (
                   <a
@@ -165,7 +166,7 @@ export default function PromoHeader() {
                 className="overflow-hidden lg:hidden"
               >
                 <ul className="border-t border-white/10 px-2 pb-2 pt-2">
-                  {PROMO_NAV.map((item) => (
+                  {nav.map((item) => (
                     <li key={item.href}>
                       <a
                         href={item.href}

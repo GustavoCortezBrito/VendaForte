@@ -25,6 +25,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: baseUrl, changeFrequency: 'weekly', priority: 1.0 },
     { url: `${baseUrl}/produtos`, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/promo`, changeFrequency: 'weekly', priority: 0.9 },
+    // Uma página por máquina da campanha (app/promo/(produto))
+    ...['ds3', 'efl302b3', 'f4'].map((slug) => ({ url: `${baseUrl}/promo/${slug}`, changeFrequency: 'weekly' as const, priority: 0.8 })),
     { url: `${baseUrl}/blog`, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/sobre`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/privacidade`, changeFrequency: 'yearly', priority: 0.3 },

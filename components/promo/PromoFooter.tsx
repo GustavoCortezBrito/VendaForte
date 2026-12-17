@@ -11,6 +11,7 @@ import {
   WHATSAPP_DISPLAY,
   WHATSAPP_GENERAL_MESSAGE,
   whatsappUrl,
+  type PromoNavItem,
 } from "./promo.config";
 import { WhatsAppLink } from "./ui";
 
@@ -29,9 +30,14 @@ const FOOTER_LABELS: Record<string, string> = {
   "#economia": "Economia com lítio",
   "#cotacao": "Formulário de cotação",
   "#faq": "Perguntas frequentes",
+  "/promo": "Todas as máquinas da campanha",
+  "/promo/ds3": "Empilhadeira EP DS3",
+  "/promo/efl302b3": "Empilhadeira EP EFL302 B3",
+  "/promo/f4": "Paleteira EP F4",
 };
 
-const FOOTER_NAV = PROMO_NAV.map((item) => ({ ...item, label: FOOTER_LABELS[item.href] ?? item.label }));
+const footerNav = (nav: readonly PromoNavItem[]) =>
+  nav.map((item) => ({ ...item, label: FOOTER_LABELS[item.href] ?? item.label }));
 
 const LINK_CLASS = "transition-colors hover:text-white";
 
@@ -68,7 +74,9 @@ function Column({ title, children, className = "" }: { title: string; children: 
   );
 }
 
-export default function PromoFooter() {
+/** `nav` só muda nas páginas de cada máquina; a /promo usa o menu de sempre. */
+export default function PromoFooter({ nav = PROMO_NAV }: { nav?: readonly PromoNavItem[] }) {
+  const links = footerNav(nav);
   return (
     <footer className="border-t border-white/[0.06] bg-ink pb-28 md:pb-0">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -138,7 +146,7 @@ export default function PromoFooter() {
           </div>
 
           <Column title="Campanha" className="lg:col-span-3">
-            {FOOTER_NAV.map((item) => (
+            {links.map((item) => (
               <li key={item.href}>
                 <a href={item.href} className={LINK_CLASS}>
                   {item.label}

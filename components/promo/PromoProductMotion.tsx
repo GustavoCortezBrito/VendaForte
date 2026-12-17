@@ -8,7 +8,10 @@ import {
   PRODUCT_MOTION,
   PRODUCTS,
   STAGE_MIN_HEIGHT,
+  EXTRA_MOTION,
+  type ExtraMotionId,
   type MotionProductId,
+  type ProductMotion,
 } from "./promo.config";
 import {
   FEATHER_STYLE,
@@ -31,10 +34,18 @@ import {
 // Segura o primeiro quadro no começo e o último no fim do palco.
 const TIMELINE_PROGRESS = [0, 0.06, 0.86, 1];
 
-export default function PromoProductMotion({ productId }: { productId: MotionProductId }) {
+/** `motionId` troca a animação (o giro da EFL302 B3 na página dela); sem ele, a da /promo. */
+export default function PromoProductMotion({
+  productId,
+  motionId,
+}: {
+  productId: MotionProductId;
+  motionId?: ExtraMotionId;
+}) {
   const prefersReducedMotion = useReducedMotion();
   const mounted = useMounted();
   const tallEnough = useMediaQuery(STAGE_MIN_HEIGHT);
+  const config = motionId ? EXTRA_MOTION[motionId] : PRODUCT_MOTION[productId];
 
   // Só depois da montagem: no servidor sai o vídeo, que também é a saída de
   // quem pediu movimento reduzido, economiza dados ou está em tela muito baixa.
@@ -42,12 +53,16 @@ export default function PromoProductMotion({ productId }: { productId: MotionPro
 
   // Cada variante tem o próprio ref e o próprio useScroll, para o scroll nunca
   // ficar medindo a seção desmontada na troca de variante.
-  return stageEnabled ? <Stage productId={productId} /> : <PlayOnce productId={productId} />;
+  return stageEnabled ? (
+    <Stage productId={productId} config={config} />
+  ) : (
+    <PlayOnce productId={productId} config={config} />
+  );
 }
 
-function Stage({ productId }: { productId: MotionProductId }) {
+function Stage({ productId, config }: { productId: MotionProductId; config: ProductMotion }) {
   const product = PRODUCTS[productId];
-  const { sequence, label, line } = PRODUCT_MOTION[productId];
+  const { sequence, label, line } = config;
   const lastFrame = sequence.frames - 1;
 
   const wrapperRef = useRef<HTMLElement>(null);
@@ -113,9 +128,9 @@ function Stage({ productId }: { productId: MotionProductId }) {
 }
 
 /** Mobile: toca o vídeo uma única vez quando ele entra na tela e para no último quadro. */
-function PlayOnce({ productId }: { productId: MotionProductId }) {
+function PlayOnce({ productId, config }: { productId: MotionProductId; config: ProductMotion }) {
   const product = PRODUCTS[productId];
-  const { sequence, video, label, line } = PRODUCT_MOTION[productId];
+  const { sequence, video, label, line } = config;
   const lastFrame = sequence.frames - 1;
 
   const ref = useRef<HTMLVideoElement>(null);

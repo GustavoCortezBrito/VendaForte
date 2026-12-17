@@ -27,7 +27,7 @@ const nextConfig: NextConfig = {
     ];
     return [
       { source: "/(.*)", headers: security },
-      { source: "/promo/:dir(giro|movimento-efl302b3|revelacao-f4)/:path*", headers: immutable },
+      { source: "/promo/:dir(giro|giro-efl302b3|movimento-efl302b3|revelacao-f4)/:path*", headers: immutable },
       ...PROMO_VIDEOS.flatMap((name) => [
         { source: `/promo/${name}.mp4`, headers: immutable },
         { source: `/promo/${name}-av1.mp4`, headers: immutable },
