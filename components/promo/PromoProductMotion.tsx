@@ -34,7 +34,7 @@ import {
 // Segura o primeiro quadro no começo e o último no fim do palco.
 const TIMELINE_PROGRESS = [0, 0.06, 0.86, 1];
 
-/** `motionId` troca a animação (o giro da EFL302 B3 na página dela); sem ele, a da /promo. */
+/** `motionId` troca a animação (a revelação nova da F4 na página dela); sem ele, a da /promo. */
 export default function PromoProductMotion({
   productId,
   motionId,

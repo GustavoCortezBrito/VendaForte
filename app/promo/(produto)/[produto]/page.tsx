@@ -5,6 +5,7 @@ import PromoCloseUp from "@/components/promo/PromoCloseUp";
 import PromoHighlights from "@/components/promo/PromoHighlights";
 import PromoProductMotion from "@/components/promo/PromoProductMotion";
 import PromoProductDetails from "@/components/promo/PromoProductDetails";
+import PromoParts from "@/components/promo/PromoParts";
 import PromoDS3Highlight from "@/components/promo/PromoDS3Highlight";
 import PromoQuoteForm from "@/components/promo/PromoQuoteForm";
 import PromoFAQ, { type Topic } from "@/components/promo/PromoFAQ";
@@ -99,9 +100,10 @@ export default async function PromoProductPage({ params }: Props) {
             {product.name}: {product.tagline.toLowerCase()}
           </h1>
           <div id={HERO_ID} data-hero="stage">
-            {/* EFL302 B3: giro de 360° como o da DS3; F4: a revelação da /promo */}
-            <PromoProductMotion productId={produto} motionId={produto === "efl302b3" ? "efl302b3-giro" : undefined} />
+            {/* Chegada da B3 e revelação da F4 refeitas a partir das renderizações oficiais da EP */}
+            <PromoProductMotion productId={produto} motionId={produto === "f4" ? "f4-revelacao-v2" : "efl302b3-chegada-v2"} />
           </div>
+          <PromoParts productId={produto} />
           <PromoProductDetails productId={produto} />
         </>
       )}

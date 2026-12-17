@@ -88,7 +88,7 @@ const FAQS: FAQItem[] = [
     topic: "F4",
     question: "Dá para trocar a bateria da F4 durante o turno?",
     answer:
-      "Sim. A bateria de lítio de 24 V / 20 Ah é removível e pesa só 5 kg, e a F4 aceita até duas baterias para estender a autonomia. O carregador é de 5 A.",
+      "Sim. A bateria de lítio de 24 V / 20 Ah é removível e pesa só 5 kg. A F4 leva duas baterias no padrão e até quatro como opcional, para estender a autonomia. O carregador é de 5 A.",
   },
   {
     topic: "F4",
@@ -100,7 +100,7 @@ const FAQS: FAQItem[] = [
     topic: "F4",
     question: "Em que tipo de operação a F4 se encaixa?",
     answer:
-      "Varejo, armazéns e centros de transporte, em manuseio ocasional e operações gerais. Com 120 kg, largura de 560 ou 685 mm e raio de giro de 1.360 mm, circula bem em corredores estreitos. Vence rampas de 6% com carga e 16% sem carga.",
+      "Varejo, armazéns e centros de transporte, em manuseio ocasional e operações gerais. Com 120 kg, largura de 590 ou 695 mm e raio de giro de 1.360 mm, circula bem em corredores estreitos. Vence rampas de 6% com carga e 16% sem carga.",
   },
   {
     topic: "F4",

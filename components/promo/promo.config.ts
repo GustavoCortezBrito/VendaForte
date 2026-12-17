@@ -402,20 +402,154 @@ export const PRODUCT_MOTION: Record<MotionProductId, ProductMotion> = {
 };
 
 /**
- * Giro de 360° da EFL302 B3 (Seedance 2.5, 10 s, 11/12/2026), só na página /promo/efl302b3; a /promo
- * segue com a chegada de perfil. O vídeo de reserva (movimento reduzido, tela baixa) ainda é o da
- * chegada: o giro saiu em HEVC e falta convertê-lo para H.264 (ffmpeg).
+ * Revelação da F4 refeita em 17/12/2026 (Seedance 2.5, 10 s): o primeiro e o último quadro são a
+ * renderização oficial da EP (F4/2.png), então a máquina sai com os dois garfos e as proporções reais.
+ * Por enquanto só na página /promo/f4; a /promo segue com a revelação antiga.
  */
-export const EFL302B3_GIRO: ProductMotion = {
-  sequence: frameSequence("giro-efl302b3", 241),
-  video: PRODUCT_MOTION.efl302b3.video,
-  label: "Empilhadeira EP EFL302 B3 girando 360 graus",
+export const F4_REVELACAO_V2: ProductMotion = {
+  sequence: frameSequence("revelacao-f4-v2", 241),
+  video: promoVideo("f4-revelacao-v2", { av1: false }),
+  label: PRODUCT_MOTION.f4.label,
+  line: PRODUCT_MOTION.f4.line,
+};
+
+/**
+ * Chegada da EFL302 B3 refeita em 17/12/2026 (Seedance 2.5, 10 s): ela entra rodando de perfil e para
+ * na posição da renderização oficial da EP (EFL303B3 (8).png), maior que na chegada antiga. Só na
+ * página /promo/efl302b3; a /promo segue com a chegada antiga.
+ */
+export const EFL302B3_CHEGADA_V2: ProductMotion = {
+  sequence: frameSequence("movimento-efl302b3-v2", 241),
+  video: promoVideo("efl302b3-movimento-v2", { av1: false }),
+  label: PRODUCT_MOTION.efl302b3.label,
   line: PRODUCT_MOTION.efl302b3.line,
 };
 
 /** Animações extras, pedidas por nome (as configurações têm funções e não passam do servidor ao navegador). */
-export const EXTRA_MOTION = { "efl302b3-giro": EFL302B3_GIRO } as const;
+export const EXTRA_MOTION = {
+  "f4-revelacao-v2": F4_REVELACAO_V2,
+  "efl302b3-chegada-v2": EFL302B3_CHEGADA_V2,
+} as const;
 export type ExtraMotionId = keyof typeof EXTRA_MOTION;
+
+/* -------------------------------------------------------------------------- */
+/* Peças da EFL302 B3 e da F4 (seção "por dentro" das páginas de cada máquina) */
+/* -------------------------------------------------------------------------- */
+
+/**
+ * Vistas das renderizações oficiais da EP, todas na mesma escala (quadro 1600 × 1280, fundo
+ * transparente), em /promo/partes/<máquina>/<vista>.webp. Posições em % do quadro.
+ */
+export interface PartPoint {
+  title: string;
+  /** Só dados da ficha da EP ou do FAQ aprovado da campanha. */
+  description: string;
+  /** Vista para onde a máquina "gira" quando a peça é escolhida. */
+  view: string;
+  /** Onde a peça está em cada vista em que aparece: [x %, y %]. */
+  spots: Record<string, [number, number]>;
+}
+
+export interface PartsConfig {
+  /** Vistas na ordem do giro, em volta da máquina. A primeira é a de abertura. */
+  views: string[];
+  /** Vistas fora do giro (a explodida da F4), mostradas só pela peça que as usa. */
+  extraViews?: string[];
+  alt: Record<string, string>;
+  points: PartPoint[];
+}
+
+export const PARTS: Record<MotionProductId, PartsConfig> = {
+  efl302b3: {
+    views: ["3", "6", "11", "7", "10", "8", "2", "5"],
+    alt: {
+      "3": "EP EFL302 B3 em três quartos pela frente",
+      "6": "EP EFL302 B3 de lado, com os garfos à esquerda",
+      "11": "EP EFL302 B3 em três quartos por trás",
+      "7": "EP EFL302 B3 de trás, com o contrapeso",
+      "10": "EP EFL302 B3 em três quartos por trás, do outro lado",
+      "8": "EP EFL302 B3 de lado, com os garfos à direita",
+      "2": "EP EFL302 B3 em três quartos pela frente, do outro lado",
+      "5": "EP EFL302 B3 de frente, com o mastro e os garfos",
+    },
+    points: [
+      {
+        title: "Mastro",
+        description: "Elevação de 3 a 6 metros conforme a configuração, com inclinação de 6° para a frente e 10° para trás. Sobe a 0,29 m/s com carga.",
+        view: "5",
+        spots: { "3": [47, 36], "5": [48.5, 38] },
+      },
+      {
+        title: "Posto do operador",
+        description: "Teto de proteção a 2,18 m do chão, assento a 1,13 m, volante ajustável e direção hidráulica.",
+        view: "6",
+        spots: { "3": [63, 42], "6": [68, 53] },
+      },
+      {
+        title: "Bateria de lítio 80 V",
+        description: "80 V, com 205 Ah ou 280 Ah, instalada na parte de baixo para dar mais estabilidade. Carregador de 35 A ou 60 A.",
+        view: "8",
+        spots: { "3": [70, 53], "8": [28.5, 60] },
+      },
+      {
+        title: "Pneus pneumáticos",
+        description: "Pneus grandes e 150 mm de vão livre ao solo, para pátio e piso irregular. Proteção contra água IPX4.",
+        view: "6",
+        spots: { "3": [54, 73], "6": [41, 79] },
+      },
+      {
+        title: "Contrapeso",
+        description: "O contrapeso traseiro equilibra as 3 toneladas nos garfos. A máquina pesa 4.100 kg e gira num raio de 2.437 mm.",
+        view: "7",
+        spots: { "3": [79, 54], "7": [50, 63] },
+      },
+    ],
+  },
+  f4: {
+    views: ["2", "3", "4", "5", "6"],
+    extraViews: ["1"],
+    alt: {
+      "2": "EP F4 em três quartos pela frente",
+      "3": "EP F4 de frente, com o timão",
+      "4": "EP F4 em três quartos, do outro lado",
+      "5": "EP F4 de lado, com os garfos e as rodas",
+      "6": "EP F4 vista de cima, com os dois garfos",
+      "1": "EP F4 com as duas baterias de lítio fora da máquina",
+    },
+    points: [
+      {
+        title: "Timão de comando",
+        description: "Comandos de tração e elevação no timão, direção mecânica e freio eletromagnético.",
+        view: "3",
+        spots: { "2": [72.5, 25], "3": [49.5, 25] },
+      },
+      {
+        title: "Bateria de lítio removível",
+        description: "24 V / 20 Ah, pesa só 5 kg e sai da máquina para trocar no turno. Duas baterias no padrão e até quatro como opcional; carregador de 5 A.",
+        view: "1",
+        spots: { "2": [57, 61], "1": [22, 50] },
+      },
+      {
+        title: "Garfos",
+        description: "55 × 150 × 1.150 mm. Sobem 105 mm, o suficiente para tirar o pallet do piso com até 1.500 kg.",
+        view: "6",
+        spots: { "2": [36, 82], "6": [30, 58] },
+      },
+      {
+        title: "Rodas de poliuretano",
+        description: "Roda de tração de 210 × 70 mm e roletes de 80 × 60 mm nos garfos. Vence rampa de 6% com carga e 16% sem carga.",
+        view: "5",
+        spots: { "2": [70, 87], "5": [24, 87] },
+      },
+      {
+        title: "Chassi compacto",
+        description: "1.550 mm de comprimento, 590 mm de largura (695 mm na versão larga) e 120 kg, com raio de giro de 1.360 mm para docas, caminhões e corredores.",
+        view: "4",
+        spots: { "2": [66, 66], "4": [40, 66] },
+      },
+    ],
+  },
+};
 
 export interface ProductPhoto {
   src: string;

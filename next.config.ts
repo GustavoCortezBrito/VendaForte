@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 /** Arquivos das animações da campanha, versionados na URL por ASSET_VERSION (promo.config.ts). */
-const PROMO_VIDEOS = ["ds3-giro-15s", "efl302b3-movimento", "f4-revelacao"];
+const PROMO_VIDEOS = ["ds3-giro-15s", "efl302b3-movimento", "efl302b3-movimento-v2", "f4-revelacao", "f4-revelacao-v2"];
 
 const nextConfig: NextConfig = {
   // Avisa agentes de código quando houver atualização de segurança do Next.js
@@ -27,7 +27,7 @@ const nextConfig: NextConfig = {
     ];
     return [
       { source: "/(.*)", headers: security },
-      { source: "/promo/:dir(giro|giro-efl302b3|movimento-efl302b3|revelacao-f4)/:path*", headers: immutable },
+      { source: "/promo/:dir(giro|movimento-efl302b3|movimento-efl302b3-v2|revelacao-f4|revelacao-f4-v2)/:path*", headers: immutable },
       ...PROMO_VIDEOS.flatMap((name) => [
         { source: `/promo/${name}.mp4`, headers: immutable },
         { source: `/promo/${name}-av1.mp4`, headers: immutable },
