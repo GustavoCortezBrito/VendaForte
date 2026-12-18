@@ -298,7 +298,7 @@ export const PRODUCTS: Record<ProductId, PromoProduct> = {
     category: "Paleteira elétrica",
     tagline: "Compacta para o giro do dia a dia",
     capacity: "1.500 kg",
-    price: "R$ 7.900",
+    price: null,
     installment: "Consulte as formas de pagamento",
     highlights: [
       "Compacta para docas, caminhões e corredores",
