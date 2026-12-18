@@ -414,13 +414,13 @@ export const F4_REVELACAO_V2: ProductMotion = {
 };
 
 /**
- * Chegada da EFL302 B3 refeita em 17/12/2026 (Seedance 2.5, 10 s): ela entra rodando de perfil e para
- * na posição da renderização oficial da EP (EFL303B3 (8).png), maior que na chegada antiga. Só na
- * página /promo/efl302b3; a /promo segue com a chegada antiga.
+ * Chegada da EFL302 B3 refeita em 17/12/2026 (Seedance 2.5, 15 s): ela entra rodando de perfil, para na
+ * posição da renderização oficial da EP (EFL303B3 (8).png) e sobe os garfos. A escala deixa o mastro
+ * subido inteiro no quadro. Só na página /promo/efl302b3; a /promo segue com a chegada antiga.
  */
 export const EFL302B3_CHEGADA_V2: ProductMotion = {
-  sequence: frameSequence("movimento-efl302b3-v2", 241),
-  video: promoVideo("efl302b3-movimento-v2", { av1: false }),
+  sequence: frameSequence("movimento-efl302b3-v3", 324),
+  video: promoVideo("efl302b3-movimento-v3", { av1: false }),
   label: PRODUCT_MOTION.efl302b3.label,
   line: PRODUCT_MOTION.efl302b3.line,
 };
