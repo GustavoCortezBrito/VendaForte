@@ -1,12 +1,22 @@
 'use client'
 
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
+import { usePathname } from 'next/navigation'
 
 type Gtag = (command: 'event', name: string, params?: Record<string, string>) => void
+type Fbq = (command: 'track' | 'trackCustom', name: string, params?: Record<string, string>) => void
 
 const send = (name: string, params: Record<string, string>) => {
   const gtag = (window as unknown as { gtag?: Gtag }).gtag
   if (typeof gtag === 'function') gtag('event', name, { transport_type: 'beacon', ...params })
+}
+
+const sendMeta = (command: 'track' | 'trackCustom', name: string, params?: Record<string, string>) => {
+  if (window.location.pathname.startsWith('/admin')) return
+  const fbq = (window as unknown as { fbq?: Fbq }).fbq
+  if (typeof fbq !== 'function') return
+  if (params) fbq(command, name, params)
+  else fbq(command, name)
 }
 
 const isWhatsApp = (url: string) => /^https?:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\b/i.test(url)
@@ -22,6 +32,7 @@ function detectOrigem(): string {
   const campaign = params.get('utm_campaign')
   const paidClick = params.has('gclid') || params.has('gbraid') || params.has('wbraid')
   if (paidClick || (source && /google/i.test(source) && /cpc|ppc|paid/i.test(medium ?? ''))) return 'Google Ads'
+  if (source && /facebook|instagram|meta|fb|ig/i.test(source) && /cpc|ppc|paid|ads/i.test(medium ?? '')) return 'Meta Ads'
   if (source) return clip(`${[source, medium].filter(Boolean).join('/')}${campaign ? ` (${campaign})` : ''}`, 60)
   try {
     const ref = new URL(document.referrer)
@@ -91,7 +102,8 @@ function tagUrl(raw: string): string {
 }
 
 /**
- * Eventos do GA4 para as três ações que valem como contato: WhatsApp, telefone e formulário.
+ * Eventos do GA4 e do Meta Pixel (ID 5065093200208620) para as três ações que valem como contato:
+ * WhatsApp, telefone e formulário, além de PageView nas trocas de rota do App Router (sem duplicar a 1ª carga).
  * Fica num ponto só porque o site tem três formulários e links de WhatsApp espalhados por 15 arquivos.
  * Marque `click_whatsapp`, `click_phone` e `generate_lead` como eventos-chave no GA4.
  *
@@ -100,10 +112,20 @@ function tagUrl(raw: string): string {
  * A origem também entra no texto pronto do WhatsApp ("Ref: Google Ads · /promo"), para a equipe ver na conversa.
  */
 export default function AnalyticsEvents() {
+  const pathname = usePathname()
+  const prevPath = useRef<string | null>(null)
+
+  useEffect(() => {
+    if (prevPath.current !== null && prevPath.current !== pathname) {
+      sendMeta('track', 'PageView')
+    }
+    prevPath.current = pathname
+  }, [pathname])
+
   useEffect(() => {
     rememberOrigem()
 
-    // Clique normal, clique do meio e botão direito: a etiqueta entra no link antes de ele abrir; só os cliques contam no GA4
+    // Clique normal, clique do meio e botão direito: a etiqueta entra no link antes de ele abrir; só os cliques contam no GA4 e no Pixel
     const onPointer = (e: MouseEvent) => {
       const link = (e.target as Element | null)?.closest?.('a[href]')
       if (!link) return
@@ -113,10 +135,17 @@ export default function AnalyticsEvents() {
         link.setAttribute('href', tagUrl(href))
         if (counts) {
           const label = (link.textContent || '').trim().replace(/\s+/g, ' ')
-          send('click_whatsapp', { pagina: pagePath(), botao: clip(`${whereIs(link)}${label ? `: ${label}` : ''}`, 80), origem })
+          const botao = clip(`${whereIs(link)}${label ? `: ${label}` : ''}`, 80)
+          const pagina = pagePath()
+          send('click_whatsapp', { pagina, botao, origem })
+          sendMeta('track', 'Contact', { content_name: 'whatsapp', pagina, botao, origem })
+          sendMeta('trackCustom', 'WhatsAppClick', { pagina, botao, origem })
         }
       } else if (counts && href.startsWith('tel:')) {
-        send('click_phone', { link_url: href, pagina: pagePath(), botao: whereIs(link), origem })
+        const pagina = pagePath()
+        const botao = whereIs(link)
+        send('click_phone', { link_url: href, pagina, botao, origem })
+        sendMeta('track', 'Contact', { content_name: 'phone', pagina, botao, origem })
       }
     }
     const kinds = ['click', 'auxclick', 'contextmenu'] as const
@@ -128,7 +157,11 @@ export default function AnalyticsEvents() {
       let next: string | URL | undefined = url
       const target = String(url ?? '')
       if (isWhatsApp(target)) {
-        send('click_whatsapp', { pagina: pagePath(), botao: whereIs(document.activeElement), origem })
+        const pagina = pagePath()
+        const botao = whereIs(document.activeElement)
+        send('click_whatsapp', { pagina, botao, origem })
+        sendMeta('track', 'Contact', { content_name: 'whatsapp', pagina, botao, origem })
+        sendMeta('trackCustom', 'WhatsAppClick', { pagina, botao, origem })
         next = tagUrl(target)
       }
       return (originalOpen as (...args: unknown[]) => Window | null).call(this, next, ...rest)
@@ -140,7 +173,11 @@ export default function AnalyticsEvents() {
       const response = await originalFetch.call(window, input, init)
       try {
         const url = typeof input === 'string' ? input : input instanceof URL ? input.pathname : input.url
-        if (response.ok && url.includes('/api/send-email')) send('generate_lead', { pagina: pagePath(), origem })
+        if (response.ok && url.includes('/api/send-email')) {
+          const pagina = pagePath()
+          send('generate_lead', { pagina, origem })
+          sendMeta('track', 'Lead', { content_name: 'formulario', pagina, origem })
+        }
       } catch {
         // medir nunca pode atrapalhar o envio
       }

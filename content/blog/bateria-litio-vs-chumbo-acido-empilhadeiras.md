@@ -62,7 +62,7 @@ Estas são as baterias de lítio de três máquinas EP, segundo as fichas oficia
 
 | Máquina | Bateria de lítio |
 | :--- | :--- |
-| [EP F4](/blog/ep-f4-ficha-tecnica-explicada) (paleteira) | 24 V, 20 Ah, removível, 5 kg (aceita até duas) |
+| [EP F4](/blog/ep-f4-ficha-tecnica-explicada) (paleteira) | 24 V, 20 Ah, removível, 5 kg (até duas no padrão, quatro como opcional) |
 | [EP DS3](/blog/ep-ds3-ficha-tecnica-explicada) (patolada) | 24 V, 40 Ah, carregador de 15 A, interno à máquina: basta ligar na tomada |
 | [EP EFL302 B3](/blog/ep-efl302-b3-ficha-tecnica-explicada) (contrabalançada) | 80 V, 205 Ah, carregadores de 35 A ou 60 A |
 

@@ -16,7 +16,7 @@ A capacidade é de **1.500 kg** com centro de carga de 600 mm. A elevação dos 
 
 ## Bateria removível
 
-A F4 usa uma bateria de **íon-lítio de 24 V e 20 Ah**, que é removível e pesa só **5 kg**. A máquina aceita até **duas baterias**, para maior autonomia. O carregador é de 5 A. A ficha não informa autonomia, então confirme com o consultor para o seu trajeto e o seu número de turnos.
+A F4 usa uma bateria de **íon-lítio de 24 V e 20 Ah**, que é removível e pesa só **5 kg**. A máquina aceita até **duas baterias** no uso padrão e até **quatro** como opcional, para maior autonomia. O carregador é de 5 A. A ficha não informa autonomia, então confirme com o consultor para o seu trajeto e o seu número de turnos.
 
 ## Dimensões e corredor
 
@@ -48,7 +48,7 @@ O botão tartaruga permite andar devagar mesmo com o timão na posição neutra,
 
 - **Rodas estabilizadoras**, que dão mais segurança com cargas grandes ou pesadas e reduzem o risco de tombamento em piso irregular. Podem vir de fábrica ou ser adquiridas depois.
 - **Garfos personalizados**, em vários comprimentos e larguras.
-- **Segunda bateria**, para maior autonomia.
+- **Até quatro baterias**, para turnos mais longos.
 
 ## Para quem a F4 serve
 

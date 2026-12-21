@@ -91,8 +91,11 @@ const SECTIONS: LegalSection[] = [
           <li>Lembrar suas preferências</li>
           <li>Entender como você usa nosso site</li>
           <li>Melhorar o desempenho do site</li>
-          <li>Personalizar conteúdo</li>
+          <li>Personalizar conteúdo e medir o desempenho de anúncios</li>
         </ul>
+        <p>
+          Para medição de acessos e desempenho de campanhas, utilizamos ferramentas de análise e publicidade de terceiros, incluindo <strong>Google Analytics 4</strong> e <strong>Meta Pixel</strong>.
+        </p>
         <p>Você pode configurar seu navegador para recusar cookies, mas isso pode afetar a funcionalidade do site.</p>
       </>
     ),
@@ -147,7 +150,7 @@ export default function PrivacidadeClient() {
     <LegalLayout
       eyebrow="LGPD"
       title="Política de Privacidade"
-      updated="Última atualização: 19/11/2026"
+      updated="Última atualização: 21/12/2026"
       intro={
         <>
           <h2 className="mb-4 text-2xl font-semibold tracking-tight text-white">Introdução</h2>
