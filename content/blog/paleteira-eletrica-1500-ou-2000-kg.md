@@ -1,22 +1,16 @@
 ---
 title: 'Paleteira elétrica: 1.500 ou 2.000 kg? Como escolher'
 description: 'Paleteira elétrica de 1.500 ou 2.000 kg? Veja como escolher pelo peso do palete, piso e corredor, e compare os modelos EP com bateria de lítio.'
-date: '2026-11-02T12:00:00-03:00'
+date: '2026-12-22T17:00:00-03:00'
 author: 'Equipe Venda Forte'
 image: '/blog/covers/f4-armazem.webp'
 category: 'Guia de compra'
 tags: ['Paleteira elétrica', 'Transpaleteira', '1.500 kg', '2.000 kg', 'Bateria de lítio']
-publicacao_prevista: '2026-11-02'
-pendencias:
-  - 'Revisão técnica do Paulo (ou de quem ele indicar) antes de publicar'
-  - 'Conferir cada número na ficha oficial da EP: o catálogo do site tem erros conhecidos'
-  - 'Capa própria (usa a capa do post da F4)'
-  - 'Fotos reais de paleteira em operação, se houver'
 ---
 
 Escolha pela carga mais pesada que a máquina vai levar, já com o palete, e deixe folga. Se todos os seus paletes ficam abaixo de 1.500 kg, uma paleteira de 1.500 kg resolve. Se algum passa disso, ou se o trajeto tem rampa, vá para 2.000 kg. Os números abaixo vêm das fichas oficiais da EP Equipment.
 
-Paleteira elétrica, transpaleteira e patinha elétrica são o mesmo equipamento: ela leva o palete na horizontal, sobe só o suficiente para tirar a carga do chão e anda.
+Paleteira elétrica e transpaleteira são o mesmo equipamento: ela leva o palete na horizontal, sobe só o suficiente para tirar a carga do chão e anda.
 
 ![Paleteira elétrica EP em operação no armazém](/blog/fotos/tipo-paleteira.webp)
 

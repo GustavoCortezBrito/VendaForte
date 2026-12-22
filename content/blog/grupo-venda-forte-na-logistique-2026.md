@@ -1,6 +1,6 @@
 ---
 title: 'Grupo Venda Forte na Logistique 2026'
-description: 'Os destaques da participação do Grupo Venda Forte na Logistique, em Joinville, com empilhadeiras elétricas de lítio e soluções para armazéns.'
+description: 'Os destaques da participação do Grupo Venda Forte na Logistique, em Balneário Camboriú, com empilhadeiras elétricas de lítio e soluções para armazéns.'
 date: '2026-08-28'
 author: 'Equipe Venda Forte'
 image: '/blog/covers/efl-evento.webp'
@@ -8,7 +8,7 @@ category: 'Empresa'
 tags: ['Logistique', 'Eventos', 'Intralogística', 'Empilhadeiras Elétricas', 'Santa Catarina']
 ---
 
-A intralogística brasileira avança a passos largos em direção à eletrificação total, automação e sustentabilidade. Consolidado como referência no fornecimento, locação e assistência técnica de equipamentos industriais no Sul do Brasil, o **Grupo Venda Forte** marcou presença de destaque na **Logistique** — um dos maiores e mais influentes eventos de logística, transporte e comércio exterior do país, realizado em Joinville/SC.
+A intralogística brasileira avança a passos largos em direção à eletrificação total, automação e sustentabilidade. Consolidado como referência no fornecimento, locação e assistência técnica de equipamentos industriais no Sul do Brasil, o **Grupo Venda Forte** marcou presença de destaque na **Logistique** — um dos maiores e mais influentes eventos de logística, transporte e comércio exterior do país, realizado em Balneário Camboriú/SC.
 
 Durante o evento, nossa equipe técnica e executiva apresentou as principais inovações em **empilhadeiras elétricas e equipamentos de movimentação com tecnologia de bateria Íon-Lítio (Li-Ion)**, atraindo a atenção de diretores de operações, gestores de armazéns e especialistas em supply chain.
 
@@ -16,7 +16,7 @@ Durante o evento, nossa equipe técnica e executiva apresentou as principais ino
 
 ## O Impacto da Logistique para a Intralogística Regional
 
-Realizada em um dos maiores polos econômicos e portuários de Santa Catarina, a feira é o ponto de encontro estratégico para empresas que buscam modernizar seus centros de distribuição, frigoríficos e linhas de produção.
+Realizada em Balneário Camboriú, no litoral de Santa Catarina, a feira é o ponto de encontro estratégico para empresas que buscam modernizar seus centros de distribuição, frigoríficos e linhas de produção.
 
 Com a alta demanda por soluções que reduzam o custo operacional por palete movimentado, a proposta da Venda Forte focou na **transição energética limpa e inteligente**: equipamentos que entregam alto torque, zero emissões e máxima disponibilidade operacional.
 

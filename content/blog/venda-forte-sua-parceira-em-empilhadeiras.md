@@ -10,13 +10,9 @@ tags: ['Venda Forte', 'EP Equipment', 'Empilhadeiras', 'Santa Catarina']
 
 ## Quem somos
 
-A **Venda Forte** é dealer oficial da EP Equipment para Santa Catarina, com bases em **Chapecó** e **Joinville**. Nossa história começou em 2014, no ramo de Representação Comercial Corporativa, em parceria com a RAC Empilhadeiras, de Itajaí-SC, na época autorizada Linde Empilhadeiras, do grupo Kion/Still.
+A **Venda Forte** é dealer oficial da EP Equipment para Santa Catarina, com bases em **Chapecó** e **Joinville**. Nossa história começou em 2014, no ramo de Representação Comercial Corporativa.
 
 Com o tempo, ganhamos experiência na área comercial e novos caminhos se abriram. O network e o estudo aprofundado do mercado fizeram da Venda Forte uma empresa que tem na essência a **estratégia**, a **gestão comercial** e a busca pela excelência no atendimento.
-
-## A parceria com a EP Equipment
-
-Em julho de 2021, em contato com a SDO Empilhadeiras, de Campinas-SP, fechamos a parceria com a **EP Equipment** para ser **distribuidor autorizado em Santa Catarina**. A EP é uma fabricante de equipamentos de movimentação de cargas com foco em baterias de lítio, e a nossa linha acompanha essa proposta: paleteiras, empilhadeiras patoladas e contrabalançadas elétricas.
 
 ## Nossa metodologia
 

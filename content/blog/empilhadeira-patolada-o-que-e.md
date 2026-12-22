@@ -1,20 +1,14 @@
 ---
 title: 'Empilhadeira patolada: o que é e quando usar'
 description: 'Empilhadeira patolada, semi-elétrica ou elétrica? Veja a diferença, quando cada uma serve e os modelos EP DS3 e ESL122 da Venda Forte.'
-date: '2026-11-03T09:00:00-03:00'
+date: '2026-12-22T18:00:00-03:00'
 author: 'Equipe Venda Forte'
 image: '/blog/covers/ds3-guia.webp'
 category: 'Guia de compra'
 tags: ['Empilhadeira patolada', 'Stacker', 'Semi-elétrica', 'DS3', 'ESL122']
-publicacao_prevista: '2026-11-03'
-pendencias:
-  - 'Revisão técnica do Paulo (ou de quem ele indicar) antes de publicar'
-  - 'Conferir cada número na ficha oficial da EP: o catálogo do site tem erros conhecidos'
-  - 'Capa própria (usa a capa da DS3)'
-  - 'Confirmar com a EP qual versão da bateria da DS3 (chumbo-ácido ou lítio) a Venda Forte vende'
 ---
 
-A empilhadeira patolada é uma empilhadeira compacta, conduzida a pé pelo operador, que **levanta o palete a cerca de 3 metros** nos modelos DS3 e ESL122 (outros modelos EP do catálogo chegam a 5,5 m). Ela ocupa o espaço entre a paleteira, que só transporta, e a retrátil, que alcança prateleiras bem mais altas. No mercado, ela também aparece como empilhadeira *stacker*.
+A empilhadeira patolada é uma empilhadeira compacta, conduzida a pé pelo operador, que **levanta o palete até a estante**: cerca de 3 m na ESL122 e até 3,9 m na DS3 (outros modelos EP do catálogo chegam a 5,5 m). Ela ocupa o espaço entre a paleteira, que só transporta, e a retrátil, que alcança prateleiras bem mais altas. No mercado, ela também aparece como empilhadeira *stacker*.
 
 ![Empilhadeira patolada EP levantando um palete na estante](/blog/fotos/tipo-patolada.webp)
 
@@ -39,11 +33,11 @@ Todas as patoladas do catálogo EP que a Venda Forte apresenta no site são **el
 | Item | [EP DS3](/produtos/ds3) | [EP ESL122](/produtos/esl122) |
 | :--- | :--- | :--- |
 | Capacidade | 1.500 kg | 1.200 kg |
-| Elevação máxima | 3.018 mm | 3.013 mm |
+| Elevação máxima | 3.916 mm | 3.013 mm |
 | Corredor* | 2.302 mm | 2.296 mm |
 | Raio de giro | 1.470 mm | 1.464 mm |
 | Peso da máquina | 540 kg | 570 kg |
-| Bateria | 24 V, chumbo-ácido ou lítio, conforme a versão | 24 V, 100 Ah, lítio |
+| Bateria | 24 V, 40 Ah, lítio | 24 V, 100 Ah, lítio |
 | Velocidade com carga | 4,0 km/h | 4,2 km/h |
 | Rampa com carga | 3% | 3% |
 
@@ -54,11 +48,11 @@ Dois pontos para observar:
 - **A rampa carregada é de 3%.** A patolada é máquina de piso plano: ela serve para movimentar e empilhar no galpão, não para subir rampa com carga.
 - **O corredor fica em torno de 2,3 m.** É mais largo que o da paleteira e bem mais estreito que o de uma contrabalançada.
 
-Para os detalhes da DS3, leia a [EP DS3: a ficha técnica explicada](/blog/ep-ds3-ficha-tecnica-explicada).
+Para os detalhes de cada uma, leia a [ficha da DS3](/blog/ep-ds3-ficha-tecnica-explicada) e a [ficha da ESL122](/blog/ep-esl122-ficha-tecnica-explicada).
 
 ## Quando a patolada é a melhor escolha
 
-- **A prateleira é baixa ou média.** Com a DS3 e a ESL122, até cerca de 3 m; há patoladas EP que chegam a 5,5 m. Dentro dessa altura ela empilha e retira paletes sem precisar de uma máquina maior.
+- **A prateleira é baixa ou média.** Com a ESL122, até cerca de 3 m; com a DS3, até 3,9 m; há patoladas EP que chegam a 5,5 m. Dentro dessa altura ela empilha e retira paletes sem precisar de uma máquina maior.
 - **O piso é plano e liso**, dentro do galpão, com pouca ou nenhuma rampa.
 - **O volume é moderado.** Para quem faz poucas movimentações por dia, ela custa e ocupa menos que uma contrabalançada ou uma retrátil.
 - **A paleteira não basta**, porque o palete precisa subir para uma estante.

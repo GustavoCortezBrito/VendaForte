@@ -1,21 +1,14 @@
 ---
 title: 'Empilhadeira retrátil: o que é e quando usar'
 description: 'O que é a empilhadeira retrátil, como funciona e quando ela compensa: corredor de 2,7 m, elevação de até 12 m e os modelos EP.'
-date: '2026-11-02T14:00:00-03:00'
+date: '2026-12-22T17:30:00-03:00'
 author: 'Equipe Venda Forte'
 image: '/blog/covers/armazem-corredor-alto.webp'
 category: 'Guia de compra'
 tags: ['Empilhadeira retrátil', 'Corredor estreito', 'Porta-paletes', 'CQD20LB', 'CQE15R']
-publicacao_prevista: '2026-11-02'
-pendencias:
-  - 'Revisão técnica do Paulo (ou de quem ele indicar) antes de publicar'
-  - 'Conferir cada número na ficha oficial da EP: o catálogo do site tem erros conhecidos'
-  - 'Capa própria (usa a capa do corredor alto)'
-  - 'Conferir se o CQE15R é mesmo conduzido a pé, como diz a ficha do catálogo'
-  - 'Esse post aponta para o de patolada: publicar os dois no mesmo dia ou o de patolada antes'
 ---
 
-A empilhadeira retrátil é a máquina para armazém com **corredor estreito e prateleira alta**. Em vez de entrar no corredor com a carga na frente, ela avança o mastro para buscar o palete e o traz de volta para dentro do corpo da máquina. Pelas fichas da EP Equipment, o corredor de trabalho fica na faixa de 2,7 m e a elevação vai de 5 m até 12,5 m, conforme o modelo.
+A empilhadeira retrátil é a máquina para armazém com **corredor estreito e prateleira alta**. Em vez de entrar no corredor com a carga na frente, ela avança o mastro para buscar o palete e o traz de volta para dentro do corpo da máquina. Pelas fichas da EP Equipment, o corredor de trabalho fica entre 2,7 e 2,9 m nos modelos abaixo, e a elevação vai de 5 m até 12,5 m, conforme o modelo.
 
 ![Empilhadeira retrátil trabalhando em corredor de estantes](/blog/fotos/tipo-retratil.webp)
 
@@ -35,18 +28,18 @@ O preço dessa compactação são rodas pequenas e a necessidade de piso regular
 | Item | [EP CQE15R](/produtos/cqe15r) | [EP CQD20LB](/produtos/cqd20lb) |
 | :--- | :--- | :--- |
 | Capacidade | 1.500 kg | 2.000 kg |
-| Elevação máxima | 5.500 mm | 12.000 mm |
+| Elevação máxima | 5.500 mm | até 12.000 mm (2.000 kg até 6,5 m) |
 | Corredor* | 2.726 mm | 2.835 mm |
 | Raio de giro | 1.697 mm | 1.770 mm |
 | Velocidade com carga | 5,5 km/h | 9 km/h |
 | Rampa com carga | 6% | 10% |
-| Bateria | 24 V, 280 Ah (chumbo-ácido ou lítio) | 48 V, 405 Ah, lítio |
+| Bateria | 24 V: chumbo-ácido de 280 Ah de série, lítio de 205 Ah opcional | 48 V, 405 Ah, lítio |
 | Peso da máquina | 1.955 kg | 3.940 kg |
-| Operador | A pé, segundo a ficha | Sentado |
+| Operador | A pé, com plataforma rebatível | Sentado |
 
 \* Largura do corredor para palete de 1.000 × 1.200 mm carregado de través.
 
-O que mais chama a atenção é a relação entre corredor e altura: com a CQD20LB, **2.835 mm de corredor e 12.000 mm de elevação**. A elevação livre, sem avançar o mastro, é de 2.870 mm. Quem tem porta-paletes muito alto encontra nela a resposta; os detalhes ficam para a ficha da CQD20LB.
+O que mais chama a atenção é a relação entre corredor e altura: com a CQD20LB, **2.835 mm de corredor e até 12 m de elevação**. A elevação livre (o quanto os garfos sobem antes de o mastro crescer) é de 2.870 mm. Quem tem porta-paletes muito alto encontra nela a resposta; os detalhes estão em [EP CQD20LB: a retrátil de 12 metros explicada](/blog/ep-cqd20lb-ficha-tecnica-explicada).
 
 ## Quando a retrátil é a melhor escolha
 

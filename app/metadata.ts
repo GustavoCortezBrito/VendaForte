@@ -93,7 +93,7 @@ export const metadata: Metadata = {
     'ai:service_area': 'Chapecó, Joinville, Itajaí, Maringá, Seberi, Esteio - Sul do Brasil',
     'ai:main_products': 'Empilhadeira Elétrica, Empilhadeira Diesel, Empilhadeira a Gás, Transpaleteira, Paleteira, Empilhadeira Autônoma, Peças Multimarcas',
     'ai:main_services': 'Venda, Locação, Manutenção, Assistência Técnica',
-    'ai:experience_years': '20+',
+    'ai:experience_years': '10+',
     'ai:contact_phone': '+55 49 3323-9050',
     'ai:contact_whatsapp': '+55 47 9997-0464',
     'ai:contact_email': 'comercial@grupovendaforte.com',

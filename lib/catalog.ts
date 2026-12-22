@@ -119,13 +119,6 @@ export interface TypePage {
 }
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
-const batteries = (s: TypeStats) => {
-  const parts: string[] = []
-  if (s.lithium) parts.push(`${s.lithium} com bateria de lítio`)
-  if (s.lead) parts.push(`${s.lead} com chumbo-ácido`)
-  if (s.diesel) parts.push(`${s.diesel} a diesel`)
-  return parts.join(', ').replace(/, ([^,]*)$/, ' e $1')
-}
 
 export const TYPE_PAGES: TypePage[] = [
   {
@@ -135,9 +128,9 @@ export const TYPE_PAGES: TypePage[] = [
     categorySlug: 'paleteiras-eletricas',
     keyword: 'paleteira elétrica',
     intro: (s) => [
-      'A paleteira elétrica leva o palete na horizontal: levanta a carga só o suficiente para tirá-la do chão e se desloca com motor, sem esforço do operador. Também é chamada de transpaleteira ou patinha elétrica.',
+      'A paleteira elétrica leva o palete na horizontal: levanta a carga só o suficiente para tirá-la do chão e se desloca com motor, sem esforço do operador. Também é chamada de transpaleteira.',
       'Serve para recebimento, expedição e abastecimento de linha, em piso regular. Ela não empilha: para colocar paletes em estantes, veja as empilhadeiras patoladas ou as retráteis.',
-      `Neste catálogo são ${s.count} modelos, de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)} de capacidade: ${batteries(s)}.`,
+      `Neste catálogo são ${s.count} modelos, de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)} de capacidade.`,
     ],
     metaDescription: (s) =>
       `Paleteiras elétricas EP Equipment de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}: compare capacidade, bateria e raio de giro de ${s.count} modelos e peça cotação na Venda Forte.`,
@@ -175,7 +168,7 @@ export const TYPE_PAGES: TypePage[] = [
     intro: (s) => [
       'A empilhadeira patolada, também chamada de stacker, é conduzida a pé e levanta o palete para empilhá-lo em estantes. As patolas são as pernas fixas na frente da máquina, que ficam dos dois lados do palete e dão estabilidade à carga levantada.',
       'Ela ocupa o espaço entre a paleteira, que só transporta, e a retrátil, que alcança prateleiras mais altas em corredor estreito. É a máquina de armazéns com prateleira baixa ou média, volume moderado e piso plano.',
-      `Neste catálogo são ${s.count} modelos, de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}, com elevação de ${s.minLift} a ${s.maxLift}: ${batteries(s)}.`,
+      `Neste catálogo são ${s.count} modelos, de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}, com elevação de ${s.minLift} a ${s.maxLift}.`,
     ],
     metaDescription: (s) =>
       `Empilhadeiras patoladas EP Equipment de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}, elevação de ${s.minLift} a ${s.maxLift}: compare ${s.count} modelos e peça cotação na Venda Forte.`,
@@ -191,7 +184,7 @@ export const TYPE_PAGES: TypePage[] = [
       },
       {
         q: 'Até que altura a patolada levanta?',
-        a: `Depende do modelo: de ${s.minLift} a ${s.maxLift} neste catálogo. A DS3 e a ESL122 chegam a cerca de 3 m.`,
+        a: `Depende do modelo: de ${s.minLift} a ${s.maxLift} neste catálogo. A ESL122 chega a cerca de 3 m, e a DS3, a 3,9 m.`,
         link: { href: '/blog/ep-ds3-ficha-tecnica-explicada', label: 'EP DS3: a ficha técnica explicada' },
       },
       {
@@ -213,7 +206,7 @@ export const TYPE_PAGES: TypePage[] = [
     intro: (s) => [
       'A empilhadeira contrabalançada leva a carga à frente das rodas dianteiras e usa o peso da própria máquina, com a bateria ou o motor atrás, como contrapeso. Anda e faz curva como um carro, entra em docas, sobe rampas e circula no pátio.',
       'É a máquina mais versátil do catálogo, dentro e fora do galpão, e a que cobre as maiores capacidades. Para corredores estreitos e prateleiras altas, a retrátil costuma ser a melhor escolha.',
-      `São ${s.count} modelos, de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}, em versões de 3 e de 4 rodas: ${batteries(s)}.`,
+      `São ${s.count} modelos, de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}, em versões de 3 e de 4 rodas.`,
     ],
     metaDescription: (s) =>
       `Empilhadeiras contrabalançadas EP Equipment de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}: compare ${s.count} modelos elétricos e a diesel e peça cotação na Venda Forte.`,
@@ -253,7 +246,7 @@ export const TYPE_PAGES: TypePage[] = [
     intro: (s) => [
       'A empilhadeira retrátil trabalha em corredor estreito e alcança prateleiras altas: em vez de entrar no corredor com a carga na frente, ela avança o mastro para pegar o palete e o traz de volta para dentro da base.',
       'O preço dessa compactação são rodas pequenas e a necessidade de piso regular e de uso interno. Para pátio, rampa forte ou piso irregular, veja as contrabalançadas.',
-      `Neste catálogo são ${s.count} modelos, de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}, com elevação de ${s.minLift} a ${s.maxLift}: ${batteries(s)}.`,
+      `Neste catálogo são ${s.count} modelos, de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}, com elevação de ${s.minLift} a ${s.maxLift}.`,
     ],
     metaDescription: (s) =>
       `Empilhadeiras retráteis EP Equipment de ${formatKg(s.minKg)} a ${formatKg(s.maxKg)}, elevação de ${s.minLift} a ${s.maxLift}: compare ${s.count} modelos e peça cotação na Venda Forte.`,
@@ -285,7 +278,7 @@ export const TYPE_PAGES: TypePage[] = [
     keyword: 'selecionadora de pedidos',
     intro: (s) => [
       'Este grupo reúne dois equipamentos diferentes. A selecionadora de pedidos eleva o operador junto com a plataforma, para separar pedidos item a item nas prateleiras. O rebocador elétrico puxa carretas em comboio, levando carga entre recebimento, produção e expedição.',
-      `São ${plural(s.count, 'modelo', 'modelos')} no catálogo: ${plural(s.selecionadoras, 'selecionadora', 'selecionadoras')} e ${plural(s.rebocadores, 'rebocador', 'rebocadores')}. ${batteries(s).replace(/^./, (c) => c.toUpperCase())}.`,
+      `São ${plural(s.count, 'modelo', 'modelos')} no catálogo: ${plural(s.selecionadoras, 'selecionadora', 'selecionadoras')} e ${plural(s.rebocadores, 'rebocador', 'rebocadores')}.`,
     ],
     metaDescription: (s) =>
       `Selecionadoras de pedidos e rebocadores elétricos EP Equipment: ${s.selecionadoras} selecionadoras e ${s.rebocadores} rebocadores. Compare os modelos e peça cotação na Venda Forte.`,

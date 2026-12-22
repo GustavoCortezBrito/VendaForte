@@ -35,10 +35,10 @@ export default function About() {
 
         <Reveal delay={0.08} className="lg:col-span-6">
           <p className={EYEBROW}>Sobre nós</p>
-          <h2 className={`mt-4 ${TITLE} text-white`}>Dealer autorizado EP Equipment</h2>
+          <h2 className={`mt-4 ${TITLE} text-white`}>Dealer oficial EP Equipment</h2>
           <p className={`mt-5 ${LEAD}`}>
-            Desde 2014 no mercado de empilhadeiras e, desde 2021, Distribuidor Autorizado EP Equipment para Santa Catarina,
-            com matriz em Chapecó e filial em Joinville.
+            Desde 2014 no mercado de empilhadeiras e dealer oficial EP Equipment para Santa Catarina, com matriz em Chapecó
+            e filial em Joinville.
           </p>
 
           <ul className="mt-10 grid gap-x-8 gap-y-6 sm:grid-cols-2">

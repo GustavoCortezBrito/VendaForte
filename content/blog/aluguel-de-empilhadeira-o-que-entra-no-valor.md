@@ -1,17 +1,11 @@
 ---
-title: 'Aluguel de empilhadeira: o que entra no valor e como pedir proposta'
+title: 'Aluguel de empilhadeira: o que entra no valor da proposta'
 description: 'Quanto custa alugar uma empilhadeira depende de prazo, modelo, bateria e manutenção. Veja o que entra no valor e como pedir uma proposta.'
-date: '2026-11-10T09:00:00-03:00'
+date: '2026-12-22T18:30:00-03:00'
 author: 'Equipe Venda Forte'
 image: '/blog/covers/aluguel-frota.webp'
 category: 'Custos'
 tags: ['Locação', 'Aluguel de empilhadeira', 'Proposta', 'Prazo', 'Operador']
-publicacao_prevista: '2026-11-10'
-pendencias:
-  - 'Rodrigo confirmar antes de publicar: frota disponível, prazo mínimo, cidades atendidas, o que está incluso e se a Venda Forte aluga com operador. O texto não afirma nenhum desses pontos: só diz que a empresa trabalha com locação'
-  - 'O texto não traz preço, como combinado (preço só em promoção)'
-  - 'Capa montada com renders oficiais da DS3 e da EFL302 B3; trocar por foto real da frota de locação no pátio, se houver'
-  - 'A página de Locação do calendário ainda não existe: linkar nela quando for ao ar (hoje o texto aponta para o formulário de contato e o WhatsApp)'
 ---
 
 Não existe um preço único para alugar uma empilhadeira. O valor da proposta muda com o modelo, a bateria, o prazo, a manutenção, o frete e o operador. Este guia mostra o que entra em cada parte da conta e o que informar para receber uma proposta que dá para comparar.

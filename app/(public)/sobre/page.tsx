@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: { absolute: 'Sobre a Venda Forte | Dealer EP em Chapecó e Joinville' },
-  description: 'Conheça a Venda Forte, Dealer EP Equipment em Chapecó e Joinville. Mais de 20 anos em empilhadeiras elétricas, locação e assistência no Sul e SP.',
+  description: 'Conheça a Venda Forte, dealer oficial EP Equipment em Chapecó e Joinville. Desde 2014 em empilhadeiras elétricas, locação e assistência no Sul e SP.',
   keywords: 'venda forte chapecó, empilhadeiras joinville, dealer ep equipment sc, empilhadeiras elétricas chapecó, assistência técnica joinville, locação empilhadeiras santa catarina, empilhadeiras sul do brasil',
   openGraph: {
     title: 'Sobre a Venda Forte - Dealer Oficial EP Equipment SC',

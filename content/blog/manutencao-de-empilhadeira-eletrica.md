@@ -1,18 +1,11 @@
 ---
 title: 'Manutenção de empilhadeira elétrica: o que revisar e quando'
 description: 'Checklist diário do operador, revisão preventiva por horas de uso e sinais de conserto: o guia de manutenção da empilhadeira elétrica.'
-date: '2026-11-12T09:00:00-03:00'
+date: '2026-12-22T19:00:00-03:00'
 author: 'Equipe Venda Forte'
 image: '/blog/covers/manutencao-compartimento.webp'
 category: 'Tecnologia'
 tags: ['Manutenção', 'Checklist', 'Bateria de lítio', 'Empilhadeira elétrica', 'Assistência técnica']
-publicacao_prevista: '2026-11-12'
-pendencias:
-  - 'Paulo confirmar: intervalos de revisão recomendados pela EP, região de atendimento e prazo de atendimento. O texto manda seguir o manual do modelo e não cita horas nem prazo de atendimento'
-  - 'O texto não diz que a assistência é 24 horas (não é): só orienta como pedir atendimento'
-  - 'Capa: recorte da foto oficial do compartimento de uma retrátil EP, a mesma do cartão "Assistência técnica" da home; trocar por foto de técnico da Venda Forte em serviço, com autorização'
-  - 'A página de Assistência técnica EP do calendário ainda não existe: linkar nela quando for ao ar (hoje o texto aponta para o formulário de contato e o WhatsApp)'
-  - 'Conferir se a frase final ("dealer oficial da EP Equipment" e "assistência técnica") bate com a redação aprovada pelo Paulo'
 ---
 
 A empilhadeira elétrica dispensa o motor a combustão, e com ele o óleo, os filtros e o escapamento. Mas freios, correntes, hidráulica, rodas e bateria continuam trabalhando todo dia, e continuam pedindo revisão. A manutenção tem três camadas: o operador confere a máquina antes de cada turno, o técnico faz a revisão preventiva por horas de uso, e a manutenção corretiva entra quando algo falha. Este guia mostra o que fazer em cada uma e quando.
@@ -69,7 +62,7 @@ A bateria é a parte que mais muda a rotina de manutenção.
 
 ![Módulo de bateria de lítio de uma paleteira EP, com cabos e conector à mostra](/blog/covers/bateria-litio-modulo.webp)
 
-As baterias de lítio das máquinas EP dispensam a manutenção de água, e a garantia de fábrica chega a até 5 anos. Confira as condições da garantia da sua máquina, porque elas podem pedir que as revisões sejam feitas no prazo. A comparação completa entre as duas tecnologias está em [bateria de lítio vs. chumbo-ácido](/blog/bateria-litio-vs-chumbo-acido-empilhadeiras).
+As baterias de lítio das máquinas EP dispensam a manutenção de água. Confira as condições da garantia da sua máquina, porque elas podem pedir que as revisões sejam feitas no prazo. A comparação completa entre as duas tecnologias está em [bateria de lítio vs. chumbo-ácido](/blog/bateria-litio-vs-chumbo-acido-empilhadeiras).
 
 ## Sinais de que a máquina precisa de conserto
 

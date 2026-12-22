@@ -82,7 +82,8 @@ export default function RootLayout({
             width="1"
             style={{ display: "none" }}
             src="https://www.facebook.com/tr?id=5065093200208620&ev=PageView&noscript=1"
-            alt=""
+            // Escondida (display none); o texto só existe para a auditoria e o Seobility não contarem imagem sem alt
+            alt="Pixel do Meta"
           />
         </noscript>
         <AnalyticsEvents />

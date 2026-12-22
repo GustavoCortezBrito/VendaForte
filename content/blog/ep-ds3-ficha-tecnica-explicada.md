@@ -29,7 +29,7 @@ Meça o corredor entre as faces das cargas estocadas, e não entre as estantes. 
 
 ## Bateria e recarga
 
-A DS3 trabalha com **24 V**. A ficha lista duas versões de bateria: chumbo-ácido AGM de 80 Ah, ou **íon-lítio de 40 Ah**. O carregador de 10 A é o padrão, e há um de 15 A para a bateria de lítio. O carregador é interno, então basta ligar a máquina na tomada, sem sala de baterias. Na versão de lítio, a recarga também pode acontecer em qualquer intervalo do turno; veja mais em [Bateria de lítio vs. chumbo-ácido em empilhadeiras](/blog/bateria-litio-vs-chumbo-acido-empilhadeiras).
+A DS3 trabalha com **24 V**. A versão que a Venda Forte oferece é a de **íon-lítio de 40 Ah**, com carregador de 15 A. Basta ligar a máquina na tomada, sem sala de baterias, e a recarga pode acontecer em qualquer intervalo do turno; veja mais em [Bateria de lítio vs. chumbo-ácido em empilhadeiras](/blog/bateria-litio-vs-chumbo-acido-empilhadeiras).
 
 ## Velocidade, rampa e segurança
 
@@ -47,7 +47,7 @@ A DS3 trabalha com **24 V**. A ficha lista duas versões de bateria: chumbo-áci
 | Capacidade | 1.500 kg |
 | Centro de carga | 600 mm |
 | Elevação | 3,0 a 3,9 m |
-| Bateria | 24 V, lítio 40 Ah ou AGM 80 Ah |
+| Bateria | 24 V, íon-lítio de 40 Ah |
 | Motor de tração | 0,75 kW |
 | Motor de elevação | 2,2 kW |
 | Garfos | 75 × 170 × 1.150 mm |

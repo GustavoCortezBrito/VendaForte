@@ -3477,21 +3477,23 @@
     "categorySlug": "empilhadeiras-patoladas",
     "type": "Empilhadeira Patolada (Stacker)",
     "capacity": "1.500 kg",
-    "liftingHeight": "3.018 mm",
+    "liftingHeight": "3.916 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Li-Ion",
     "turningRadius": "1470 mm",
     "travelSpeed": "4.0/4.5 km/h",
-    "description": "A empilhadeira patolada EP DS3 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira patolada EP DS3 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/ds3/",
-    "mainImage": "https://cdn.ep-portal.net/products/attr_5/1760708717052-oi6361.webp",
+    "mainImage": "/promo/ds3/ds3-34-frente-hd.webp",
     "galleryImages": [
-      "https://cdn.ep-portal.net/products/attr_11/1769263948118-lkbi5c.webp"
+      "/promo/ds3/ds3-34-garfos-hd.webp",
+      "/promo/ds3/ds3-frente-hd.webp",
+      "/promo/ds3/ds3-lateral-hd.webp"
     ],
     "specs": {
       "Manufacturer": "EP",
@@ -3512,7 +3514,7 @@
       "Wheels, number front/rear (x=drive wheels)": "1x 1/2",
       "Tread width, front": "597 mm",
       "Tread width, rear": "420 mm",
-      "Max lift height": "3018 mm",
+      "Max lift height": "3916 mm",
       "Height, mast lowered": "2067 mm",
       "Lift": "[\"2930\"] mm",
       "Height, mast extended": "3532 mm",
@@ -3538,18 +3540,17 @@
       "Drive motor rating S2 60 min": "0.75 kW",
       "Lift motor rating at S3 15%": "2.2 kW",
       "Battery voltage": "24 V",
-      "Battery nominal capacity K5": "80/40 Ah",
-      "Battery type": "Lead Acid/Li-ion",
-      "Battery weight": "38 kg",
+      "Battery nominal capacity K5": "40 Ah",
+      "Battery type": "Li-ion",
       "Type of drive unit": "DC",
       "Steering design": "Mechanical",
       "Sound pressure level at the driver's seat": "&lt;74 dB(A)",
-      "Charger output current": "10 A"
+      "Charger output current": "15 A"
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Tecnologia Li-Ion EP",
+        "desc": "Bateria de lítio de 24 V, sem manutenção de água."
       },
       {
         "title": "Alta Eficiência & Ergonomia",

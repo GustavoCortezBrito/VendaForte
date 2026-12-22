@@ -43,7 +43,7 @@ const UNITS = [
 
 const STATS = [
   { value: '2014', label: 'Fundação' },
-  { value: '2021', label: 'Distribuidor EP' },
+  { value: 'EP', label: 'Dealer oficial' },
   { value: '4', label: 'Estados atendidos' },
 ]
 
@@ -64,8 +64,8 @@ export default function AboutPageClient() {
               Nossa história e a nossa missão
             </h1>
             <p className={`mt-6 max-w-xl ${LEAD}`}>
-              Desde 2014 no mercado de equipamentos para movimentação de cargas. Em 2021, tornamo-nos{' '}
-              <strong className="font-semibold text-white">Distribuidor Autorizado EP Equipment</strong> para Santa Catarina,
+              Desde 2014 no mercado de equipamentos para movimentação de cargas. Somos{' '}
+              <strong className="font-semibold text-white">dealer oficial EP Equipment</strong> para Santa Catarina,
               com bases em Chapecó e Joinville, atendendo todo o Sul do Brasil e São Paulo.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -110,21 +110,19 @@ export default function AboutPageClient() {
         <div className={CONTAINER}>
           <Reveal className="max-w-3xl">
             <p className={EYEBROW}>Nossa trajetória</p>
-            <h2 className={`mt-4 ${TITLE} text-white`}>10 anos de experiência</h2>
+            <h2 className={`mt-4 ${TITLE} text-white`}>Mais de 10 anos de experiência</h2>
           </Reveal>
 
           <div className="mt-14 grid gap-12 lg:grid-cols-12 lg:gap-8">
             <Reveal className="space-y-6 lg:col-span-6">
               <p className="text-[15px] leading-relaxed text-neutral-400 lg:text-base">
                 O <strong className="font-semibold text-white">Grupo Venda Forte</strong> iniciou suas atividades em{' '}
-                <strong className="font-semibold text-white">2014</strong> no ramo de Representação Comercial Corporativa, em
-                parceria com a RAC Empilhadeiras de Itajaí-SC, na época autorizada Linde Empilhadeiras do grupo Kion/Still.
+                <strong className="font-semibold text-white">2014</strong> no ramo de Representação Comercial Corporativa.
               </p>
               <p className="text-[15px] leading-relaxed text-neutral-400 lg:text-base">
-                Em <strong className="font-semibold text-white">julho de 2021</strong>, em parceria com a SDO Empilhadeiras de
-                Campinas-SP, fechamos o acordo para ser{' '}
-                <strong className="font-semibold text-white">Distribuidor Autorizado EP Equipment para Santa Catarina</strong>.
-                Hoje, com bases em Chapecó-SC e Joinville-SC, atendemos SC, PR, RS e São Paulo.
+                Hoje somos <strong className="font-semibold text-white">dealer oficial EP Equipment para Santa Catarina</strong>,
+                com uma equipe de especialistas em movimentação de cargas e bases em Chapecó-SC e Joinville-SC, de onde
+                atendemos SC, PR, RS e São Paulo.
               </p>
               <figure className="border-l-2 border-red-500 pl-6">
                 <blockquote className="text-xl font-medium leading-snug tracking-tight text-white lg:text-2xl">
