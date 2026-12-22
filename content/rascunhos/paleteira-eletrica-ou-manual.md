@@ -3,7 +3,7 @@ title: 'Paleteira elétrica ou manual: quando a troca compensa'
 description: 'Paleteira manual ou elétrica? Veja quando a manual ainda basta, os 5 sinais de que a elétrica compensa e o que pesa no custo de cada uma.'
 date: '2026-11-05T09:00:00-03:00'
 author: 'Equipe Venda Forte'
-image: '/blog/covers/f4-guia.webp'
+image: '/blog/covers/f4-financiamento.webp'
 category: 'Guia de compra'
 tags: ['Paleteira manual', 'Paleteira elétrica', 'Troca', 'Custo', 'F4']
 publicacao_prevista: '2026-11-05'

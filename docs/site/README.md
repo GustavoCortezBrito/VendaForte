@@ -177,9 +177,9 @@ avaliações, perguntas frequentes, contato.
 
 ## 10. O que depende de terceiros
 
-- **Números:** a abertura da página Sobre diz "10 anos de experiência" e a empresa existe desde 2014;
-  a faixa de números diz "1.000+ equipamentos, 500+ clientes, 5.000+ manutenções, 98%". O Paulo
-  precisa confirmar quais valem.
+- **Números:** desde 22/12/2026 a faixa da home mostra só fatos conferidos (2014, modelos do catálogo, nota e
+  avaliações do Google, 4 estados). Os antigos "1.000+ equipamentos, 500+ clientes, 5.000+ manutenções, 98%"
+  saíram: nunca foram confirmados. Se o Paulo passar números reais, eles podem voltar (components/Stats.tsx).
 - **Pontos de atendimento:** o site lista 6 cidades; a `/promo` lista 3.
 - **Foto nova da fachada:** a atual é uma foto de 680 px ampliada. Uma foto de celular atual, na
   horizontal, daria ainda mais nitidez e serviria de base para um vídeo melhor.
@@ -326,3 +326,21 @@ respeita `prefers-reduced-motion`.
 
 **Outros ajustes.** Palavras em vermelho dentro de títulos do blog saíram (o vermelho fica em rótulo, ícone e botão); a `meta theme-color` vermelha do
 `app/layout.tsx` conflitava com a escura do `viewport` e foi removida; `lib/social.ts` ganhou os tons escuros dos estados dos textos das redes.
+
+## 17. Revisão visual de 22/12/2026 (home, Sobre, catálogo e blog)
+
+Pedido do usuário: rever as imagens das faixas do blog e do catálogo e melhorar o visual geral, em especial a home e a
+página Sobre, sem mexer na `/promo`.
+
+| Onde | Antes | Agora |
+|---|---|---|
+| Faixa "Em campanha" (catálogo) e destaques da home | DS3 cortada no topo, F4 em foto de armazém | As três no mesmo palco escuro em 16:10, com a máquina inteira (`public/fotos/campanha`, lista em `components/site/campaign.ts`). A F4 é um quadro do vídeo de revelação da /promo |
+| Destaques da home | Textos e ficha copiados (F4 com 200 mm de elevação) | Nome, frase e ficha vêm de `PRODUCTS` da /promo; botão "Ver na campanha" |
+| Tipos do catálogo (home e fim de /produtos) | Cartões só com número ou só com nome | `components/site/TypeTiles.tsx`: uma máquina de cada tipo no palco escuro. A contrabalançada usa o recorte da B3 (a foto da EP é a versão verde) |
+| Soluções (home) | 6 cartões com selos e texto longo | Foto inteira com véu e texto curto; no celular, fileira que rola para o lado |
+| Sobre (home) | Foto da fábrica da EP e 4 ícones genéricos | Linha do tempo (2014 e hoje) e frase do Rodrigo Schilke |
+| Logos de clientes | Cartões brancos | Tom único sobre o escuro (`components/site/ClientLogos.tsx`), também na página Sobre |
+| Página Sobre | Cartões genéricos e frases não confirmadas | Abertura com a fachada de ponta a ponta, faixa de fatos, trajetória, o que fazemos, unidades com endereço e telefone, clientes e contato. O título aparece no primeiro quadro (sem Reveal) |
+| Temas do blog | Capa do artigo mais recente (repetia o cartão de baixo) | Foto fixa por tema em `lib/blog-format.ts` (`categoryCover`) |
+| Capas dos posts | 3 pares repetidos e a mesma B3 em 5 posts | Sete capas trocadas no banco e nos .md, cada uma com foto própria |
+

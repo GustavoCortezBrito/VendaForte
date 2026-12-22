@@ -3,7 +3,7 @@ title: 'Empilhadeira patolada: o que é e quando usar'
 description: 'Empilhadeira patolada, semi-elétrica ou elétrica? Veja a diferença, quando cada uma serve e os modelos EP DS3 e ESL122 da Venda Forte.'
 date: '2026-12-22T18:00:00-03:00'
 author: 'Equipe Venda Forte'
-image: '/blog/covers/ds3-guia.webp'
+image: '/fotos/produtos/esl122/03.webp'
 category: 'Guia de compra'
 tags: ['Empilhadeira patolada', 'Stacker', 'Semi-elétrica', 'DS3', 'ESL122']
 ---

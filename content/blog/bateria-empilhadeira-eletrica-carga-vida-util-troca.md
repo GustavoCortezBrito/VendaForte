@@ -3,7 +3,7 @@ title: 'Bateria de empilhadeira elétrica: carga, vida útil e troca'
 description: 'Como carregar a bateria da empilhadeira elétrica, de lítio ou de chumbo-ácido, os sinais de que ela está no fim e o que conferir antes de trocar.'
 date: '2026-12-22T12:00:00-03:00'
 author: 'Equipe Venda Forte'
-image: '/blog/covers/efl-lition.webp'
+image: '/blog/covers/litio-efl-armazem.webp'
 category: 'Tecnologia'
 tags: ['Bateria', 'Bateria de lítio', 'Chumbo-ácido', 'Manutenção']
 ---

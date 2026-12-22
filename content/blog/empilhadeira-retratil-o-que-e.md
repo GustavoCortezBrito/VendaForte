@@ -3,7 +3,7 @@ title: 'Empilhadeira retrátil: o que é e quando usar'
 description: 'O que é a empilhadeira retrátil, como funciona e quando ela compensa: corredor de 2,7 m, elevação de até 12 m e os modelos EP.'
 date: '2026-12-22T17:30:00-03:00'
 author: 'Equipe Venda Forte'
-image: '/blog/covers/armazem-corredor-alto.webp'
+image: '/blog/fotos/retratil-corredor.webp'
 category: 'Guia de compra'
 tags: ['Empilhadeira retrátil', 'Corredor estreito', 'Porta-paletes', 'CQD20LB', 'CQE15R']
 ---

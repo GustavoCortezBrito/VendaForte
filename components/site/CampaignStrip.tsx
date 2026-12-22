@@ -1,18 +1,13 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
-import { PRODUCT_PHOTOS, PRODUCTS, DS3_SHOTS, type ProductId } from '@/components/promo/promo.config'
+import { PRODUCTS } from '@/components/promo/promo.config'
+import { CAMPAIGN_ORDER, CAMPAIGN_STAGE } from '@/components/site/campaign'
 
 /**
  * Faixa do catálogo com as máquinas da campanha, cada uma levando à sua página (/promo/<máquina>).
- * Sem preço: o valor aparece só na própria campanha.
+ * Sem preço: o valor aparece só na própria campanha. As fotos são as de components/site/campaign.ts.
  */
-const CARDS: { id: ProductId; photo: { src: string; alt: string }; contain: boolean }[] = [
-  { id: 'ds3', photo: DS3_SHOTS.tresQuartos, contain: false },
-  { id: 'efl302b3', photo: PRODUCT_PHOTOS.efl302b3.photos[0], contain: true },
-  { id: 'f4', photo: PRODUCT_PHOTOS.f4.photos[0], contain: false },
-]
-
 export default function CampaignStrip() {
   return (
     <section aria-labelledby="em-campanha" className="mx-auto max-w-7xl px-4 pb-10 pt-8 sm:px-6 lg:px-8">
@@ -26,7 +21,7 @@ export default function CampaignStrip() {
         </Link>
       </div>
       <ul className="mt-4 flex snap-x gap-4 overflow-x-auto pb-2 [scrollbar-width:none] sm:grid sm:grid-cols-3 sm:overflow-visible [&::-webkit-scrollbar]:hidden">
-        {CARDS.map(({ id, photo, contain }) => {
+        {CAMPAIGN_ORDER.map((id) => {
           const product = PRODUCTS[id]
           return (
             <li key={id} className="w-72 shrink-0 snap-start sm:w-auto">
@@ -34,13 +29,13 @@ export default function CampaignStrip() {
                 href={`/promo/${id}`}
                 className="group flex h-full flex-col overflow-hidden rounded-[24px] border border-white/10 bg-ink-raised transition-colors hover:border-white/25 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500/60"
               >
-                <span className="relative block aspect-[16/10] overflow-hidden bg-ink">
+                <span className="relative block aspect-[16/10] overflow-hidden bg-[#050407]">
                   <Image
-                    src={photo.src}
+                    src={CAMPAIGN_STAGE[id].src}
                     alt=""
                     fill
                     sizes="(max-width: 640px) 288px, 33vw"
-                    className={`${contain ? 'object-contain p-4' : 'object-cover'} transition-transform duration-700 ease-out group-hover:scale-[1.04]`}
+                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                   />
                 </span>
                 <span className="flex flex-1 flex-col p-5">

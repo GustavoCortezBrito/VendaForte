@@ -3,7 +3,7 @@ title: 'Checklist para pedir cotação de empilhadeira ou paleteira'
 description: 'O que medir e informar antes de pedir cotação de empilhadeira ou paleteira: carga, altura, corredor, piso, rampa, turnos e recarga. Lista pronta para usar.'
 date: '2026-12-22T15:00:00-03:00'
 author: 'Equipe Venda Forte'
-image: '/blog/covers/capacidade-carga.webp'
+image: '/blog/fotos/corredor-estantes.webp'
 category: 'Guia de compra'
 tags: ['Cotação', 'Checklist', 'Como escolher', 'Empilhadeira', 'Paleteira']
 ---

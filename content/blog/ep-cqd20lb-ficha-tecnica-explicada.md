@@ -3,7 +3,7 @@ title: 'EP CQD20LB: a retrátil de 12 metros explicada'
 description: 'Altura de elevação, capacidade em altura, bateria de lítio e corredor da empilhadeira retrátil EP CQD20LB de 2.000 kg, pela ficha oficial da EP.'
 date: '2026-12-22T11:00:00-03:00'
 author: 'Equipe Venda Forte'
-image: '/fotos/produtos/cqd20lb/03.webp'
+image: '/fotos/produtos/cqd20lb/01.webp'
 category: 'Máquinas EP'
 tags: ['CQD20LB', 'Empilhadeira retrátil', 'Ficha técnica', 'Bateria de lítio']
 ---

@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import ForkliftsCatalogClient from '@/components/ForkliftsCatalogClient'
 import CampaignStrip from '@/components/site/CampaignStrip'
-import { TYPE_PAGES, allProducts, productsOfType, toCatalogItem } from '@/lib/catalog'
+import TypeTiles from '@/components/site/TypeTiles'
+import { allProducts, toCatalogItem } from '@/lib/catalog'
 
 const ITEMS_PER_PAGE = 12
 const totalPages = Math.ceil(allProducts.length / ITEMS_PER_PAGE)
@@ -56,19 +56,9 @@ export default async function ProdutosPage({ searchParams }: Props) {
         <h2 id="por-tipo" className="text-xl font-bold tracking-tight text-white">
           Veja por tipo de equipamento
         </h2>
-        <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {TYPE_PAGES.map((type) => (
-            <li key={type.slug}>
-              <Link
-                href={`/produtos/tipo/${type.slug}`}
-                className="block rounded-2xl border border-white/10 bg-ink-raised p-4 transition-colors hover:border-red-500/30"
-              >
-                <span className="block font-bold text-white">{type.label}</span>
-                <span className="mt-1 block text-xs text-neutral-400">{productsOfType(type).length} modelos com ficha técnica</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-5">
+          <TypeTiles />
+        </div>
       </section>
     </ForkliftsCatalogClient>
   )

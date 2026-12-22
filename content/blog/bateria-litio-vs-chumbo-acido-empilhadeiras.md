@@ -17,7 +17,7 @@ Este artigo compara as duas no que muda na operação: recarga, vida útil, manu
 - **Chumbo-ácido:** a recarga completa leva várias horas e precisa ser feita de uma vez. Recargas curtas no meio do turno encurtam a vida da bateria. Por isso, quem trabalha em mais de um turno costuma ter uma bateria reserva por máquina e fazer a troca física, que exige equipamento e espaço próprios.
 - **Íon-lítio:** aceita a **carga de oportunidade**. O operador liga a máquina no carregador no café ou no almoço, mesmo com a bateria pela metade, sem prejudicar as células. Com recargas nas pausas, muitas operações dispensam a bateria reserva. O tempo de recarga depende da bateria e do carregador de cada modelo.
 
-![Módulo de bateria de íon-lítio da EP Equipment](https://cdn.ep-portal.net/products/attr_11/1761229940044-cv0r21.webp)
+![Paleteira elétrica EP em um armazém](https://cdn.ep-portal.net/products/attr_11/1761229940044-cv0r21.webp)
 
 ## 2. Vida útil
 

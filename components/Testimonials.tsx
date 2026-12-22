@@ -4,7 +4,12 @@ import { useCallback, useEffect, useState } from 'react'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Star } from 'lucide-react'
 import { useDragScroll } from '@/components/useDragScroll'
 import { Reveal } from '@/components/promo/ui'
+import ClientLogos from '@/components/site/ClientLogos'
 import { CARD, CONTAINER, EYEBROW, SECTION, TITLE } from '@/components/site/styles'
+
+/** Nota e total de avaliações do perfil no Google (conferidos em 02/11/2026). Também aparecem na faixa de números da home. */
+export const GOOGLE_RATING = '5,0'
+export const GOOGLE_REVIEWS = 17
 
 const TESTIMONIALS = [
   { name: 'Gabriela Berger', reviews: '5 avaliações', text: 'Ambiente amplo, bom atendimento dos funcionários, prestativos. Obtive resposta rápida do orçamento! Produto de qualidade, recomendo!' },
@@ -20,16 +25,6 @@ const TESTIMONIALS = [
   { name: 'Derlei Vieira', reviews: '4 avaliações', text: 'Excelente atendimento' },
 ]
 
-const CLIENTS = [
-  { name: 'Adami', url: '/images/clients/adami-new.svg' },
-  { name: 'BRF', url: '/images/clients/brf.png' },
-  { name: 'Copacol', url: '/images/clients/copacol.png' },
-  { name: 'GT Foods', url: '/images/clients/gtfoods.png' },
-  { name: 'JBS', url: '/images/clients/jbs.png' },
-  { name: 'Muffato', url: '/images/clients/muffato.png' },
-  { name: 'Randon', url: '/images/clients/randon.png' },
-  { name: 'Seara', url: '/images/clients/seara.png' },
-]
 
 const initials = (name: string) =>
   name
@@ -94,9 +89,9 @@ export default function Testimonials() {
             <p className={EYEBROW}>Avaliações</p>
             <h2 className={`mt-4 ${TITLE} text-white`}>O que dizem sobre a Venda Forte</h2>
             <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
-              <span className="text-3xl font-bold tracking-[-0.045em] text-white">5,0</span>
+              <span className="text-3xl font-bold tracking-[-0.045em] text-white">{GOOGLE_RATING}</span>
               <Stars />
-              <span className="text-sm text-neutral-400">17 avaliações no Google</span>
+              <span className="text-sm text-neutral-400">{GOOGLE_REVIEWS} avaliações no Google</span>
               <a
                 href="https://maps.app.goo.gl/JU9AaTSb7JFw1qJ68"
                 target="_blank"
@@ -146,17 +141,9 @@ export default function Testimonials() {
           ))}
         </ul>
 
-        {/* Logos em cartões brancos: a maioria é colorida em fundo branco, e a da Adami é preta */}
         <Reveal className="mt-16 border-t border-white/10 pt-12">
           <p className="text-sm font-semibold text-neutral-400">Empresas que confiam em nós</p>
-          <ul className="mt-6 grid grid-cols-4 gap-3 lg:grid-cols-8">
-            {CLIENTS.map((client) => (
-              <li key={client.name} className="flex h-20 items-center justify-center rounded-2xl bg-white p-4">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={client.url} alt={`Logo ${client.name}`} width={160} height={80} loading="lazy" className="max-h-full w-auto object-contain" />
-              </li>
-            ))}
-          </ul>
+          <ClientLogos className="mt-6" />
         </Reveal>
       </div>
     </section>

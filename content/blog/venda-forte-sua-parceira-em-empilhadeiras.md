@@ -3,7 +3,7 @@ title: 'Venda Forte: dealer EP Equipment no Sul do Brasil'
 description: 'A história da Venda Forte, dealer oficial EP Equipment em Santa Catarina, com bases em Chapecó e Joinville, e como atendemos a região.'
 date: '2026-08-10'
 author: 'Rodrigo Schilke'
-image: '/sede.png'
+image: '/fotos/home/fachada.webp'
 category: 'Empresa'
 tags: ['Venda Forte', 'EP Equipment', 'Empilhadeiras', 'Santa Catarina']
 ---

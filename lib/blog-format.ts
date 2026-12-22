@@ -85,6 +85,23 @@ const CATEGORY_INTROS: Record<string, string> = {
 
 export const categoryIntro = (name: string): string | undefined => CATEGORY_INTROS[name]
 
+/**
+ * Capa fixa de cada tema em "Explore por tema". Antes era a capa do artigo mais recente, o que repetia no
+ * cartão a mesma imagem do primeiro artigo da lista logo abaixo e mudava sozinha a cada post novo. Aqui
+ * cada tema tem uma foto própria, que não é capa de nenhum artigo da primeira página.
+ */
+const CATEGORY_COVERS: Record<string, string> = {
+  'Guia de compra': '/blog/covers/tipos-empilhadeira.webp',
+  'Máquinas EP': '/blog/fotos/carga-elevada.webp',
+  Custos: '/blog/covers/efl-custos.webp',
+  Tecnologia: '/blog/covers/bateria-litio-modulo.webp',
+  'Segurança e normas': '/blog/covers/nr11-seguranca.webp',
+  'Aplicações': '/blog/covers/camara-fria-wpl202.webp',
+  Empresa: '/fotos/home/fachada.webp',
+}
+
+export const categoryCover = (name: string): string | undefined => CATEGORY_COVERS[name]
+
 /** Artigos por página, fora o destaque da primeira. */
 export const POSTS_PER_PAGE = 9
 

@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { X } from 'lucide-react'
 import { EASE_OUT } from '@/components/promo/ui'
-import { blogHref, categoryIntro, categoryOf, type BlogPostSummary } from '@/lib/blog-format'
+import { blogHref, categoryCover, categoryIntro, categoryOf, type BlogPostSummary } from '@/lib/blog-format'
 import { buildListing, listingTitle, parseBlogPath, sortSuffix, type SortOrder } from '@/lib/blog-list'
 import CategoryTiles from './CategoryTiles'
 import FeaturedPost from './FeaturedPost'
@@ -71,11 +71,13 @@ export default function BlogExplorer({ posts, guides }: BlogExplorerProps) {
     [reduceMotion]
   )
 
-  // Capa de cada tema: a do artigo mais recente dele
+  // Capa de cada tema: a foto fixa do tema; um tema novo, sem foto própria, usa a do artigo mais recente dele
   const covers: Record<string, string> = {}
   for (const item of categories) {
-    const newest = posts.find((post) => categoryOf(post) === item.name)
-    if (newest?.image) covers[item.slug] = newest.image
+    const fixed = categoryCover(item.name)
+    const newest = fixed ? undefined : posts.find((post) => categoryOf(post) === item.name)
+    const cover = fixed ?? newest?.image
+    if (cover) covers[item.slug] = cover
   }
 
   const changeSort = (next: SortOrder) => {
