@@ -12,7 +12,6 @@ import { whatsappUrl } from '@/components/promo/promo.config'
 import {
   TYPE_PAGES,
   TYPE_PAGE_SIZE,
-  energyLabel,
   numberOf,
   productsOfType,
   statsOf,
@@ -20,7 +19,7 @@ import {
   typePageBySlug,
 } from '@/lib/catalog'
 import { pageWindow } from '@/lib/blog-format'
-import { formatLift } from '@/lib/product-seo'
+import { energyLabel, formatLift } from '@/lib/product-seo'
 import { SITE_URL } from '@/lib/site'
 
 interface Props {
@@ -209,9 +208,9 @@ export default async function TypePage({ params, searchParams }: Props) {
                       </td>
                     )}
                     <td className="px-3 py-2.5 sm:px-4 whitespace-nowrap tabular-nums text-neutral-300">{product.capacity}</td>
-                    <td className="px-3 py-2.5 sm:px-4 whitespace-nowrap tabular-nums text-neutral-300">{formatLift(product.liftingHeight)}</td>
+                    <td className="px-3 py-2.5 sm:px-4 whitespace-nowrap tabular-nums text-neutral-300">{formatLift(product.liftingHeight) || '—'}</td>
                     <td className="hidden px-3 py-2.5 sm:px-4 text-neutral-300 sm:table-cell">{energyLabel(product)}</td>
-                    <td className="hidden px-3 py-2.5 sm:px-4 tabular-nums text-neutral-300 sm:table-cell">{turningLabel(product.turningRadius)}</td>
+                    <td className="hidden px-3 py-2.5 sm:px-4 tabular-nums text-neutral-300 sm:table-cell">{turningLabel(product.turningRadius) || '—'}</td>
                   </tr>
                 ))}
               </tbody>

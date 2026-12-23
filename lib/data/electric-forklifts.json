@@ -189,13 +189,12 @@
     "capacity": "1.500 kg",
     "liftingHeight": "105 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "AGM",
     "turningRadius": "1440 mm",
     "travelSpeed": "4/4.5 km/h",
-    "description": "A paleteira elétrica EP EPT20-15ET9 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A paleteira elétrica EP EPT20-15ET9 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/ept20-15et9/",
@@ -250,8 +249,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria AGM",
+        "desc": "Bateria AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -457,13 +456,12 @@
     "capacity": "1.500 kg",
     "liftingHeight": "115 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "AGM",
     "turningRadius": "1475 mm",
     "travelSpeed": "4.5/5 km/h",
-    "description": "A paleteira elétrica EP EPT20-15ET2 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A paleteira elétrica EP EPT20-15ET2 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/ept20-15et2/",
@@ -516,8 +514,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria AGM",
+        "desc": "Bateria AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -817,13 +815,12 @@
     "capacity": "1.500 kg",
     "liftingHeight": "115 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "AGM",
     "turningRadius": "1485 mm",
     "travelSpeed": "4 / 4.5 km/h",
-    "description": "A paleteira elétrica EP EPT20-15ET é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A paleteira elétrica EP EPT20-15ET é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/ept20-15et/",
@@ -876,8 +873,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria AGM",
+        "desc": "Bateria AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -1629,7 +1626,7 @@
     "categorySlug": "paleteiras-eletricas",
     "type": "Paleteira Elétrica",
     "capacity": "1.800 kg",
-    "liftingHeight": "3.000 mm",
+    "liftingHeight": "",
     "batteryVoltage": "24 V",
     "batteryType": "Li-Ion",
     "turningRadius": "1465 mm",
@@ -1709,7 +1706,7 @@
     "type": "Paleteira Elétrica",
     "capacity": "1.500 kg",
     "liftingHeight": "105 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "48 V",
     "batteryType": "Li-Ion",
     "turningRadius": "1360 mm",
     "travelSpeed": "4/4.5 km/h",
@@ -2697,13 +2694,12 @@
     "capacity": "1.200 kg",
     "liftingHeight": "3.013 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "AGM",
     "turningRadius": "1462 mm",
     "travelSpeed": "4.0/4.5 km/h",
-    "description": "A empilhadeira patolada EP EST124 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A empilhadeira patolada EP EST124 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/est124/",
@@ -2768,8 +2764,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria AGM",
+        "desc": "Bateria AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -3084,13 +3080,12 @@
     "capacity": "1.200 kg",
     "liftingHeight": "3.013 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "AGM",
     "turningRadius": "1464 mm",
     "travelSpeed": "4.2/4.5 km/h",
-    "description": "A empilhadeira patolada EP EST122 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A empilhadeira patolada EP EST122 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/est122/",
@@ -3155,8 +3150,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria AGM",
+        "desc": "Bateria AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -4738,13 +4733,13 @@
     "capacity": "1.200 kg",
     "liftingHeight": "4.080 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "Li-Ion/AGM",
     "turningRadius": "1475 mm",
     "travelSpeed": "4.0/4.5 km/h",
-    "description": "A empilhadeira patolada EP ESA121-D é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A empilhadeira patolada EP ESA121-D é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de lítio ou AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/esa121-d/",
@@ -4807,8 +4802,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria de lítio ou AGM",
+        "desc": "Bateria de lítio ou AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -4835,13 +4830,12 @@
     "capacity": "1.200 kg",
     "liftingHeight": "3.890 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "AGM",
     "turningRadius": "1450 mm",
     "travelSpeed": "4.0/4.5 km/h",
-    "description": "A empilhadeira patolada EP DS4-D é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A empilhadeira patolada EP DS4-D é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/ds4-d/",
@@ -4904,8 +4898,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria AGM",
+        "desc": "Bateria AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -5217,13 +5211,12 @@
     "capacity": "1.500 kg",
     "liftingHeight": "4.165 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "AGM",
     "turningRadius": "1500 mm",
     "travelSpeed": "5/5 km/h",
-    "description": "A empilhadeira patolada EP ES15-15ES é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A empilhadeira patolada EP ES15-15ES é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/es15-15es/",
@@ -5283,8 +5276,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria AGM",
+        "desc": "Bateria AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -5412,13 +5405,13 @@
     "capacity": "1.200 kg",
     "liftingHeight": "1.953 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "Li-Ion/AGM",
     "turningRadius": "1452 mm",
     "travelSpeed": "4.0/4.5 km/h",
-    "description": "A empilhadeira patolada EP ESA121-M é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A empilhadeira patolada EP ESA121-M é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de lítio ou AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/esa121-m/",
@@ -5489,8 +5482,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria de lítio ou AGM",
+        "desc": "Bateria de lítio ou AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -5517,13 +5510,12 @@
     "capacity": "1.200 kg",
     "liftingHeight": "4.113 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "AGM",
     "turningRadius": "1480 mm",
     "travelSpeed": "4.0/4.5 km/h",
-    "description": "A empilhadeira patolada EP ESA121 Duplex é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A empilhadeira patolada EP ESA121 Duplex é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/esa121-duplex/",
@@ -5594,8 +5586,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria AGM",
+        "desc": "Bateria AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -6533,13 +6525,12 @@
     "capacity": "1.500 kg",
     "liftingHeight": "3.013 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "AGM",
     "turningRadius": "1884 mm",
     "travelSpeed": "4.0/4.5 km/h",
-    "description": "A empilhadeira patolada EP ESR151 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A empilhadeira patolada EP ESR151 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/esr151/",
@@ -6603,8 +6594,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria AGM",
+        "desc": "Bateria AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -7128,7 +7119,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "4.500 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2680 mm",
     "travelSpeed": "24/25 km/h",
@@ -7200,7 +7191,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -7231,7 +7224,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "5.500 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2730 mm",
     "travelSpeed": "24/25 km/h",
@@ -7303,7 +7296,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -7334,7 +7329,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "1.000 kg",
     "liftingHeight": "4.500 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "80 V",
     "batteryType": "Li-Ion",
     "turningRadius": "1422 mm",
     "travelSpeed": "11/13 km/h",
@@ -7433,7 +7428,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "5.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2730 mm",
     "travelSpeed": "24/25 km/h",
@@ -7506,7 +7501,8 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -7537,7 +7533,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "4.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2680 mm",
     "travelSpeed": "24/25 km/h",
@@ -7609,7 +7605,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -7640,7 +7638,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "1.500 kg",
     "liftingHeight": "4.500 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "80 V",
     "batteryType": "Li-Ion",
     "turningRadius": "1572 mm",
     "travelSpeed": "11/13 km/h",
@@ -7744,7 +7742,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "5.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3235 mm",
     "travelSpeed": "25/26 km/h",
@@ -7816,7 +7814,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -7847,7 +7847,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "5.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2730 mm",
     "travelSpeed": "24/25 km/h",
@@ -7919,7 +7919,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -8248,7 +8250,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "1.200 kg",
     "liftingHeight": "4.500 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "80 V",
     "batteryType": "Li-Ion",
     "turningRadius": "1519 mm",
     "travelSpeed": "11/13 km/h",
@@ -8769,7 +8771,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "8.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "80 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3605 mm",
     "travelSpeed": "29/30 km/h",
@@ -8873,7 +8875,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "8.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "80 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3605 mm",
     "travelSpeed": "29/30 km/h",
@@ -8942,7 +8944,6 @@
       "Drive motor rating S2 60 min": "60 kW",
       "Lift motor rating at S3 15%": "78.5 kW",
       "Battery voltage": "309 V",
-      "Battery nominal capacity K5": "309V/314Ah Ah",
       "Battery type": "Li-Ion",
       "Battery weight": "850 kg",
       "Energy consumption according to DIN EN 16796": "/ ¹⁾kWh/h",
@@ -8952,7 +8953,8 @@
       "Oil volume for attachments": "/ℓ/min",
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
-      "Charger output current": "/ A"
+      "Charger output current": "/ A",
+      "Battery voltage/nominal capacity": "309V/314AhV/Ah"
     },
     "highlights": [
       {
@@ -8983,7 +8985,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "16.000 kg",
     "liftingHeight": "8.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "618 V",
     "batteryType": "Li-Ion",
     "turningRadius": "4650 mm",
     "travelSpeed": "20/20 km/h",
@@ -9056,7 +9058,8 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "＜75 dB(A)",
       "Charger output current": "115 A",
-      "Max lift height": "8000 mm"
+      "Max lift height": "8000 mm",
+      "Battery type": "Li-Ion"
     },
     "highlights": [
       {
@@ -9087,7 +9090,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "25.000 kg",
     "liftingHeight": "5.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "618 V",
     "batteryType": "Li-Ion",
     "turningRadius": "6350 mm",
     "travelSpeed": "22/22 km/h",
@@ -9160,7 +9163,8 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "＜75 dB(A)",
       "Charger output current": "115 A",
-      "Max lift height": "5000 mm"
+      "Max lift height": "5000 mm",
+      "Battery type": "Li-Ion"
     },
     "highlights": [
       {
@@ -9191,7 +9195,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "18.000 kg",
     "liftingHeight": "8.000 mm",
-    "batteryVoltage": "80 V",
+    "batteryVoltage": "618 V",
     "batteryType": "Li-Ion",
     "turningRadius": "5175 mm",
     "travelSpeed": "20/28 km/h",
@@ -9264,7 +9268,8 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "＜75 dB(A)",
       "Charger output current": "115 A",
-      "Max lift height": "8000 mm"
+      "Max lift height": "8000 mm",
+      "Battery type": "Li-Ion"
     },
     "highlights": [
       {
@@ -9295,7 +9300,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "7.500 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3255 mm",
     "travelSpeed": "25/26 km/h",
@@ -9367,7 +9372,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -9398,7 +9405,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "18.000 kg",
     "liftingHeight": "8.000 mm",
-    "batteryVoltage": "80 V",
+    "batteryVoltage": "618 V",
     "batteryType": "Li-Ion",
     "turningRadius": "5175 mm",
     "travelSpeed": "20/20 km/h",
@@ -9471,7 +9478,8 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "＜75 dB(A)",
       "Charger output current": "115 A",
-      "Max lift height": "8000 mm"
+      "Max lift height": "8000 mm",
+      "Battery type": "Li-Ion"
     },
     "highlights": [
       {
@@ -9502,7 +9510,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "16.000 kg",
     "liftingHeight": "8.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "618 V",
     "batteryType": "Li-Ion",
     "turningRadius": "4950 mm",
     "travelSpeed": "20/20 km/h",
@@ -9575,7 +9583,8 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "＜75 dB(A)",
       "Charger output current": "115 A",
-      "Max lift height": "8000 mm"
+      "Max lift height": "8000 mm",
+      "Battery type": "Li-Ion"
     },
     "highlights": [
       {
@@ -9606,7 +9615,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "16.000 kg",
     "liftingHeight": "8.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "618 V",
     "batteryType": "Li-Ion",
     "turningRadius": "5175 mm",
     "travelSpeed": "20/20 km/h",
@@ -9679,7 +9688,8 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "＜75 dB(A)",
       "Charger output current": "115 A",
-      "Max lift height": "8000 mm"
+      "Max lift height": "8000 mm",
+      "Battery type": "Li-Ion"
     },
     "highlights": [
       {
@@ -9710,7 +9720,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "12.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "4130 mm",
     "travelSpeed": "26/27 km/h",
@@ -9782,7 +9792,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -9813,7 +9825,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "7.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3255 mm",
     "travelSpeed": "25/26 km/h",
@@ -9885,7 +9897,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -9916,7 +9930,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "8.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "80 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3605 mm",
     "travelSpeed": "29/30 km/h",
@@ -9988,7 +10002,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -10019,7 +10035,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "5.500 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3235 mm",
     "travelSpeed": "25/26 km/h",
@@ -10091,7 +10107,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -10122,7 +10140,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "6.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3235 mm",
     "travelSpeed": "25/26 km/h",
@@ -10194,7 +10212,9 @@
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "/ dB(A)",
       "Charger output current": "/ A",
-      "Max lift height": "7000 mm"
+      "Max lift height": "7000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "309 V"
     },
     "highlights": [
       {
@@ -10322,7 +10342,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "3.500 kg",
     "liftingHeight": "6.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "80 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2395 mm",
     "travelSpeed": "19/20 km/h",
@@ -10393,7 +10413,9 @@
       "Oil volume for attachments": "35ℓ/min",
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "﹤70 dB(A)",
-      "Max lift height": "6000 mm"
+      "Max lift height": "6000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "80 V"
     },
     "highlights": [
       {
@@ -10733,7 +10755,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "3.000 kg",
     "liftingHeight": "6.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "80 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2352 mm",
     "travelSpeed": "19/20 km/h",
@@ -10804,7 +10826,9 @@
       "Oil volume for attachments": "35ℓ/min",
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "﹤70 dB(A)",
-      "Max lift height": "6000 mm"
+      "Max lift height": "6000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "80 V"
     },
     "highlights": [
       {
@@ -10932,7 +10956,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "2.500 kg",
     "liftingHeight": "6.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "80 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2260 mm",
     "travelSpeed": "19/20 km/h",
@@ -11003,7 +11027,9 @@
       "Oil volume for attachments": "35ℓ/min",
       "Steering design": "Hydraulic",
       "Sound pressure level at the driver's seat": "﹤70 dB(A)",
-      "Max lift height": "6000 mm"
+      "Max lift height": "6000 mm",
+      "Battery type": "Li-Ion",
+      "Battery voltage": "80 V"
     },
     "highlights": [
       {
@@ -11235,7 +11261,7 @@
     "type": "3 Rodas Li-Ion",
     "capacity": "8.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "80 V",
+    "batteryVoltage": "309 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3605 mm",
     "travelSpeed": "29/30 km/h",
@@ -14831,7 +14857,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "5.500 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2730 mm",
     "travelSpeed": "16/17 km/h",
@@ -14928,7 +14954,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "5.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2730 mm",
     "travelSpeed": "16/17 km/h",
@@ -15026,7 +15052,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "5.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3235 mm",
     "travelSpeed": "16.5/17 km/h",
@@ -15330,7 +15356,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "4.500 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2680 mm",
     "travelSpeed": "16/17 km/h",
@@ -16313,7 +16339,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "6.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3235 mm",
     "travelSpeed": "16.5/17 km/h",
@@ -16411,7 +16437,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "10.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3605 mm",
     "travelSpeed": "16.5/17 km/h",
@@ -16509,7 +16535,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "7.500 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3255 mm",
     "travelSpeed": "16.5/17 km/h",
@@ -16997,7 +17023,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "5.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "2730 mm",
     "travelSpeed": "16/17 km/h",
@@ -17095,7 +17121,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "8.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "80 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3605 mm",
     "travelSpeed": "16.5/17 km/h",
@@ -17293,7 +17319,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "7.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "24 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3255 mm",
     "travelSpeed": "16.5/17 km/h",
@@ -17489,7 +17515,7 @@
     "type": "4 Rodas Li-Ion",
     "capacity": "8.000 kg",
     "liftingHeight": "7.000 mm",
-    "batteryVoltage": "80 V",
+    "batteryVoltage": "96 V",
     "batteryType": "Li-Ion",
     "turningRadius": "3605 mm",
     "travelSpeed": "16.5/17 km/h",
@@ -18182,32 +18208,37 @@
     "id": "max-8-ic",
     "slug": "max-8-ic",
     "title": "MAX-8 IC",
-    "subtitle": "Empilhadeira Contrabalançada EP MAX-8 IC • 1.500 kg",
+    "subtitle": "Empilhadeira Contrabalançada EP MAX-8 IC • 1.500 a 3.500 kg",
     "category": "Empilhadeiras Contrabalançadas",
     "categorySlug": "empilhadeiras-eletricas",
     "type": "4 Rodas Li-Ion",
-    "capacity": "1.500 kg",
-    "liftingHeight": "3.000 mm",
-    "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
-    "turningRadius": "1.350 mm",
-    "travelSpeed": "4.5 / 5.0 km/h",
-    "description": "A empilhadeira contrabalançada EP MAX-8 IC é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "capacity": "1.500 a 3.500 kg",
+    "liftingHeight": "6.000 mm",
+    "batteryVoltage": "",
+    "batteryType": "",
+    "turningRadius": "",
+    "travelSpeed": "até 20 km/h",
+    "description": "A empilhadeira contrabalançada EP MAX-8 IC é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com motor a diesel ou GLP/gasolina.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
+      "Operação contínua",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/max-8-ic/",
     "mainImage": "https://cdn.ep-portal.net/products/attr_5/1762424657535-ja83jn.webp",
     "galleryImages": [],
     "specs": {
-      "Model designation": "MAX-8 IC"
+      "Model designation": "MAX-8 IC",
+      "Drive": "Diesel ou GLP/gasolina",
+      "Rated capacity": "1500 a 3500 kg",
+      "Max lift height": "6000 mm",
+      "Travel speed, laden/unladen": "até 20 km/h",
+      "Max. gradeability, laden/unladen": "até 20%"
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Motor a diesel ou GLP/gasolina",
+        "desc": "Motor a diesel ou GLP/gasolina, conforme a página do modelo na EP."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -18521,32 +18552,38 @@
     "id": "max-3-ic",
     "slug": "max-3-ic",
     "title": "MAX-3 IC",
-    "subtitle": "Empilhadeira Contrabalançada EP MAX-3 IC • 1.500 kg",
+    "subtitle": "Empilhadeira Contrabalançada EP MAX-3 IC • 2.000 a 4.000 kg",
     "category": "Empilhadeiras Contrabalançadas",
     "categorySlug": "empilhadeiras-eletricas",
     "type": "3 Rodas Li-Ion",
-    "capacity": "1.500 kg",
-    "liftingHeight": "3.000 mm",
-    "batteryVoltage": "24 V",
-    "batteryType": "Li-Ion",
-    "turningRadius": "1.350 mm",
-    "travelSpeed": "4.5 / 5.0 km/h",
-    "description": "A empilhadeira contrabalançada EP MAX-3 IC é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "capacity": "2.000 a 4.000 kg",
+    "liftingHeight": "4.500 mm",
+    "batteryVoltage": "",
+    "batteryType": "",
+    "turningRadius": "2700 mm",
+    "travelSpeed": "até 19 km/h",
+    "description": "A empilhadeira contrabalançada EP MAX-3 IC é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com motor a diesel.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
+      "Operação contínua",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/max-3-ic/",
     "mainImage": "https://cdn.ep-portal.net/products/attr_5/1762426666586-242oz4.webp",
     "galleryImages": [],
     "specs": {
-      "Model designation": "MAX-3 IC"
+      "Model designation": "MAX-3 IC",
+      "Drive": "Diesel",
+      "Rated capacity": "2000 a 4000 kg",
+      "Max lift height": "4500 mm",
+      "Turning radius": "2700 mm",
+      "Travel speed, laden/unladen": "até 19 km/h",
+      "Max. gradeability, laden/unladen": "até 15%"
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Motor a diesel",
+        "desc": "Motor a diesel, conforme a página do modelo na EP."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -20435,13 +20472,13 @@
     "capacity": "1.500 kg",
     "liftingHeight": "7.500 mm",
     "batteryVoltage": "48 V",
-    "batteryType": "Li-Ion",
+    "batteryType": "Li-Ion/AGM",
     "turningRadius": "1765 mm",
     "travelSpeed": "8.5/9 km/h",
-    "description": "A empilhadeira retrátil EP CQD15S é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
+    "description": "A empilhadeira retrátil EP CQD15S é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de lítio ou AGM.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua com bateria Íon-Lítio",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cqd15s/",
@@ -20509,8 +20546,8 @@
     },
     "highlights": [
       {
-        "title": "Tecnologia Li-Ion EP",
-        "desc": "Bateria de lítio sem manutenção de água e recarga oportuna rápida."
+        "title": "Bateria de lítio ou AGM",
+        "desc": "Bateria de lítio ou AGM, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -20621,7 +20658,7 @@
     "categorySlug": "selecionadoras-pedidos",
     "type": "Rebocador Elétrico",
     "capacity": "6.000 kg",
-    "liftingHeight": "3.000 mm",
+    "liftingHeight": "",
     "batteryVoltage": "48 V",
     "batteryType": "Chumbo-Ácido",
     "turningRadius": "1780 mm",
@@ -20708,7 +20745,7 @@
     "categorySlug": "selecionadoras-pedidos",
     "type": "Rebocador Elétrico",
     "capacity": "3.000 kg",
-    "liftingHeight": "3.000 mm",
+    "liftingHeight": "",
     "batteryVoltage": "24 V",
     "batteryType": "Chumbo-Ácido",
     "turningRadius": "1168 mm",
@@ -20787,10 +20824,10 @@
     "categorySlug": "selecionadoras-pedidos",
     "type": "Rebocador Elétrico",
     "capacity": "1.000 kg",
-    "liftingHeight": "3.000 mm",
+    "liftingHeight": "",
     "batteryVoltage": "2x12 V",
     "batteryType": "Li-Ion",
-    "turningRadius": "1.350 mm",
+    "turningRadius": "",
     "travelSpeed": "4.5/5 km/h",
     "description": "A selecionadora / rebocador EP QDD10 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
     "applications": [
@@ -21158,10 +21195,10 @@
     "categorySlug": "selecionadoras-pedidos",
     "type": "Rebocador Elétrico",
     "capacity": "1.000 kg",
-    "liftingHeight": "3.000 mm",
+    "liftingHeight": "",
     "batteryVoltage": "24 V",
     "batteryType": "Li-Ion",
-    "turningRadius": "1.350 mm",
+    "turningRadius": "",
     "travelSpeed": "4.5/5 km/h",
     "description": "A selecionadora / rebocador EP QDD10L é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com tecnologia de bateria Íon-Lítio.",
     "applications": [
@@ -21236,7 +21273,7 @@
     "categorySlug": "selecionadoras-pedidos",
     "type": "Rebocador Elétrico",
     "capacity": "3.000 kg",
-    "liftingHeight": "3.000 mm",
+    "liftingHeight": "",
     "batteryVoltage": "48 V",
     "batteryType": "Chumbo-Ácido",
     "turningRadius": "1780 mm",
@@ -21321,7 +21358,7 @@
     "categorySlug": "selecionadoras-pedidos",
     "type": "Rebocador Elétrico",
     "capacity": "4.500 kg",
-    "liftingHeight": "3.000 mm",
+    "liftingHeight": "",
     "batteryVoltage": "24 V",
     "batteryType": "Chumbo-Ácido",
     "turningRadius": "1168 mm",
@@ -21598,7 +21635,7 @@
     "type": "Selecionadora de Pedidos",
     "capacity": "136 kg",
     "liftingHeight": "5.710 mm",
-    "batteryVoltage": "48 V",
+    "batteryVoltage": "24 V",
     "batteryType": "Li-Ion",
     "turningRadius": "1450 mm",
     "travelSpeed": "5.5/5.5 km/h",

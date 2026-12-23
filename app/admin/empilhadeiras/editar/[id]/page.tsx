@@ -32,7 +32,7 @@ function Field({ label, children, hint }: { label: string; children: React.React
 function CatalogCardPreview({ title, subtitle, capacity, liftingHeight, batteryVoltage, mainImage }: {
   title: string; subtitle: string; capacity: string; liftingHeight: string; batteryVoltage: string; mainImage: string
 }) {
-  const badge = batteryVoltage.trim().toUpperCase().replace(' ', '') || '80V'
+  const badge = batteryVoltage.trim()
   return (
     <div className="bg-ink-raised rounded-[28px] border border-white/[0.06] overflow-hidden">
       <div className="relative">
@@ -47,9 +47,11 @@ function CatalogCardPreview({ title, subtitle, capacity, liftingHeight, batteryV
             </div>
           )}
         </div>
-        <span className="absolute top-3 left-3 bg-red-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">
-          {badge} LI-ION
-        </span>
+        {badge && (
+          <span className="absolute top-3 left-3 bg-red-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow">
+            {badge}
+          </span>
+        )}
       </div>
       <div className="p-4 space-y-3">
         <div>
@@ -125,8 +127,8 @@ export default function EditarEquipamentoPage({ params }: Props) {
   const [type,        setType]       = useState('')
   const [capacity,    setCapacity]   = useState('')
   const [liftHeight,  setLiftH]      = useState('')
-  const [voltage,     setVoltage]    = useState('80 V')
-  const [battType,    setBattType]   = useState('Li-Ion')
+  const [voltage,     setVoltage]    = useState('')
+  const [battType,    setBattType]   = useState('')
   const [turning,     setTurning]    = useState('')
   const [speed,       setSpeed]      = useState('')
   const [description, setDesc]       = useState('')
@@ -145,8 +147,8 @@ export default function EditarEquipamentoPage({ params }: Props) {
         const f = d.forklift
         setFormId(f.id||''); setSlug(f.slug||''); setTitle(f.title||'')
         setSubtitle(f.subtitle||''); setType(f.type||''); setCapacity(f.capacity||'')
-        setLiftH(f.liftingHeight||''); setVoltage(f.batteryVoltage||'80 V')
-        setBattType(f.batteryType||'Li-Ion'); setTurning(f.turningRadius||'')
+        setLiftH(f.liftingHeight||''); setVoltage(f.batteryVoltage||'')
+        setBattType(f.batteryType||''); setTurning(f.turningRadius||'')
         setSpeed(f.travelSpeed||''); setDesc(f.description||''); setUrl(f.url||'')
         setMainImage(f.mainImage||''); setGallery(f.galleryImages||[])
         setApps(f.applications||[]); setHighlights(f.highlights||[])

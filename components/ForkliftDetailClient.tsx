@@ -22,8 +22,7 @@ import {
 } from 'lucide-react'
 import ImageLightboxModal from '@/components/ImageLightboxModal'
 import type { CatalogItem, ForkliftProduct } from '@/lib/catalog'
-import { energyLabel } from '@/lib/catalog'
-import { formatLift } from '@/lib/product-seo'
+import { energyLabel, formatLift, fuelOf, typeLabel } from '@/lib/product-seo'
 import { getOrganizedSpecs, FormattedSpecGroup } from '@/lib/utils/specs-formatter'
 import { BTN_WHATSAPP, PRODUCT_STAGE } from '@/components/site/styles'
 import { stagePhoto } from '@/lib/product-photo'
@@ -46,6 +45,7 @@ export default function ForkliftDetailClient({ product, relatedProducts, typeLin
   const [copied, setCopied] = useState(false)
   const [activeSpecTab, setActiveSpecTab] = useState<string>('all')
   const phoneNumber = WHATSAPP_CENTRAL
+  const fuel = fuelOf(product.specs?.Drive)
 
   const handleShare = () => {
     if (navigator.clipboard) {
@@ -128,17 +128,17 @@ export default function ForkliftDetailClient({ product, relatedProducts, typeLin
             >
               <div className="absolute top-4 left-4 flex flex-wrap gap-2 z-10">
                 <span className="px-3.5 py-1 bg-red-600 font-bold text-white text-xs rounded-md">
-                  {product.specs?.Drive === 'Diesel' ? 'Diesel' : `${product.batteryVoltage} ${/chumbo/i.test(product.batteryType) ? 'Chumbo-ácido' : 'Li-Ion'}`}
+                  {energyLabel(product)}
                 </span>
                 <span className="px-3.5 py-1 bg-ink-raised font-bold text-neutral-300 text-xs rounded-md border border-white/10">
-                  {product.type}
+                  {typeLabel(product.type)}
                 </span>
               </div>
 
               {/* Fotos reais (arquivos locais) preenchem o quadro; os recortes do catálogo ficam inteiros sobre o fundo claro */}
               <Image
                 src={stagePhoto(activeImage, 1080)}
-                alt={`${product.type} EP ${product.title}`}
+                alt={`${typeLabel(product.type)} EP ${product.title}`}
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 58vw"
@@ -219,7 +219,7 @@ export default function ForkliftDetailClient({ product, relatedProducts, typeLin
                 {product.title}
               </h1>
 
-              <p className="mb-5 mt-3 text-base font-medium text-neutral-300 sm:text-lg">
+              <p className="mb-5 mt-3 text-pretty text-base font-medium text-neutral-300 sm:text-lg">
                 {product.subtitle.replace(/^Empilhadeira Elétrica EP /i, 'Empilhadeira Elétrica ')}
               </p>
 
@@ -236,8 +236,8 @@ export default function ForkliftDetailClient({ product, relatedProducts, typeLin
                 )}
               </div>
 
-              {/* Specs Cards Bar */}
-              <div className="grid grid-cols-2 gap-3 mb-6">
+              {/* Só entra o que a ficha da EP traz: rebocador não tem elevação. Cartão que sobra sozinho ocupa a linha */}
+              <div className="mb-6 grid grid-cols-2 gap-3 [&>*:last-child:nth-child(odd)]:col-span-2">
                 <div className="bg-ink-raised border border-white/10 rounded-2xl p-3.5">
                   <div className="flex items-center gap-1 text-[10px] font-bold text-ink-muted">
                     <Scale size={12} className="text-red-500" />
@@ -245,27 +245,31 @@ export default function ForkliftDetailClient({ product, relatedProducts, typeLin
                   </div>
                   <span className="text-lg font-bold text-white mt-0.5 block">{product.capacity}</span>
                 </div>
-                <div className="bg-ink-raised border border-white/10 rounded-2xl p-3.5">
-                  <div className="flex items-center gap-1 text-[10px] font-bold text-ink-muted">
-                    <ArrowUpFromLine size={12} className="text-red-500" />
-                    <span>Elevação Máxima</span>
+                {product.liftingHeight && (
+                  <div className="bg-ink-raised border border-white/10 rounded-2xl p-3.5">
+                    <div className="flex items-center gap-1 text-[10px] font-bold text-ink-muted">
+                      <ArrowUpFromLine size={12} className="text-red-500" />
+                      <span>Elevação Máxima</span>
+                    </div>
+                    <span className="text-lg font-bold text-white mt-0.5 block">{product.liftingHeight}</span>
                   </div>
-                  <span className="text-lg font-bold text-white mt-0.5 block">{product.liftingHeight}</span>
-                </div>
+                )}
                 <div className="bg-ink-raised border border-white/10 rounded-2xl p-3.5">
                   <div className="flex items-center gap-1 text-[10px] font-bold text-ink-muted">
                     <Zap size={12} className="text-red-500" />
-                    <span>{product.specs?.Drive === 'Diesel' ? 'Acionamento' : 'Sistema de Bateria'}</span>
+                    <span>{fuel ? 'Motor' : 'Sistema de Bateria'}</span>
                   </div>
-                  <span className="text-lg font-bold text-red-500 mt-0.5 block">{product.specs?.Drive === 'Diesel' ? 'Motor a diesel' : `${product.batteryVoltage} ${/chumbo/i.test(product.batteryType) ? 'Chumbo-ácido' : 'Lítio'}`}</span>
+                  <span className="text-lg font-bold text-red-500 mt-0.5 block">{energyLabel(product)}</span>
                 </div>
-                <div className="bg-ink-raised border border-white/10 rounded-2xl p-3.5">
-                  <div className="flex items-center gap-1 text-[10px] font-bold text-ink-muted">
-                    <SlidersHorizontal size={12} className="text-red-500" />
-                    <span>Raio de Giro</span>
+                {product.turningRadius && (
+                  <div className="bg-ink-raised border border-white/10 rounded-2xl p-3.5">
+                    <div className="flex items-center gap-1 text-[10px] font-bold text-ink-muted">
+                      <SlidersHorizontal size={12} className="text-red-500" />
+                      <span>Raio de Giro</span>
+                    </div>
+                    <span className="text-lg font-bold text-white mt-0.5 block">{product.turningRadius}</span>
                   </div>
-                  <span className="text-lg font-bold text-white mt-0.5 block">{product.turningRadius}</span>
-                </div>
+                )}
               </div>
 
               {/* Original Clean White CTA Box - Placed right here for immediate visibility */}
@@ -380,7 +384,7 @@ export default function ForkliftDetailClient({ product, relatedProducts, typeLin
                         {group.title}
                       </h3>
                       <span className="text-[11px] font-medium text-neutral-400">
-                        {group.items.length} parâmetros técnicos
+                        {group.items.length === 1 ? '1 parâmetro técnico' : `${group.items.length} parâmetros técnicos`}
                       </span>
                     </div>
                   </div>
@@ -440,7 +444,7 @@ export default function ForkliftDetailClient({ product, relatedProducts, typeLin
                     </span>
                     <span className="block font-bold text-white">EP {item.title}</span>
                     <span className="mt-1 block text-xs text-neutral-400">
-                      {item.capacity} · {formatLift(item.liftingHeight)} · {energyLabel({ batteryVoltage: item.batteryVoltage, batteryType: item.batteryType, specs: { Drive: item.drive } })}
+                      {[item.capacity, formatLift(item.liftingHeight), energyLabel({ ...item, specs: { Drive: item.drive } })].filter(Boolean).join(' · ')}
                     </span>
                   </Link>
                 </li>
@@ -460,7 +464,7 @@ export default function ForkliftDetailClient({ product, relatedProducts, typeLin
         subtitle={product.subtitle}
         capacity={product.capacity}
         liftingHeight={product.liftingHeight}
-        batteryVoltage={product.batteryVoltage}
+        batteryVoltage={fuel ? '' : product.batteryVoltage}
         slug={product.slug}
       />
     </div>

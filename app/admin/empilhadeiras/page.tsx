@@ -11,6 +11,7 @@ import {
   ChevronLeft, ChevronRight, Truck, ExternalLink, Loader2
 } from 'lucide-react'
 import { askConfirm, notify } from '@/components/admin/Feedback'
+import { fuelOf } from '@/lib/product-seo'
 
 interface Forklift {
   id: string
@@ -23,7 +24,11 @@ interface Forklift {
   batteryVoltage: string
   mainImage: string
   description: string
+  specs?: { Drive?: string }
 }
+
+/** "24V", "309V" ou, nos modelos a combustão, o combustível. */
+const energyOf = (item: Forklift) => fuelOf(item.specs?.Drive) || (item.batteryVoltage || '').replace(/\s+/g, '').toUpperCase()
 
 export default function AdminEmpilhadeirasPage() {
   const router = useRouter()
@@ -74,10 +79,7 @@ export default function AdminEmpilhadeirasPage() {
     }
 
     if (voltageFilter !== 'all') {
-      result = result.filter(item => {
-        const v = (item.batteryVoltage || '').replace(/\s+/g, '').toUpperCase()
-        return v.includes(voltageFilter.toUpperCase())
-      })
+      result = result.filter(item => energyOf(item).includes(voltageFilter))
     }
 
     setFiltered(result)
@@ -167,7 +169,7 @@ export default function AdminEmpilhadeirasPage() {
           <div className="mt-8 space-y-10">
             <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {paginatedItems.map((item) => {
-                const voltBadge = (item.batteryVoltage || '80V').replace(/\s+/g, '').toUpperCase()
+                const energy = energyOf(item)
                 return (
                   <motion.li key={item.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}>
                     <article className="group flex h-full flex-col overflow-hidden rounded-[28px] border border-white/10 bg-ink-raised transition-colors duration-300 hover:border-white/25">
@@ -180,7 +182,7 @@ export default function AdminEmpilhadeirasPage() {
                           className="h-full w-full object-contain p-4 mix-blend-multiply"
                           onError={(e) => { (e.target as HTMLImageElement).src = '/sede.png' }}
                         />
-                        <span className="absolute left-3 top-3 rounded-full bg-ink/85 px-2.5 py-1 text-[11px] font-semibold text-white">{voltBadge}</span>
+                        {energy && <span className="absolute left-3 top-3 rounded-full bg-ink/85 px-2.5 py-1 text-[11px] font-semibold text-white">{energy}</span>}
                       </div>
 
                       <div className="flex flex-1 flex-col p-5 pt-3">

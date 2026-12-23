@@ -372,9 +372,21 @@ histórico e abre a janela de impressão (escolher "Salvar como PDF").
 | Dados dos modelos | `lib/proposal-catalog.ts` |
 | Histórico | `app/api/propostas` e a tabela de `supabase/migrations/2026-12-23-propostas.sql` |
 
-- Os dados técnicos vêm da ficha da EP, não do resumo do cartão do catálogo, que traz a voltagem errada em 40 modelos, só lítio em 12 que a
-  ficha dá como AGM e 3 m de elevação em 9 modelos sem esse dado (os rebocadores, por exemplo). O site ainda mostra esses valores.
+- Os dados técnicos vêm da ficha da EP, não do resumo do cartão do catálogo, que é mais curto (em 22 modelos ele diz só chumbo-ácido, e a ficha
+  dá também a opção de lítio).
 - Sem a tabela no Supabase, dá para montar e gerar o PDF, mas não para salvar.
 - Dinheiro é sempre inteiro em centavos, e o total gravado é o calculado pelo servidor.
 - Cada bloco da folha é medido antes de entrar na página, então nada é cortado na virada. Para criar um bloco, use `padding` (não `margin`) como respiro.
 - Uma ou duas máquinas com as condições e a assinatura cabem numa folha só. Ao mexer no desenho, confira se isso continua valendo.
+
+## 19. Dados do catálogo (23/12/2026)
+
+`lib/data/electric-forklifts.json` guarda os campos do cartão (`batteryVoltage`, `batteryType`, `liftingHeight`, `turningRadius`…) e, em `specs`, a
+cópia da ficha da EP. Os dois precisam dizer a mesma coisa. Em 23/12/2026, 61 modelos foram corrigidos pela ficha: 40 com outra tensão, 12 com bateria
+AGM (ou lítio ou AGM) e 9 com elevação que a ficha não traz.
+
+- Campo vazio quer dizer que a EP não informa o dado: a ficha esconde o cartão e a tabela mostra "—". Não preencher com valor padrão.
+- O texto da energia ("24 V lítio", "24 V AGM", "Diesel") sai de um lugar só: `energyLabel`, em `lib/product-seo.ts`.
+- MAX-3 IC e MAX-8 IC são a combustão. A tabela da EP só traz o nome deles; os números vêm do texto da página de cada um no site da EP.
+- Não rodar `scripts/crawl-all-ep-catalog.js` nem `scripts/crawl-full-ep-catalog.js` sem antes tirar os valores padrão: quando falta um dado, eles
+  gravam 24 V, Li-Ion, 3.000 mm e 1.350 mm, e desfazem a correção.

@@ -4,7 +4,7 @@
  * serve a servidor e navegador.
  */
 import forkliftsData from '@/lib/data/electric-forklifts.json'
-import { formatLift } from '@/lib/product-seo'
+import { formatLift, fuelOf } from '@/lib/product-seo'
 
 export interface ForkliftProduct {
   id: string
@@ -37,7 +37,7 @@ export type CatalogItem = Pick<
   ForkliftProduct,
   'id' | 'slug' | 'title' | 'subtitle' | 'category' | 'categorySlug' | 'type' | 'capacity' | 'liftingHeight' | 'batteryVoltage' | 'batteryType' | 'mainImage'
 > & {
-  /** Acionamento da ficha ("Electric" ou "Diesel"): é ele que diz se a energia é bateria ou motor a diesel. */
+  /** Acionamento da ficha ("Electric", "Diesel"…): é ele que diz se a energia é bateria ou motor a combustão. */
   drive?: string
 }
 
@@ -67,15 +67,7 @@ export const numberOf = (value: string | undefined): number => {
   return digits ? parseInt(digits, 10) : 0
 }
 
-export const isDiesel = (p: Pick<ForkliftProduct, 'specs'>) => p.specs?.Drive === 'Diesel'
-
 export const formatKg = (kg: number) => `${kg.toLocaleString('pt-BR')} kg`
-
-/** Energia do modelo, como aparece na tabela: "24 V lítio", "48 V chumbo-ácido" ou "Diesel". */
-export function energyLabel(p: Pick<ForkliftProduct, 'specs' | 'batteryVoltage' | 'batteryType'>): string {
-  if (isDiesel(p)) return 'Diesel'
-  return `${p.batteryVoltage} ${/chumbo/i.test(p.batteryType) ? 'chumbo-ácido' : 'lítio'}`
-}
 
 /** Alguns modelos trazem mais de um raio ("1360|1460 mm"): mostra separados por barra. */
 export const turningLabel = (value: string | undefined) => (value ?? '').replace(/\|/g, ' / ')
@@ -88,9 +80,6 @@ export interface TypeStats {
   maxKg: number
   minLift: string
   maxLift: string
-  lithium: number
-  lead: number
-  diesel: number
   selecionadoras: number
   rebocadores: number
 }
@@ -320,9 +309,6 @@ export function statsOf(products: ForkliftProduct[]): TypeStats {
     maxKg: Math.max(...kg),
     minLift: formatLift(`${Math.min(...lifts)} mm`),
     maxLift: formatLift(`${Math.max(...lifts)} mm`),
-    lithium: products.filter((p) => !isDiesel(p) && !/chumbo/i.test(p.batteryType)).length,
-    lead: products.filter((p) => /chumbo/i.test(p.batteryType)).length,
-    diesel: products.filter(isDiesel).length,
     selecionadoras: products.filter((p) => p.type === 'Selecionadora de Pedidos').length,
     rebocadores: products.filter((p) => p.type === 'Rebocador Elétrico').length,
   }
@@ -331,14 +317,15 @@ export function statsOf(products: ForkliftProduct[]): TypeStats {
 export const TYPE_PAGE_SIZE = 24
 
 /**
- * Modelos parecidos com o de uma ficha: do mesmo tipo (e da mesma energia, quando houver), os de
- * capacidade mais próxima. Sempre `count` modelos, para toda ficha ganhar os mesmos links.
+ * Modelos parecidos com o de uma ficha: do mesmo tipo (e também a bateria ou a combustão, quando houver), os
+ * de capacidade mais próxima. Sempre `count` modelos, para toda ficha ganhar os mesmos links.
  */
 export function similarProducts(product: ForkliftProduct, count = 4, products: ForkliftProduct[] = allProducts): ForkliftProduct[] {
   const capacity = numberOf(product.capacity)
   const distance = (p: ForkliftProduct) => Math.abs(numberOf(p.capacity) - capacity)
   const sameType = products.filter((p) => p.slug !== product.slug && p.categorySlug === product.categorySlug)
-  const sameEnergy = sameType.filter((p) => isDiesel(p) === isDiesel(product))
+  const isCombustion = (p: ForkliftProduct) => Boolean(fuelOf(p.specs?.Drive))
+  const sameEnergy = sameType.filter((p) => isCombustion(p) === isCombustion(product))
   const pool = sameEnergy.length >= count ? sameEnergy : sameType
   return [...pool].sort((a, b) => distance(a) - distance(b) || a.slug.localeCompare(b.slug)).slice(0, count)
 }

@@ -27,11 +27,12 @@ import {
   ArrowUpFromLine,
   Filter,
   BatteryCharging,
+  Fuel,
   Gauge
 } from 'lucide-react'
 import ImageLightboxModal from '@/components/ImageLightboxModal'
 import { useDragScroll } from '@/components/useDragScroll'
-import { TYPE_LABELS, formatLift } from '@/lib/product-seo'
+import { TYPE_LABELS, formatLift, fuelOf } from '@/lib/product-seo'
 import { PRODUCT_STAGE } from '@/components/site/styles'
 import { stagePhoto } from '@/lib/product-photo'
 
@@ -61,6 +62,33 @@ const CATEGORIES_CONFIG = [
   { id: 'Selecionadoras de Pedidos & Rebocadores', label: 'Selecionadoras', icon: PackageCheck },
   { id: 'Equipamentos Especiais & VNA', label: 'Outros (VNA & Especiais)', icon: Cog },
 ]
+
+/** Faixas dos filtros, em kg e em mm. */
+const CAPACITY_RANGES: Record<string, [number, number]> = {
+  under_1500: [0, 1500],
+  '1600_2000': [1600, 2000],
+  '2500_3500': [2500, 3500],
+  '4000_5000': [4000, 5000],
+  over_5000: [5001, Infinity],
+}
+const LIFT_RANGES: Record<string, [number, number]> = {
+  under_2000: [0, 2000],
+  '2500_4500': [2500, 4500],
+  '5000_6500': [5000, 6500],
+  over_7000: [7000, Infinity],
+}
+
+/** "1.500 kg" vira [1500], "2.000 a 4.000 kg" vira [2000, 4000] e o campo vazio, []. */
+const numbersOf = (value: string) => (value.replace(/\./g, '').match(/\d+/g) ?? []).map(Number)
+
+/** Vale para um número ou uma faixa. Sem o dado na ficha (elevação de rebocador), o modelo não entra em faixa nenhuma. */
+const inRange = (value: string, [min, max]: [number, number]) => {
+  const numbers = numbersOf(value)
+  return numbers.length > 0 && Math.max(...numbers) >= min && Math.min(...numbers) <= max
+}
+
+/** Tensão em volts ("2x12 V" vale 24); 0 nos modelos a combustão. */
+const voltsOf = (p: CatalogItem) => (fuelOf(p.drive) ? 0 : numbersOf(p.batteryVoltage).reduce((total, n) => total * n, 1))
 
 export default function ForkliftsCatalogClient({ initialProducts, initialPage = 1, children, campaign }: Props) {
   const [activeLightboxProduct, setActiveLightboxProduct] = useState<CatalogItem | null>(null)
@@ -95,18 +123,6 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
     categoriesRef.current?.scrollBy({ left: direction * 320, behavior: reduce ? 'auto' : 'smooth' })
   }
   const phoneNumber = WHATSAPP_CENTRAL
-
-  const parseCapacityKg = (capacityStr: string): number => {
-    if (!capacityStr) return 1500
-    const match = capacityStr.replace(/\./g, '').match(/\d+/)
-    return match ? parseInt(match[0], 10) : 1500
-  }
-
-  const parseLiftHeightMm = (liftStr: string): number => {
-    if (!liftStr) return 4500
-    const match = liftStr.replace(/\./g, '').match(/\d+/)
-    return match ? parseInt(match[0], 10) : 4500
-  }
 
   // Category counts
   const categoryCounts = useMemo(() => {
@@ -159,38 +175,15 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
       } else if (rangeFilter === 'rider') {
         matchesRange = typeLower.includes('rider') || typeLower.includes('embarcado') || typeLower.includes('plataforma') || typeLower.includes('stand-on')
       } else if (rangeFilter === 'high_voltage') {
-        matchesRange = p.batteryVoltage.includes('80') || p.batteryVoltage.includes('309') || p.title.toLowerCase().includes('hv') || p.subtitle.includes('80V')
+        matchesRange = voltsOf(p) >= 80
       }
 
-      // Capacity Filter
-      const capKg = parseCapacityKg(p.capacity)
-      let matchesCapacity = true
-      if (capacityFilter === 'under_1500') matchesCapacity = capKg <= 1500
-      else if (capacityFilter === '1600_2000') matchesCapacity = capKg >= 1600 && capKg <= 2000
-      else if (capacityFilter === '2500_3500') matchesCapacity = capKg >= 2500 && capKg <= 3500
-      else if (capacityFilter === '4000_5000') matchesCapacity = capKg >= 4000 && capKg <= 5000
-      else if (capacityFilter === 'over_5000') matchesCapacity = capKg > 5000
+      const matchesCapacity = capacityFilter === 'all' || inRange(p.capacity, CAPACITY_RANGES[capacityFilter])
+      const matchesLift = liftHeightFilter === 'all' || inRange(p.liftingHeight, LIFT_RANGES[liftHeightFilter])
 
-      // Lift Height Filter
-      const liftMm = parseLiftHeightMm(p.liftingHeight)
-      let matchesLift = true
-      if (liftHeightFilter === 'under_2000') matchesLift = liftMm <= 2000
-      else if (liftHeightFilter === '2500_4500') matchesLift = liftMm >= 2500 && liftMm <= 4500
-      else if (liftHeightFilter === '5000_6500') matchesLift = liftMm >= 5000 && liftMm <= 6500
-      else if (liftHeightFilter === 'over_7000') matchesLift = liftMm >= 7000
-
-      // Battery Voltage Filter
-      const voltageClean = ((p.batteryVoltage || '') + ' ' + (p.title || '') + ' ' + (p.subtitle || '')).replace(/\s+/g, '').toLowerCase()
-      let matchesVoltage = true
-      if (voltageFilter === '24V') {
-        matchesVoltage = voltageClean.includes('24v') || voltageClean.includes('2x12v')
-      } else if (voltageFilter === '48V') {
-        matchesVoltage = voltageClean.includes('48v')
-      } else if (voltageFilter === '80V') {
-        matchesVoltage = voltageClean.includes('80v')
-      } else if (voltageFilter === 'high_voltage') {
-        matchesVoltage = voltageClean.includes('80v') || voltageClean.includes('96v') || voltageClean.includes('309v')
-      }
+      // "24V", "48V" e "80V" pedem a tensão exata; "high_voltage", 80 V ou mais
+      const matchesVoltage = voltageFilter === 'all' ||
+        (voltageFilter === 'high_voltage' ? voltsOf(p) >= 80 : voltsOf(p) === parseInt(voltageFilter, 10))
 
       return matchesSearch && matchesCategory && matchesRange && matchesCapacity && matchesLift && matchesVoltage
     })
@@ -460,7 +453,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                 <option value="4wheel">4 rodas</option>
                 <option value="pedestrian">Operador a pé</option>
                 <option value="rider">Operador embarcado</option>
-                <option value="high_voltage">Alta Voltagem Li-Ion (80V+)</option>
+                <option value="high_voltage">Alta Voltagem (80 V ou mais)</option>
               </select>
             </div>
 
@@ -515,10 +508,10 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                 className="w-full bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-xs text-white font-medium focus:outline-none focus:border-red-600 focus:bg-white/10 transition"
               >
                 <option value="all">Todas as Voltagens</option>
-                <option value="24V">24V Li-Ion</option>
-                <option value="48V">48V Li-Ion</option>
-                <option value="80V">80V Li-Ion</option>
-                <option value="high_voltage">Alta Tensão (+80V / 309V)</option>
+                <option value="24V">24 V</option>
+                <option value="48V">48 V</option>
+                <option value="80V">80 V</option>
+                <option value="high_voltage">Alta Tensão (80 V ou mais)</option>
               </select>
             </div>
 
@@ -657,7 +650,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                         <option value="4wheel">4 Rodas</option>
                         <option value="pedestrian">Operador a Pé</option>
                         <option value="rider">Operador Embarcado</option>
-                        <option value="high_voltage">Alta Voltagem (80V+)</option>
+                        <option value="high_voltage">Alta Voltagem (80 V ou mais)</option>
                       </select>
                     </div>
 
@@ -703,10 +696,10 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                         className="w-full bg-white/5 border border-white/10 rounded-xl px-2.5 py-2 text-xs text-white"
                       >
                         <option value="all">Todas as Voltagens</option>
-                        <option value="24V">24V Li-Ion</option>
-                        <option value="48V">48V Li-Ion</option>
-                        <option value="80V">80V Li-Ion</option>
-                        <option value="high_voltage">Alta Voltagem (+80V / 309V)</option>
+                        <option value="24V">24 V</option>
+                        <option value="48V">48 V</option>
+                        <option value="80V">80 V</option>
+                        <option value="high_voltage">Alta Voltagem (80 V ou mais)</option>
                       </select>
                     </div>
                   </div>
@@ -757,6 +750,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                       .replace(/^EP Equipment /i, '')
 
                     const typeLabel = TYPE_LABELS[product.type] ?? product.type
+                    const fuel = fuelOf(product.drive)
 
                     const categoryClean = product.category
                       ? product.category.replace('Empilhadeiras ', '').replace('Paleteiras ', 'Paleteira ')
@@ -781,11 +775,11 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
                             className={`relative aspect-[4/3] ${PRODUCT_STAGE} rounded-[20px] p-4 mb-3.5 overflow-hidden cursor-zoom-in group/frame`}
                             title={`Clique para ampliar imagem da ${product.title}`}
                           >
-                            {/* Battery Badge */}
+                            {/* Tensão da bateria ou, nos modelos a combustão, o combustível */}
                             <div className="absolute top-2.5 left-2.5 z-10">
                               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-ink/90 text-white text-[10px] font-bold backdrop-blur-md border border-white/10">
-                                <Zap size={10} className="text-amber-400 fill-amber-400" />
-                                <span>{product.batteryVoltage}</span>
+                                {fuel ? <Fuel size={10} className="text-amber-400" /> : <Zap size={10} className="text-amber-400 fill-amber-400" />}
+                                <span>{fuel || product.batteryVoltage}</span>
                               </span>
                             </div>
 
@@ -827,25 +821,27 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
 
                           {/* Spec Metric Cards */}
                           <div className="grid grid-cols-2 gap-2.5 my-3.5">
-                            <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5 transition-colors group-hover:border-white/15">
+                            <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5 transition-colors only:col-span-2 group-hover:border-white/15">
                               <div className="flex items-center gap-1 text-[9px] font-bold text-ink-muted">
                                 <Scale size={11} className="text-red-500" />
                                 <span>Capacidade</span>
                               </div>
-                              <span className="block font-bold text-white text-sm mt-0.5 truncate">
+                              <span className="block font-bold text-white text-sm leading-snug text-balance mt-0.5">
                                 {product.capacity}
                               </span>
                             </div>
 
-                            <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5 transition-colors group-hover:border-white/15">
-                              <div className="flex items-center gap-1 text-[9px] font-bold text-ink-muted">
-                                <ArrowUpFromLine size={11} className="text-red-500" />
-                                <span>Elevação</span>
+                            {product.liftingHeight && (
+                              <div className="rounded-xl border border-white/10 bg-white/[0.03] p-2.5 transition-colors group-hover:border-white/15">
+                                <div className="flex items-center gap-1 text-[9px] font-bold text-ink-muted">
+                                  <ArrowUpFromLine size={11} className="text-red-500" />
+                                  <span>Elevação</span>
+                                </div>
+                                <span className="block font-bold text-white text-sm mt-0.5 truncate">
+                                  {formatLift(product.liftingHeight)}
+                                </span>
                               </div>
-                              <span className="block font-bold text-white text-sm mt-0.5 truncate">
-                                {formatLift(product.liftingHeight)}
-                              </span>
-                            </div>
+                            )}
                           </div>
                         </div>
 
@@ -951,7 +947,7 @@ export default function ForkliftsCatalogClient({ initialProducts, initialPage = 
           subtitle={activeLightboxProduct.subtitle}
           capacity={activeLightboxProduct.capacity}
           liftingHeight={activeLightboxProduct.liftingHeight}
-          batteryVoltage={activeLightboxProduct.batteryVoltage}
+          batteryVoltage={fuelOf(activeLightboxProduct.drive) ? '' : activeLightboxProduct.batteryVoltage}
           slug={activeLightboxProduct.slug}
         />
       )}
