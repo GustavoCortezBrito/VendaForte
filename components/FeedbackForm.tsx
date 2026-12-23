@@ -345,7 +345,8 @@ export default function FeedbackForm() {
         </div>
 
         <aside className="relative hidden min-h-[34rem] overflow-hidden rounded-[28px] border border-white/10 lg:block">
-          <Image src="/fotos/home/fachada.webp" alt="Fachada da matriz da Venda Forte em Chapecó" fill sizes="352px" className="object-cover object-[36%_50%]" />
+          {/* Foto deitada num quadro em pé: quem manda no tamanho é a altura, que acompanha a da tela. Com a largura do quadro (352px) ela saía borrada. */}
+          <Image src="/fotos/home/fachada.webp" alt="Fachada da matriz da Venda Forte em Chapecó" fill sizes="120vh" className="object-cover object-[36%_50%]" />
           <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 via-20% to-transparent to-45%" />
           <ul className="absolute inset-x-0 bottom-0 space-y-3 p-7 text-sm font-medium text-neutral-200">
             {PROMISES.map(({ icon: Icon, text }) => (
