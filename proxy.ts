@@ -2,10 +2,10 @@ import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 import { verifyToken } from './lib/auth'
 
-// Telas que o revisor (Paulo e Rodrigo) pode abrir: ler, comentar e aprovar. O resto do painel
+// Telas que o revisor (Paulo e Rodrigo) pode abrir: ler, comentar, aprovar e montar propostas. O resto do painel
 // (catálogo, criar e editar post, usuários) manda de volta para as redes sociais. As rotas da API
 // têm a mesma trava, então esta é só a parte visível.
-const REVISOR_PAGES = [/^\/admin\/?$/, /^\/admin\/rascunhos(\/|$)/, /^\/admin\/redes(\/|$)/]
+const REVISOR_PAGES = [/^\/admin\/?$/, /^\/admin\/rascunhos(\/|$)/, /^\/admin\/redes(\/|$)/, /^\/admin\/propostas(\/|$)/]
 
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl

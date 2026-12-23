@@ -3,7 +3,7 @@
  *
  * - admin: tudo, inclusive criar usuários.
  * - editor: cria e edita conteúdo (posts, catálogo, textos das redes).
- * - revisor: só lê, comenta e aprova (Paulo e Rodrigo). Não altera catálogo nem posts.
+ * - revisor: lê, comenta, aprova e monta propostas (Paulo e Rodrigo). Não altera catálogo nem posts.
  */
 export type Role = 'admin' | 'editor' | 'revisor'
 
@@ -18,7 +18,7 @@ export const ROLE_LABEL: Record<Role, string> = {
 export const ROLE_HELP: Record<Role, string> = {
   admin: 'Faz tudo e cria os outros usuários.',
   editor: 'Escreve e edita posts, catálogo e textos das redes.',
-  revisor: 'Lê, comenta e aprova. Não altera nada do site.',
+  revisor: 'Lê, comenta, aprova e monta propostas. Não altera nada do site.',
 }
 
 export const FORBIDDEN_EDIT_MESSAGE =

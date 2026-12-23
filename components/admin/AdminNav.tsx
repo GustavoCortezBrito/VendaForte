@@ -4,10 +4,10 @@ import { useEffect, useState, type ReactNode } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { ChevronRight, Eye, FileText, LogOut, PenLine, Share2, Truck, Users } from 'lucide-react'
+import { ChevronRight, Eye, FileText, Handshake, LogOut, PenLine, Share2, Truck, Users } from 'lucide-react'
 import { canEdit, isAdmin, ROLE_LABEL, type Role } from '@/lib/permissions'
 
-export type AdminSection = 'empilhadeiras' | 'blog' | 'rascunhos' | 'redes' | 'usuarios'
+export type AdminSection = 'empilhadeiras' | 'blog' | 'rascunhos' | 'redes' | 'propostas' | 'usuarios'
 
 interface Me {
   name: string
@@ -50,7 +50,7 @@ interface AdminNavProps {
 
 /**
  * Barra do painel, igual em todas as telas: a mesma cápsula de vidro do cabeçalho do site e da /promo.
- * As abas que o perfil não pode usar não aparecem: o revisor vê só Rascunhos e Redes sociais;
+ * As abas que o perfil não pode usar não aparecem: o revisor vê só Rascunhos, Redes sociais e Propostas;
  * Usuários é só do admin.
  */
 export default function AdminNav({ active, crumb, progress, children }: AdminNavProps) {
@@ -62,8 +62,13 @@ export default function AdminNav({ active, crumb, progress, children }: AdminNav
     { id: 'blog', href: '/admin/blog', label: 'Blog e notícias', icon: FileText, show: !me || canEdit(me) },
     { id: 'rascunhos', href: '/admin/rascunhos', label: 'Rascunhos', icon: PenLine, show: true },
     { id: 'redes', href: '/admin/redes', label: 'Redes sociais', icon: Share2, show: true },
+    { id: 'propostas', href: '/admin/propostas', label: 'Propostas', icon: Handshake, show: true },
     { id: 'usuarios', href: '/admin/usuarios', label: 'Usuários', icon: Users, show: isAdmin(me) },
   ]
+  const visible = tabs.filter((tab) => tab.show)
+  // A barra tem no máximo 1280 px: com ações ou trilha ao lado, os nomes só cabem com até 3 abas
+  const busy = Boolean(crumb || children)
+  const names = !busy || visible.length <= 3
 
   async function logout() {
     try {
@@ -92,14 +97,20 @@ export default function AdminNav({ active, crumb, progress, children }: AdminNav
             </Link>
 
             <div className="flex items-center gap-1 overflow-x-auto">
-              {tabs
-                .filter((tab) => tab.show)
-                .map(({ id, href, label, icon: Icon }) => (
-                  <Link key={id} href={href} aria-current={id === active ? 'page' : undefined} aria-label={label} className={id === active ? TAB_ON : TAB_OFF}>
-                    <Icon size={15} aria-hidden="true" />
-                    <span className={`hidden whitespace-nowrap ${crumb && id !== active ? '2xl:inline' : 'xl:inline'}`}>{label}</span>
-                  </Link>
-                ))}
+              {visible.map(({ id, href, label, icon: Icon }) => (
+                <Link
+                  key={id}
+                  href={href}
+                  aria-current={id === active ? 'page' : undefined}
+                  aria-label={label}
+                  title={names ? undefined : label}
+                  // No celular, ao lado das ações só cabe uma aba: a que está aberta
+                  className={`${id === active ? TAB_ON : TAB_OFF} ${busy && id === active ? 'max-sm:order-first' : ''}`}
+                >
+                  <Icon size={15} aria-hidden="true" />
+                  <span className={`hidden whitespace-nowrap ${names || id === active ? 'xl:inline' : ''}`}>{label}</span>
+                </Link>
+              ))}
             </div>
 
             {crumb && (

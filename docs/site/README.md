@@ -151,6 +151,7 @@ não vende, números ou selos. Foto real ampliada pode; cena inventada não.
 | Blog | `components/blog/*` | `BlogHeader` centralizado por causa da busca |
 | Privacidade e Termos | `components/{Privacidade,Termos}Client.tsx` | `PageHeader` |
 | 404 | `app/not-found.tsx` | Escura, com os mesmos botões |
+| Pesquisa de satisfação | `app/feedback/page.tsx` e `components/FeedbackForm.tsx` | Pergunta à esquerda, fachada à direita; sem menu nem rodapé (seção 18) |
 
 Ordem da home: abertura, faixa de números, destaques do mês, tipos do catálogo, soluções, sobre,
 avaliações, perguntas frequentes, contato.
@@ -298,7 +299,7 @@ cor (`input`, `textarea`, `select`) ficam escuros por regra de peso baixo (`:whe
 
 | Peça | Arquivo | Para que serve |
 |---|---|---|
-| Barra do painel | `AdminNav.tsx` | Cápsula de vidro igual à do site. Abas, rastro da tela (`crumb`), linha de progresso (`progress`) e ações à direita (`children`). Todas as telas usam; as de edição já não copiam a barra |
+| Barra do painel | `AdminNav.tsx` | Cápsula de vidro igual à do site. Abas, rastro da tela (`crumb`), linha de progresso (`progress`) e ações à direita (`children`). Todas as telas usam; as de edição já não copiam a barra. Com ações ou rastro ao lado, quem vê mais de 3 abas vê só o ícone das outras (o nome aparece ao passar o mouse) |
 | Classes | `ui.ts` | Botões em pílula (`BTN_PRIMARY`, `BTN_GHOST`, `BTN_WHITE`, `BTN_ICON` de 44 px), `CHIP_ON/OFF`, `BADGE_*`, `PAGE_TITLE`; reexporta `CARD`, `INPUT`, `EYEBROW` do site |
 | Avisos e confirmações | `Feedback.tsx` | `notify("texto")` no lugar do `alert` e `await askConfirm("texto", { confirmLabel })` no lugar do `confirm`. O `FeedbackHost` fica no layout do painel; sem ele, cai nas janelas do navegador |
 
@@ -344,3 +345,36 @@ página Sobre, sem mexer na `/promo`.
 | Temas do blog | Capa do artigo mais recente (repetia o cartão de baixo) | Foto fixa por tema em `lib/blog-format.ts` (`categoryCover`) |
 | Capas dos posts | 3 pares repetidos e a mesma B3 em 5 posts | Sete capas trocadas no banco e nos .md, cada uma com foto própria |
 
+## 18. Pesquisa de satisfação e gerador de propostas (23/12/2026)
+
+**Pesquisa (`/feedback`).** Página para mandar por link ao cliente depois da entrega. Fica fora do Google (noindex), do sitemap e do menu.
+Cinco perguntas, uma por tela: nota de 0 a 10, estrelas, o que melhorar, comentário com autorização para publicar e os dados de quem responde.
+A resposta vai por e-mail para o mesmo destino do formulário de contato. A cópia fica na tabela `leads`, criada por
+`supabase/migrations/2026-11-26-contatos-dos-formularios.sql`; sem ela, só existe o e-mail.
+
+| O que mudar | Onde |
+|---|---|
+| Perguntas, limites e link do Google | `lib/feedback.ts` (vale para a tela, a rota e o e-mail) |
+| Tela | `components/FeedbackForm.tsx` |
+| E-mail da resposta | `lib/feedback-email.ts` |
+| Destino e remetente dos e-mails do site | `lib/email.ts` |
+
+O convite para avaliar no Google aparece para todos, com qualquer nota: o Google proíbe pedir avaliação só a quem gostou. O link não leva o nome do
+cliente, porque o GA4 e o Pixel registram o endereço da página.
+
+**Propostas (`/admin/propostas`).** Só com login, para os três perfis. O formulário fica à esquerda e a folha A4 à direita; "Gerar PDF" salva no
+histórico e abre a janela de impressão (escolher "Salvar como PDF").
+
+| O que mudar | Onde |
+|---|---|
+| Campos, contas, conferência, endereço e CNPJ do rodapé | `lib/proposal.ts` (`COMPANY`: razão social e CNPJ só aparecem depois de preenchidos) |
+| Desenho da folha | `components/admin/proposta/ProposalSheet.tsx` |
+| Dados dos modelos | `lib/proposal-catalog.ts` |
+| Histórico | `app/api/propostas` e a tabela de `supabase/migrations/2026-12-23-propostas.sql` |
+
+- Os dados técnicos vêm da ficha da EP, não do resumo do cartão do catálogo, que traz a voltagem errada em 40 modelos, só lítio em 12 que a
+  ficha dá como AGM e 3 m de elevação em 9 modelos sem esse dado (os rebocadores, por exemplo). O site ainda mostra esses valores.
+- Sem a tabela no Supabase, dá para montar e gerar o PDF, mas não para salvar.
+- Dinheiro é sempre inteiro em centavos, e o total gravado é o calculado pelo servidor.
+- Cada bloco da folha é medido antes de entrar na página, então nada é cortado na virada. Para criar um bloco, use `padding` (não `margin`) como respiro.
+- Uma ou duas máquinas com as condições e a assinatura cabem numa folha só. Ao mexer no desenho, confira se isso continua valendo.

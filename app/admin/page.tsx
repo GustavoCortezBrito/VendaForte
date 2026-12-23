@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { motion } from 'framer-motion'
-import { Truck, FileText, ArrowUpRight, PenLine, Share2, Users, Loader2 } from 'lucide-react'
+import { Truck, FileText, ArrowUpRight, Handshake, PenLine, Share2, Users, Loader2 } from 'lucide-react'
 import AdminNav from '@/components/admin/AdminNav'
 import { canEdit, isAdmin } from '@/lib/permissions'
 import { CARD_LINK, EYEBROW, ICON_BADGE, LEAD } from '@/components/site/styles'
@@ -81,6 +81,15 @@ export default function AdminHubPage() {
       buttonText: 'Abrir as redes sociais',
     },
     {
+      id: 'propostas',
+      show: true,
+      title: 'Propostas',
+      description: 'Monte a proposta com os modelos do catálogo, confira a folha e gere o PDF para mandar ao cliente.',
+      icon: Handshake,
+      href: '/admin/propostas',
+      buttonText: 'Montar uma proposta',
+    },
+    {
       id: 'usuarios',
       show: isAdmin(user),
       title: 'Usuários',
@@ -100,7 +109,7 @@ export default function AdminHubPage() {
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }} className="max-w-3xl">
           <p className={EYEBROW}>Painel administrativo</p>
           <h1 className="mt-4 text-balance text-4xl font-bold leading-[1.04] tracking-[-0.035em] text-white lg:text-5xl">O que você quer gerenciar?</h1>
-          <p className={`mt-5 max-w-2xl ${LEAD}`}>Escolha uma área. O que você muda aqui aparece no site.</p>
+          <p className={`mt-5 max-w-2xl ${LEAD}`}>Escolha uma área. O que você muda aqui aparece no site, menos as propostas, que são internas.</p>
         </motion.div>
 
         <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

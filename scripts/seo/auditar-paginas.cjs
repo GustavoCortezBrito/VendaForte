@@ -27,7 +27,7 @@ const ANCORA_MAX = 100
 const PALAVRAS_MIN = 250
 const PROIBIDOS = [/5549988395635/, /98839-?5635/] // WhatsApp antigo
 // Páginas que não precisam de índice, descrição própria ou texto longo
-const SEM_INDICE = /^\/(admin|api|blog\/busca)/
+const SEM_INDICE = /^\/(admin|api|blog\/busca|feedback)/
 
 // Largura estimada do título na busca do Google (Arial 20 px), calibrada com o Seobility:
 // "Venda de empilhadeiras em Chapecó e Joinville | Grupo Venda Forte" mede 618 px.
@@ -143,7 +143,7 @@ function avaliar(p) {
   }
   // o sitemap publicado usa o domínio de produção; ao auditar o servidor local, troca pelo endereço local
   let urls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(/^https?:\/\/[^/]+/, base))
-  const extras = ['/termos', '/privacidade', '/sobre', '/blog/busca', '/admin/login'].map((r) => base + r)
+  const extras = ['/termos', '/privacidade', '/sobre', '/blog/busca', '/feedback', '/admin/login'].map((r) => base + r)
   urls = [...new Set([...urls, ...extras])]
   const ehFicha = (u) => /\/produtos\/(?!tipo\/)[^/?]+$/.test(u) && !u.endsWith('/produtos')
   const fichas = urls.filter(ehFicha)
