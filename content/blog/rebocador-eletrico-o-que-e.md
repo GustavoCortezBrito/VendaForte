@@ -22,7 +22,7 @@ A diferença entre os modelos é onde o operador fica e quanto peso a máquina p
 | :--- | :--- | :--- | :--- |
 | A pé, com timão | [QDD10](/produtos/qdd10) e [QDD10L](/produtos/qdd10l) | 1.000 kg | 4,5 / 5 km/h |
 | Em pé na máquina | [QDD30S](/produtos/qdd30s) e [QDD45S](/produtos/qdd45s) | 3.000 e 4.500 kg | 5 / 7 km/h |
-| Sentado | [QDD301T](/produtos/qdd301t) e [QDD601T](/produtos/qdd601t) | 3.000 e 6.000 kg | 7 / 15 e 7 / 17 km/h |
+| Sentado | [QDD301T](/produtos/qdd301t) e [QDD601T](/produtos/qdd601t) | 3.000 e 6.000 kg | 7 / 17 km/h |
 
 - **A pé:** os QDD10 são compactos (520 mm de largura) e levam carrinhos e gaiolas em espaços apertados. Usam bateria de lítio.
 - **Em pé:** os QDD30S e QDD45S têm raio de giro curto, de 1.168 mm, para circular entre corredores e linhas de produção.

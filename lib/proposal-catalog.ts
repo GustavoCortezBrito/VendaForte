@@ -2,9 +2,8 @@
  * Modelos do catálogo no tamanho que o gerador de propostas precisa. Só para o servidor: lê a ficha completa,
  * de 722 KB. No navegador, importe apenas o tipo.
  *
- * Os dados técnicos vêm da ficha da EP (`specs`), e não do resumo do cartão, que é mais curto: em 22 modelos ele
- * diz só chumbo-ácido, e a ficha dá também a opção de lítio. O que a ficha não confirma fica de fora, para o
- * consultor preencher.
+ * Os dados técnicos vêm da ficha da EP (`specs`), e não do resumo do cartão. O que a ficha não confirma fica de
+ * fora, para o consultor preencher.
  */
 import { CAMPAIGN_ORDER, CAMPAIGN_STAGE } from '@/components/site/campaign'
 import { allProducts, type ForkliftProduct } from '@/lib/catalog'

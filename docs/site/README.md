@@ -372,19 +372,29 @@ histórico e abre a janela de impressão (escolher "Salvar como PDF").
 | Dados dos modelos | `lib/proposal-catalog.ts` |
 | Histórico | `app/api/propostas` e a tabela de `supabase/migrations/2026-12-23-propostas.sql` |
 
-- Os dados técnicos vêm da ficha da EP, não do resumo do cartão do catálogo, que é mais curto (em 22 modelos ele diz só chumbo-ácido, e a ficha
-  dá também a opção de lítio).
+- Os dados técnicos vêm da ficha da EP, não do resumo do cartão do catálogo. O que a ficha não confirma fica em branco, para o consultor preencher.
 - Sem a tabela no Supabase, dá para montar e gerar o PDF, mas não para salvar.
 - Dinheiro é sempre inteiro em centavos, e o total gravado é o calculado pelo servidor.
 - Cada bloco da folha é medido antes de entrar na página, então nada é cortado na virada. Para criar um bloco, use `padding` (não `margin`) como respiro.
 - Uma ou duas máquinas com as condições e a assinatura cabem numa folha só. Ao mexer no desenho, confira se isso continua valendo.
 
-## 19. Dados do catálogo (23/12/2026)
+## 19. Dados do catálogo (24/12/2026)
 
 `lib/data/electric-forklifts.json` guarda os campos do cartão (`batteryVoltage`, `batteryType`, `liftingHeight`, `turningRadius`…) e, em `specs`, a
 cópia da ficha da EP. Os dois precisam dizer a mesma coisa. Em 23/12/2026, 61 modelos foram corrigidos pela ficha: 40 com outra tensão, 12 com bateria
 AGM (ou lítio ou AGM) e 9 com elevação que a ficha não traz.
 
+Em 24/12/2026 foram mais 27, conferidos na página atual da EP:
+
+- 22 que a EP vende com chumbo-ácido ou lítio, e o cartão dizia só chumbo-ácido (`batteryType` = `Chumbo-Ácido/Li-Ion`).
+- JX1, JX2-3, JX2-4, DS4, ES16-RS e RSC152 mostram agora a maior torre. CPD20L1 tem 2.000 kg e CQD16RVF2, 1.600 kg. EPT20-20ETC tem raio de giro de 1.505 mm.
+- EPT20-20ETC, QDD301T, QDD601T, RSC152 e JX0 tinham linhas da ficha que a EP mudou depois da nossa cópia.
+
+Regras:
+
+- `liftingHeight` é a maior torre que a EP oferece. Se a tabela dela só traz a torre padrão e o texto da página dá a máxima, `Max lift height` leva a máxima.
+- Falta o Paulo responder: qual capacidade usar na JX1 e na JX0 (o cartão mostra 136 kg, o primeiro dos três números da EP: 136/227/137 kg na JX1) e se a
+  EPT20-18EA, que saiu do site da EP, continua no catálogo.
 - Campo vazio quer dizer que a EP não informa o dado: a ficha esconde o cartão e a tabela mostra "—". Não preencher com valor padrão.
 - O texto da energia ("24 V lítio", "24 V AGM", "Diesel") sai de um lugar só: `energyLabel`, em `lib/product-seo.ts`.
 - MAX-3 IC e MAX-8 IC são a combustão. A tabela da EP só traz o nome deles; os números vêm do texto da página de cada um no site da EP.

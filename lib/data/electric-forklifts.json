@@ -1884,7 +1884,7 @@
     "liftingHeight": "115 mm",
     "batteryVoltage": "48 V",
     "batteryType": "Chumbo-Ácido",
-    "turningRadius": "1.350 mm",
+    "turningRadius": "1505 mm",
     "travelSpeed": "4/4.5 km/h",
     "description": "A paleteira elétrica EP EPT20-20ETC é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
     "applications": [
@@ -1906,12 +1906,12 @@
       "Load centre distance": "600 mm",
       "Load distance, centre of drive axle to fork": "946 mm",
       "Wheelbase": "1301 mm",
-      "Service weight": "309 kg",
-      "Axle loading, laden front/rear": "722/1498 kg",
-      "Axle loading, unladen front/rear": "180/40 kg",
-      "Tyres": "Rubber/Polyurethane, Rubber/Nylon",
+      "Service weight": "210 kg",
+      "Axle loading, laden front/rear": "628/1582 kg",
+      "Axle loading, unladen front/rear": "160/50 kg",
+      "Tyres": "Rubber/Polyurethane",
       "Tyre size, front": "Φ210x70mm",
-      "Tyre size, rear": "Φ80x61 / 105x88mm",
+      "Tyre size, rear": "Φ80x61mm",
       "Additional wheels (castor wheels)": "—mm",
       "Wheels, number front/rear (x=drive wheels)": "1x, -/4",
       "Tread width, rear": "410 (535) mm",
@@ -1925,8 +1925,8 @@
       "Aisle width for pallets 1000×1200 crossways": "2307 mm",
       "Aisle width for pallets 800 × 1200 lengthways": "2179 mm",
       "Travel speed, laden/unladen": "4/4.5 km/h",
-      "Lift speed, laden/unladen": "0.027/0.038 m/s",
-      "Lowering speed, laden/unladen": "0.059/0.039 m/s",
+      "Lift speed, laden/unladen": "0.027/0.032 m/s",
+      "Lowering speed, laden/unladen": "0.040/0.039 m/s",
       "Max. gradeability, laden/unladen": "8/20 %",
       "Service brake": "Electromagnetic",
       "Drive motor rating S2 60 min": "0.9 kW",
@@ -1935,9 +1935,17 @@
       "Battery nominal capacity K5": "40 Ah",
       "Battery type": "Lead Acid",
       "Battery weight": "40.8 kg",
-      "Type of drive unit": "AC",
+      "Type of drive unit": "DC",
       "Steering design": "Mechanical",
-      "Sound pressure level at the driver's seat": "74 dB(A)"
+      "Sound pressure level at the driver's seat": "74 dB(A)",
+      "Height drawbar in driving position min./max.": "790/1250 mm",
+      "Height, lowered": "80 mm",
+      "Distance between fork-arms": "560 (685) mm",
+      "Turning radius": "1505 mm",
+      "Battery voltage/nominal capacity": "48/40V/Ah",
+      "Energy consumption according to DIN EN 16796": "0.433 kWh/h",
+      "Turnover output according to VDI 2198": "82 t/h",
+      "Turnover efficiency according to VDI 2198": "157.39 t/kWh"
     },
     "highlights": [
       {
@@ -1969,13 +1977,13 @@
     "capacity": "2.000 kg",
     "liftingHeight": "120 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1600 mm",
     "travelSpeed": "5/5.5 km/h",
-    "description": "A paleteira elétrica EP EPT20-20WA é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A paleteira elétrica EP EPT20-20WA é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/ept20-20wa/",
@@ -2032,8 +2040,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -2151,13 +2159,13 @@
     "capacity": "2.500 kg",
     "liftingHeight": "120 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1600 mm",
     "travelSpeed": "5/5.5 km/h",
-    "description": "A paleteira elétrica EP EPT25-WA é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A paleteira elétrica EP EPT25-WA é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/ept25-wa/",
@@ -2214,8 +2222,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -3178,13 +3186,13 @@
     "capacity": "800 kg",
     "liftingHeight": "3.000 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1250 mm",
     "travelSpeed": "5.5/6 km/h",
-    "description": "A empilhadeira patolada EP RSC082 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira patolada EP RSC082 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/rsc082/",
@@ -3249,8 +3257,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -3368,13 +3376,13 @@
     "capacity": "1.500 kg",
     "liftingHeight": "115 mm",
     "batteryVoltage": "48 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1503 mm",
     "travelSpeed": "5.5/6 km/h",
-    "description": "A paleteira elétrica EP ETR151 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A paleteira elétrica EP ETR151 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/etr151/",
@@ -3446,8 +3454,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -3756,13 +3764,13 @@
     "capacity": "1.200 kg",
     "liftingHeight": "3.000 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1510 mm",
     "travelSpeed": "5.5/6 km/h",
-    "description": "A empilhadeira patolada EP RSC122 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira patolada EP RSC122 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/rsc122/",
@@ -3827,8 +3835,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -4040,15 +4048,15 @@
     "categorySlug": "empilhadeiras-patoladas",
     "type": "Empilhadeira Patolada (Stacker)",
     "capacity": "1.500 kg",
-    "liftingHeight": "3.000 mm",
+    "liftingHeight": "5.000 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1707 mm",
     "travelSpeed": "5.5/6 km/h",
-    "description": "A empilhadeira patolada EP RSC152 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira patolada EP RSC152 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/rsc152/",
@@ -4073,7 +4081,7 @@
       "Tyre size, rear": "254×102mm",
       "Wheels, number front/rear (x=drive wheels)": "1x,/2",
       "Tread width, rear": "787 mm",
-      "Max lift height": "3000 mm",
+      "Max lift height": "5000 mm",
       "Tilt of mast/fork carriage forward/backward": "1.5/7 °",
       "Height, mast lowered": "2018 mm",
       "Free lift": "150 mm",
@@ -4087,7 +4095,7 @@
       "Fork dimensions": "40×100×1070 mm",
       "Fork carriage ISO 2328, class/type A, B": "2A",
       "Fork carriage width": "800 mm",
-      "Distance between fork-arms": "800 mm",
+      "Distance between fork-arms": "200-760 mm",
       "Ground clearance, laden, below mast": "80 mm",
       "Ground clearance, centre of wheelbase": "116 mm",
       "Aisle width for pallets 1000×1200 crossways": "3270 mm",
@@ -4110,12 +4118,13 @@
       "Type of drive unit": "AC",
       "Steering design": "Electronic",
       "Sound pressure level at the driver's seat": "74 dB(A)",
-      "Charger output current": "30 A"
+      "Charger output current": "30 A",
+      "Battery voltage/nominal capacity": "24/210V/Ah"
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -5018,15 +5027,15 @@
     "categorySlug": "empilhadeiras-patoladas",
     "type": "Empilhadeira Patolada (Stacker)",
     "capacity": "1.500 kg",
-    "liftingHeight": "3.018 mm",
+    "liftingHeight": "3.918 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1454.5 mm",
     "travelSpeed": "4.0/4.5 km/h",
-    "description": "A empilhadeira patolada EP DS4 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira patolada EP DS4 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/ds4/",
@@ -5053,7 +5062,7 @@
       "Wheels, number front/rear (x=drive wheels)": "1x,1/2",
       "Tread width, front": "741 mm",
       "Tread width, rear": "420 mm",
-      "Max lift height": "3018 mm",
+      "Max lift height": "3918 mm",
       "Height, mast lowered": "2067 mm",
       "Lift": "[\"2930\"] mm",
       "Height, mast extended": "3532 mm",
@@ -5089,8 +5098,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -6228,13 +6237,13 @@
     "capacity": "1.500 kg",
     "liftingHeight": "3.590 mm",
     "batteryVoltage": "48 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1710/2106 mm",
     "travelSpeed": "4.5/5.0 km/h",
-    "description": "A empilhadeira patolada EP EQA151 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira patolada EP EQA151 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/eqa151/",
@@ -6298,8 +6307,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -6620,15 +6629,15 @@
     "categorySlug": "empilhadeiras-patoladas",
     "type": "Empilhadeira Patolada (Stacker)",
     "capacity": "1.600 kg",
-    "liftingHeight": "3.000 mm",
+    "liftingHeight": "5.500 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1730/2090 mm",
     "travelSpeed": "5.5/6.0 km/h",
-    "description": "A empilhadeira patolada EP ES16-RS é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira patolada EP ES16-RS é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/es16-rs/",
@@ -6655,7 +6664,7 @@
       "Wheels, number front/rear (x=drive wheels)": "1x+1/4",
       "Tread width, front": "574 mm",
       "Tread width, rear": "380/495 mm",
-      "Max lift height": "3000 mm",
+      "Max lift height": "5500 mm",
       "Height, mast lowered": "2020 mm",
       "Lift": "[\"2912\"] mm",
       "Height, mast extended": "3465 mm",
@@ -6690,8 +6699,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -7953,13 +7962,13 @@
     "capacity": "2.000 kg",
     "liftingHeight": "6.000 mm",
     "batteryVoltage": "80 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1680 mm",
     "travelSpeed": "13/14 km/h",
-    "description": "A empilhadeira contrabalançada EP CPD20TV8 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira contrabalançada EP CPD20TV8 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cpd20tv8/",
@@ -8027,8 +8036,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -8055,13 +8064,13 @@
     "capacity": "1.500 kg",
     "liftingHeight": "6.000 mm",
     "batteryVoltage": "80 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1570 mm",
     "travelSpeed": "13/14 km/h",
-    "description": "A empilhadeira contrabalançada EP CPD15TV8 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira contrabalançada EP CPD15TV8 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cpd15tv8/",
@@ -8127,8 +8136,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -8155,13 +8164,13 @@
     "capacity": "1.500 kg",
     "liftingHeight": "4.500 mm",
     "batteryVoltage": "48 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Li-Ion/Chumbo-Ácido",
     "turningRadius": "1535 mm",
     "travelSpeed": "8/9 km/h",
-    "description": "A empilhadeira contrabalançada EP EFS151 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira contrabalançada EP EFS151 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de lítio ou chumbo-ácido.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/efs151/",
@@ -8223,8 +8232,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de lítio ou chumbo-ácido",
+        "desc": "Bateria de lítio ou chumbo-ácido, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -8456,13 +8465,13 @@
     "capacity": "1.800 kg",
     "liftingHeight": "6.000 mm",
     "batteryVoltage": "80 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1680 mm",
     "travelSpeed": "13/14 km/h",
-    "description": "A empilhadeira contrabalançada EP CPD18TV8 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira contrabalançada EP CPD18TV8 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cpd18tv8/",
@@ -8528,8 +8537,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -15841,11 +15850,11 @@
     "id": "cpd20l1",
     "slug": "cpd20l1",
     "title": "CPD20L1",
-    "subtitle": "Empilhadeira Contrabalançada EP CPD20L1 • 1.500 kg",
+    "subtitle": "Empilhadeira Contrabalançada EP CPD20L1 • 2.000 kg",
     "category": "Empilhadeiras Contrabalançadas",
     "categorySlug": "empilhadeiras-eletricas",
     "type": "4 Rodas Li-Ion",
-    "capacity": "1.500 kg",
+    "capacity": "2.000 kg",
     "liftingHeight": "5.000 mm",
     "batteryVoltage": "48 V",
     "batteryType": "Li-Ion",
@@ -15913,7 +15922,8 @@
       "Battery weight": "190 kg",
       "Type of drive unit": "AC",
       "Steering design": "Hydraulic",
-      "Sound pressure level at the driver's seat": "70 dB(A)"
+      "Sound pressure level at the driver's seat": "70 dB(A)",
+      "Rated capacity": "2000 kg"
     },
     "highlights": [
       {
@@ -19101,7 +19111,7 @@
     "categorySlug": "selecionadoras-pedidos",
     "type": "Selecionadora de Pedidos",
     "capacity": "136 kg",
-    "liftingHeight": "4.030 mm",
+    "liftingHeight": "5.710 mm",
     "batteryVoltage": "24 V",
     "batteryType": "Chumbo-Ácido",
     "turningRadius": "1385|1385|1450 mm",
@@ -19285,13 +19295,13 @@
     "capacity": "136 kg",
     "liftingHeight": "3.615 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1260 mm",
     "travelSpeed": "6/6.5 km/h",
-    "description": "A selecionadora / rebocador EP JX0 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A selecionadora / rebocador EP JX0 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/jx0/",
@@ -19321,7 +19331,7 @@
       "Lift": "[\"3615\"] mm",
       "Height, mast extended": "4090 mm",
       "Height of overhead guard (cabin)": "1425 mm",
-      "Seat height relating to SIP/stand height": "3000 mm",
+      "Seat height relating to SIP/stand height": "285 mm",
       "Stand height, elevated": "3000mm",
       "Overall length": "1440 mm",
       "Overall width": "750 mm",
@@ -19346,8 +19356,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -19567,13 +19577,13 @@
     "capacity": "2.000 kg",
     "liftingHeight": "12.000 mm",
     "batteryVoltage": "48 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1770 mm",
     "travelSpeed": "9/9.5 km/h",
-    "description": "A empilhadeira retrátil EP CQD20RVF2 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira retrátil EP CQD20RVF2 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cqd20rvf2/",
@@ -19642,8 +19652,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -19768,13 +19778,13 @@
     "capacity": "1.500 kg",
     "liftingHeight": "5.500 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1697 mm",
     "travelSpeed": "5.5/6.0 km/h",
-    "description": "A empilhadeira retrátil EP CQE15R é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira retrátil EP CQE15R é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cqe15r/",
@@ -19842,8 +19852,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -19870,13 +19880,13 @@
     "capacity": "1.500 kg",
     "liftingHeight": "11.500 mm",
     "batteryVoltage": "48 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1945 mm",
     "travelSpeed": "11/12 km/h",
-    "description": "A empilhadeira retrátil EP CQD15SD é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira retrátil EP CQD15SD é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cqd15sd/",
@@ -19944,8 +19954,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -19972,13 +19982,13 @@
     "capacity": "1.200 kg",
     "liftingHeight": "5.500 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1597 mm",
     "travelSpeed": "5.5/6.0 km/h",
-    "description": "A empilhadeira retrátil EP CQE12R é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira retrátil EP CQE12R é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cqe12r/",
@@ -20045,8 +20055,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -20174,13 +20184,13 @@
     "capacity": "1.500 kg",
     "liftingHeight": "5.500 mm",
     "batteryVoltage": "24 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1600 mm",
     "travelSpeed": "5.5/6 km/h",
-    "description": "A empilhadeira retrátil EP CQE15S é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira retrátil EP CQE15S é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cqe15s/",
@@ -20244,8 +20254,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -20372,20 +20382,20 @@
     "id": "cqd16rvf2",
     "slug": "cqd16rvf2",
     "title": "CQD16RVF2",
-    "subtitle": "Empilhadeira Retrátil EP CQD16RVF2 • 1.500 kg",
+    "subtitle": "Empilhadeira Retrátil EP CQD16RVF2 • 1.600 kg",
     "category": "Empilhadeiras Retráteis (Reach Trucks)",
     "categorySlug": "empilhadeiras-retrateis",
     "type": "Empilhadeira Retrátil (Reach Truck)",
-    "capacity": "1.500 kg",
+    "capacity": "1.600 kg",
     "liftingHeight": "9.500 mm",
     "batteryVoltage": "48 V",
-    "batteryType": "Chumbo-Ácido",
-    "turningRadius": "1.350 mm",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
+    "turningRadius": "",
     "travelSpeed": "10/11 km/h",
-    "description": "A empilhadeira retrátil EP CQD16RVF2 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A empilhadeira retrátil EP CQD16RVF2 é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/cqd16rvf2/",
@@ -20440,12 +20450,13 @@
       "Battery weight": "925 kg",
       "Steering design": "Electronic",
       "Sound pressure level at the driver's seat": "75 dB(A)",
-      "Charger output current": "60 A"
+      "Charger output current": "60 A",
+      "Rated capacity": "1600 kg"
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -20660,13 +20671,13 @@
     "capacity": "6.000 kg",
     "liftingHeight": "",
     "batteryVoltage": "48 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1780 mm",
     "travelSpeed": "7/17 km/h",
-    "description": "A selecionadora / rebocador EP QDD601T é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "description": "A selecionadora / rebocador EP QDD601T é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/qdd601t/",
@@ -20690,12 +20701,12 @@
       "Tread width, rear": "880 mm",
       "Overall height": "1335 mm",
       "Seat height relating to SIP/stand height": "947 mm",
-      "Coupling height": "267(222/312/357) mm",
+      "Coupling height": "244/312/379 mm",
       "Loading height, unladen": "587",
       "Length of loading surface": "350",
-      "Overhang": "462",
+      "Overhang": "505",
       "Width of loading surface": "590",
-      "Overall length": "1945 mm",
+      "Overall length": "1985 mm",
       "Overall width": "1010/990 mm",
       "Ground clearance, centre of wheelbase": "150 mm",
       "Turning radius": "1780 mm",
@@ -20719,8 +20730,8 @@
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -20903,7 +20914,7 @@
     "categorySlug": "selecionadoras-pedidos",
     "type": "Selecionadora de Pedidos",
     "capacity": "1.000 kg",
-    "liftingHeight": "3.200 mm",
+    "liftingHeight": "3.600 mm",
     "batteryVoltage": "24 V",
     "batteryType": "Chumbo-Ácido",
     "turningRadius": "1600 mm",
@@ -21275,13 +21286,13 @@
     "capacity": "3.000 kg",
     "liftingHeight": "",
     "batteryVoltage": "48 V",
-    "batteryType": "Chumbo-Ácido",
+    "batteryType": "Chumbo-Ácido/Li-Ion",
     "turningRadius": "1780 mm",
-    "travelSpeed": "7/15 km/h",
-    "description": "A selecionadora / rebocador EP QDD301T é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido.",
+    "travelSpeed": "7/17 km/h",
+    "description": "A selecionadora / rebocador EP QDD301T é projetada para entregar alta performance, máxima ergonomia e eficiência operacional com bateria de chumbo-ácido ou lítio.",
     "applications": [
       "Centros de distribuição e logística",
-      "Operação contínua",
+      "Operação contínua na versão com bateria de lítio",
       "Movimentação e estocagem pesada"
     ],
     "url": "https://ep-equipment.com/product/qdd301t/",
@@ -21305,17 +21316,17 @@
       "Tread width, rear": "880 mm",
       "Overall height": "1335 mm",
       "Seat height relating to SIP/stand height": "947 mm",
-      "Coupling height": "267 (222/312/357) mm",
+      "Coupling height": "244/312/379 mm",
       "Loading height, unladen": "587",
       "Length of loading surface": "350",
-      "Overhang": "462",
+      "Overhang": "505",
       "Width of loading surface": "590",
-      "Overall length": "1945 mm",
+      "Overall length": "1985 mm",
       "Overall width": "1010/990 mm",
       "Ground clearance, centre of wheelbase": "150 mm",
       "Turning radius": "1780 mm",
       "Internal turning radius": "1170",
-      "Travel speed, laden/unladen": "7/15 km/h",
+      "Travel speed, laden/unladen": "7/17 km/h",
       "Drawbar pull, laden/unladen": "750",
       "Max. drawbar pull, laden/unladen": "3000N",
       "Max. gradeability, laden/unladen": "7/25 %",
@@ -21327,13 +21338,15 @@
       "Battery type": "Lead Acid/Li-ion",
       "Battery weight": "430 kg",
       "Type of drive unit": "AC",
-      "Steering design": "Electronic",
-      "Sound pressure level at the driver's seat": "70 dB(A)"
+      "Steering design": "Mechanical",
+      "Sound pressure level at the driver's seat": "70 dB(A)",
+      "Battery voltage/nominal capacity": "48/240V/Ah",
+      "Charger output current": "45 A"
     },
     "highlights": [
       {
-        "title": "Bateria de chumbo-ácido",
-        "desc": "Bateria de chumbo-ácido, conforme a ficha técnica do modelo."
+        "title": "Bateria de chumbo-ácido ou lítio",
+        "desc": "Bateria de chumbo-ácido ou lítio, conforme a ficha técnica do modelo."
       },
       {
         "title": "Alta Eficiência & Ergonomia",
@@ -21437,7 +21450,7 @@
     "categorySlug": "selecionadoras-pedidos",
     "type": "Selecionadora de Pedidos",
     "capacity": "700 kg",
-    "liftingHeight": "2.463 mm",
+    "liftingHeight": "2.863 mm",
     "batteryVoltage": "24 V",
     "batteryType": "Chumbo-Ácido",
     "turningRadius": "1515 mm",
